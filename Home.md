@@ -10,6 +10,7 @@
  * [[Reporting Issues]]
  * [[Creating a localization]]
  * [[Reviewing Pull Requests]]
+ * [[Becoming a coder]]
  * ... more resources available [here](https://lmms.io/get-involved/)
 
 ## Start Coding
