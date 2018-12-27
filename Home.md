@@ -21,6 +21,7 @@
  * [[Submitting a patch]]
  * [[Core architecture|LMMS Architecture]]  
  * [[Unit testing]]
+ * [[Scripting]]
 
 ## Contact Us
  * [Discord chat server](https://lmms.io/chat)
