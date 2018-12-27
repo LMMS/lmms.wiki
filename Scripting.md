@@ -1,3 +1,25 @@
+# Lmms Scripting API #
+Scripts can be executed from the command line using the `--eval` or `--script` arguments.
+Example: `lmms --eval "print('hello world')"`
+
+Below are all slots, signals, and properties exposed to the scripting system.  It is almost exactly the same as the C++ API, except for a few cases like the `Note` class (which is not a subclass of QObject) 
+
+## lmms
+bbTrackContainer,deleteLater(),destroyed(),destroyed(QObject*),fxMixer,initProgress(QString),mixer,objectName,objectNameChanged(QString),song
+
+## lmms.song
+addBBTrack(),clearProject(),controllerAdded(Controller*),controllerRemoved(Controller*),dataChanged(),dataUnchanged(),deleteLater(),destroyed(),destroyed(QObject*),getBBTrack(int),getInstrumentTrack(int),getNumTracks(),lengthChanged(int),modified(),objectName,objectNameChanged(QString),playAndRecord(),playBB(),playPattern(const Pattern*),playPattern(const Pattern*,bool),playSong(),playbackPositionChanged(),playbackStateChanged(),projectFileNameChanged(),projectLoaded(),propertiesChanged(),record(),setModified(),startExport(),stop(),stopExport(),stopped(),tempoChanged(bpm_t),timeSignatureChanged(int,int),togglePause(),trackAdded(Track*),updateSampleTracks()
+
+## InstrumentTrack
+dataChanged(),dataUnchanged(),deleteLater(),deleteTCOs(),destroyed(),destroyed(QObject*),destroyedTrack(),getPattern(int),instrumentChanged(),midiNoteOff(Note),midiNoteOn(Note),nameChanged(),newNote(),newPattern(),numOfTCOs(),objectName,objectNameChanged(QString),propertiesChanged(),setName(QString),toggleSolo(),trackContentObjectAdded(TrackContentObject*),updateBaseNote(),updateEffectChannel(),updatePitch(),updatePitchRange()
+
+## Pattern
+addSteps(),changeTimeSignature(),clear(),cloneSteps(),copy(),dataChanged(),dataUnchanged(),deleteLater(),destroyed(),destroyed(QObject*),destroyedPattern(Pattern*),destroyedTCO(),getNote(int),getNoteAtStep(),getNoteAtStep(int),getNumNotes(),lengthChanged(),newNote(),newNote(int),newNote(int,int),newNote(int,int,int),objectName,objectNameChanged(QString),paste(),positionChanged(),propertiesChanged(),removeSteps(),setNote(NoteScriptWrapper*),toggleMute()
+
+## Note
+deleteLater(),destroyed(),destroyed(QObject*),getKey(),objectName,objectNameChanged(QString),setKey(int)
+
+
 Example script that will create a new pattern in the first default instrument track,
 then generate random notes, and continuously randomize the note values.
 
