@@ -1,14 +1,16 @@
-# Lmms Scripting API #
 Scripts can be executed from the command line using the `--eval` or `--script` arguments.
 Example: `lmms --eval "print('hello world')"`
 
 ## Interactive Console
 ![](https://2.bp.blogspot.com/-LRLwGDOEDJg/XCav_xQe_zI/AAAAAAAAKvY/0GzOSrh14R0X_OZGdeAWH2iZlSWUKa_YgCLcBGAs/s1600/lmms-scripting.png)
+Above is `mplayer` running inside of the LMMS workspace, note: this only works on Linux with Xorg.
 
-Below are all slots, signals, and properties exposed to the scripting system.  It is almost exactly the same as the C++ API, except for a few cases like the `Note` class (which is not a subclass of QObject) 
+# Lmms Scripting API #
+
+Below are all slots, signals, and properties exposed to the scripting system.  It is almost exactly the same as the C++ API, except for a few cases like the `Note` class (which is not a subclass of QObject).  The gamepad is also exposed to the scripting system, you can get the value of each analog axis using: `lmms.gamepadAxis(n)`.
 
 ## lmms
-bbTrackContainer,deleteLater(),destroyed(),destroyed(QObject*),fxMixer,initProgress(QString),mixer,objectName,objectNameChanged(QString),song
+bbTrackContainer,deleteLater(),destroyed(),destroyed(QObject*),fxMixer,initProgress(QString),mixer,objectName,objectNameChanged(QString),song,gamepadAxis(int)
 
 ## lmms.song
 addBBTrack(),clearProject(),controllerAdded(Controller*),controllerRemoved(Controller*),dataChanged(),dataUnchanged(),deleteLater(),destroyed(),destroyed(QObject*),getBBTrack(int),getInstrumentTrack(int),getNumTracks(),lengthChanged(int),modified(),objectName,objectNameChanged(QString),playAndRecord(),playBB(),playPattern(const Pattern*),playPattern(const Pattern*,bool),playSong(),playbackPositionChanged(),playbackStateChanged(),projectFileNameChanged(),projectLoaded(),propertiesChanged(),record(),setModified(),startExport(),stop(),stopExport(),stopped(),tempoChanged(bpm_t),timeSignatureChanged(int,int),togglePause(),trackAdded(Track*),updateSampleTracks()
