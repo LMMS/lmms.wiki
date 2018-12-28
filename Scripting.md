@@ -48,5 +48,20 @@ setInterval(
 );
 ```
 
+## lmms.newProcess
+`lmms.newProcess(exe, args, width, height)` allows you to spawn a subprocess.  
+
+## Linux Only
+With Linux running X11 `lmms.newProcess` will also allow you to embed an external window (by XID) into the lmms workspace, the default width and height parameters are optional.
+
+### embed mplayer example
+run this example using `lmms` from the command line with the `--eval` option.
+```bash
+lmms --eval "lmms.newProcess('mplayer', ['/path/to/myfile.mp4','-ao','sdl', '-vo', 'x11', '-nojoystick', '-noconsolecontrols', '-nomouseinput', '-wid'])"
+```
+
+## Download
+
 download the scripting-fork from the master branch at:
+
 https://github.com/hartsantler/lmms/tree/master 
