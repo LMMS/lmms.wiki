@@ -2,6 +2,9 @@
 Scripts can be executed from the command line using the `--eval` or `--script` arguments.
 Example: `lmms --eval "print('hello world')"`
 
+## Interactive Console
+![](https://2.bp.blogspot.com/-LRLwGDOEDJg/XCav_xQe_zI/AAAAAAAAKvY/0GzOSrh14R0X_OZGdeAWH2iZlSWUKa_YgCLcBGAs/s1600/lmms-scripting.png)
+
 Below are all slots, signals, and properties exposed to the scripting system.  It is almost exactly the same as the C++ API, except for a few cases like the `Note` class (which is not a subclass of QObject) 
 
 ## lmms
