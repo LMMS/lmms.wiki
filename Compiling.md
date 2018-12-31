@@ -169,11 +169,12 @@ If your Qt5 installation does not reside in standard installation paths, additio
 &nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
 
 ## Fedora Linux Quick Help ##
+QT5 is not recommended on Linux, XEmbed is broken.
    ```bash
-   sudo dnf install qt5-*
+   sudo dnf install qt-devel
    sudo dnf install xcb-*
    sudo dnf install perl-List-MoreUtils wine-devel
-```
+   ```
 
 
 <br><!-- End Section --><br>
