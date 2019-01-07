@@ -143,7 +143,7 @@ mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
 <br><!-- End Section--><br>
 
 ## Windows MSVC
-Warning, MSVC building is still experimental.  Use with caution. Most plugins aren't available when compiling with MSVC.
+Warning, MSVC building is still experimental.  Some plugins aren't available when compiling with MSVC.
 
 Use the `master` branch, MSVC is not supported on `stable-1.2`.
 
