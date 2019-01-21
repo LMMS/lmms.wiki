@@ -196,13 +196,20 @@ Configure using CMake. This assumes you are using MSVC2017, installed Qt 5.9.5 M
 cd lmms
 mkdir build
 cd build
-cmake .. -DCMAKE_PREFIX_PATH=C:\Qt\5.9.5\msvc2015_64;C:\vcpkg\installed\x64-windows -DCMAKE_GENERATOR="Visual Studio 15 2017 Win64"
+cmake .. -DCMAKE_PREFIX_PATH=C:\Qt\5.9.5\msvc2015_64 -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_GENERATOR="Visual Studio 15 2017 Win64"
 ```
+If you've build and installed qt5 in vcpkg, you don't need to specify CMAKE_PREFIX_PATH. CMake will find the version inside vcpkg
 
 If configuring succeeded, compile using
 ```bat
 cmake --build . --config Release
 ```
+### Compile using MSVC IDE
+If you completed the first cmake command in the section above, it will have also created lmms.sln in your build directory. 
+ 
+By default when you generate an msvc solution file, cmake will be configured for release. This means the release version of the libraries in vcpkg will be used even if you choose debug in visual studio. You can use a utility like cmake-gui to change the build type from release to debug and then configure and generate again.
+
+You can also use cmake-gui to create the initial solution file. When you configure for the first time, select your compiler and select the option: Select toolchain file for cross-compiling. The file you should be using is `<vcpkg-install-path>\scripts\buildsystems\vcpkg.cmake`
 
 ## Troubleshooting
 
