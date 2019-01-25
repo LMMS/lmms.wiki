@@ -1,7 +1,7 @@
 ## Qt5
 
 ```bash
-zypper install git libsamplerate-devel fftw3-devel libsndfile-devel \
+sudo zypper install git libsamplerate-devel fftw3-devel libsndfile-devel \
 portaudio-devel libSDL-devel libpulse-devel libjack-devel \
 libstdc++-devel-32bit libstdc++48-devel-32bit libstdc++6-devel-gcc6 \
 libstdc++6-devel-gcc6-32bit gcc-32bit gcc-c++-32bit glibc-devel-32bit fluidsynth \
@@ -20,7 +20,7 @@ libqt5-qtbase-private-headers-devel libqt5-qtx11extras-devel
 ## Qt4
 
 ```bash
-zypper install libportaudio-devel fftw3-devel glibc-devel-32bit libsndfile-devel \
+sudo zypper install libportaudio-devel fftw3-devel glibc-devel-32bit libsndfile-devel \
 libstdc++-devel-32bit libstdc++48-devel-32bit libstdc++6-devel-gcc6 \
 libstdc++6-devel-gcc6-32bit gcc-32bit gcc-c++-32bit fluidsynth fluidsynth-devel \
 libgig-devel git wine-devel wine-devel-32bit libqt4-devel
