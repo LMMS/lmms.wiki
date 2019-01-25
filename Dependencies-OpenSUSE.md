@@ -14,7 +14,7 @@ libqt5-qtbase-private-headers-devel libqt5-qtx11extras-devel
 * `portaudio-devel` `libSDL-devel` `libpulse-devel` `libjack-devel` are audio backends.  Can be safely omitted if needed.
 * `libvorbis-devel` `libmp3lame-devel` are for export and can be safely omitted if needed.
 * `libportaudio-devel` was renamed `portaudio-devel` in newer versions.
-* The old tutorial mentioned `libstdc++48-devel-32bit`, `libstdc++6-devel-gcc6-32bit` and `libstdc++6-devel-gcc6-32bit`  but Tumbleweed no longer requires them.
+* The old tutorial mentioned `libstdc++48-devel-32bit`, `libstdc++6-devel-gcc6-32bit` and `libstdc++6-devel-gcc6-32bit`, `gcc48-32bit` but Tumbleweed no longer requires them.
 
 
 ## Qt4
@@ -30,8 +30,4 @@ libgig-devel git wine-devel wine-devel-32bit libqt4-devel
 <br><!-- End Section--><br>
 
 ## Troubleshooting
-
-The following package has been reported to fix `wine gcc++ failed`
-```bash
-zypper install gcc48-32bit
-```
+&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
