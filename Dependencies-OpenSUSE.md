@@ -7,7 +7,7 @@ libstdc++-devel-32bit libstdc++48-devel-32bit libstdc++6-devel-gcc6 \
 libstdc++6-devel-gcc6-32bit gcc-32bit gcc-c++-32bit glibc-devel-32bit fluidsynth \
 libvorbis-devel libmp3lame-devel fluidsynth-devel libgig-devel \
 wine-devel wine-devel-32bit xcb-util-keysyms-devel xcb-util-devel \
-libQt5Core-devel libqt5-qttools libqt5-qttools-devel \
+fltk-devel libQt5Core-devel libqt5-qttools libqt5-qttools-devel \
 libqt5-qtbase-private-headers-devel libqt5-qtx11extras-devel
 ```
 
