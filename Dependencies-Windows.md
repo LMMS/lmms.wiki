@@ -213,4 +213,4 @@ You can also use cmake-gui to create the initial solution file. When you configu
 
 ## Troubleshooting
 
-&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
+&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-Windows/_edit)?
