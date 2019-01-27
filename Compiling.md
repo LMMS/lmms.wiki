@@ -126,8 +126,9 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
    > \* For 32-bit,  use `build_mingw32.sh` instead. On `master`, use `build_win64.sh` or `build_win32.sh` respectively.
 
 
-   **Note:**
+   **Notes:**
    In case you want to build LMMS with Qt5, see [Using Qt5](#using-qt5).
+   On MacOS Mojave (10.14+), adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"` to the end of the cmake command will point cmake to Qt5.
 
 ### Build Options
 | Option* | Description | Common Values |
