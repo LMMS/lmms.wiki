@@ -2,7 +2,7 @@ So, you finally decided to contribute a plugin to LMMS! That's cool! First of al
 
 ### Required skills ###
 * C++/C
-* Some experiences with Trolltech's Qt
+* Some experiences with Qt
 * Basic DSP knowledge
 
 ### Plugin meta data ###
