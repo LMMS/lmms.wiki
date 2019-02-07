@@ -67,8 +67,11 @@ Then apply some manual patches
 
 ## Qt4
    ```bash
+   brew tap cartr/qt4
+   brew tap-pin cartr/qt4
+
    brew install git cmake pkgconfig fftw libogg libvorbis lame libsndfile libsamplerate jack \
-   fluid-synth sdl libgig libsoundio stk portaudio node fltk cartr/qt4/qt
+   fluid-synth sdl libgig libsoundio stk portaudio node fltk qt@4
    ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
