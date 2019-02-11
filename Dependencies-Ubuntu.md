@@ -10,6 +10,7 @@ libxml-perl liblist-moreutils-perl qtbase5-dev qttools5-dev-tools qttools5-dev \
 libqt5x11extras5-dev libxcb-keysyms1-dev libxcb-util0-dev
 
 # note: replace cmake with cmake3 for Ubuntu 14.04
+# keywords: Unknown command PKG_GET_VARIABLE
 ```
 
 ### VST
