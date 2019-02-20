@@ -77,6 +77,7 @@ You also need Git: https://git-scm.com/
 25. You should see a popup with a dropdown that says 'Development Settings', Change that to Visual C++
 
 26. When Visual Studio is open, press CTRL+Shift+B
+
 Now here's where the fun starts:
 
 27. Go to [qt5][version]/msvc2017_64/plugins/platforms/bin/dir
@@ -87,7 +88,11 @@ Now here's where the fun starts:
 
 29. Copy SDL2.dll to [build]/[compile]/lmms/Debug
 
-30. To get also the plugins: Copy all DLL files in [build]/plugins/Debug to [build]/debug/plugins.
+30. You also need to get the data and plugins folder from your clone/lmms folder
+
+31. You will also need to copy the platforms folder from [qt5]/[version]/msvc2017_64/plugins
+
+32. To get also the plugins: Copy all DLL files in [build]/plugins/Debug to [build]/debug/plugins.
 
 You should now be fully set up to use your compiled LMMS! I recommend doing a test build by going into Virtual Studio, and pressing CTRL+Shift+B
 
