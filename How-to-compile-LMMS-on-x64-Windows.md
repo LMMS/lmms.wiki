@@ -65,7 +65,7 @@ You will also need CMake: https://cmake.org/download/
 
 		22.35: If you don't have one, create one
 
-	22.4: Click the empty space to the left of it and set it to <qt5 install dir>/msvc2017_64/lib/cmake/Qt5
+	22.4: Click the empty space to the left of it and set it to [qt5 install dir]/msvc2017_64/lib/cmake/Qt5
 
 	22.5: Go to next step
 
@@ -79,13 +79,13 @@ Now here's where the fun starts:
 
 26. Go to <qt5>/<version>/msvc2017_64/plugins/platforms/bin/dir
 
-27. Select all of those files and copy them to <build>/<compile>/lmms/Debug
+27. Select all of those files and copy them to [build]/[compile]/lmms/Debug
 
 28. Go to <build>/<vcpkg>/installed/x64-windows/bin
 
 29. Copy SDL2.dll to <build>/<compile>/lmms/Debug
 
-30. To get also the plugins: Copy all DLL files in <build>/plugins/Debug to <build>/debug/plugins.
+30. To get also the plugins: Copy all DLL files in [build]/plugins/Debug to [build]/debug/plugins.
 
 You should now be fully set up to use your compiled LMMS! I recommend doing a test build by going into Virtual Studio, and pressing CTRL+Shift+B
 
