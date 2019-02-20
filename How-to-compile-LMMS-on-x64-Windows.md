@@ -79,7 +79,7 @@ You also need Git: https://git-scm.com/
 26. When Visual Studio is open, press CTRL+Shift+B
 Now here's where the fun starts:
 
-27. Go to [qt5][<version]/msvc2017_64/plugins/platforms/bin/dir
+27. Go to [qt5][version]/msvc2017_64/plugins/platforms/bin/dir
 
 28. Select all of those files and copy them to [build]/[compile]/lmms/Debug
 
