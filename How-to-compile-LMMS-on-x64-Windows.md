@@ -88,7 +88,7 @@ Now here's where the fun starts:
 
 29. Copy SDL2.dll to [build]/[compile]/lmms/Debug
 
-30. You also need to get the data and plugins folder from your clone/lmms folder
+30. You also need to get the data folder from your clone/lmms folder
 
 31. You will also need to copy the platforms folder from [qt5]/[version]/msvc2017_64/plugins
 
