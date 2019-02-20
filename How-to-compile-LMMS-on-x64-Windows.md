@@ -11,6 +11,7 @@ You will also need Qt, you can get that here: https://www.qt.io/download
 You will also need CMake: https://cmake.org/download/
 (when it asks you, make sure you check 'Make desktop shortcut')
 
+You also need Git: https://git-scm.com/
 
 1. Make a folder in an accessible place and name it to something you'll remember, this is where are compiled LMMS is going to go.
 (For the sake of this guide, We're going to call this our 'Build' folder)
