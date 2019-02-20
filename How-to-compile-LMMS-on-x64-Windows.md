@@ -94,7 +94,7 @@ Now here's where the fun starts:
 
 32. To get also the plugins: Copy all DLL files in [build]/plugins/Debug to [build]/debug/plugins.
 
-You should now be fully set up to use your compiled LMMS! I recommend doing a test build by going into Virtual Studio, and pressing CTRL+Shift+B
+You should now be fully set up to use your compiled LMMS! I recommend doing a test build by going into Visual Studio, and pressing CTRL+Shift+B
 
 Happy coding!
 
