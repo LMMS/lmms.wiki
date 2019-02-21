@@ -99,7 +99,7 @@ You should now be fully set up to use your compiled LMMS! I recommend doing a te
 Happy coding!
 
 Video:
-https://youtu.be/bph9ftYP1Vw
+[Link](https://www.youtube.com/watch?v=UIKGc4ezVGk)
 
 
 (Thanks to Dom and justnope on the LMMS discord for helping me figure this out, Without them I'd still be trying to figure this out)
