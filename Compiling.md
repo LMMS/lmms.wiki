@@ -251,6 +251,9 @@ make package     # package using nsis
 #### MacOS Packaging
 
 Assumes you've already [installed dependencies](#dependencies-macos) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
+
+**Warning:** Must set [`CMAKE_INSTALL_PREFIX`](#build-options) or it will attempt to bundle all of `/usr/local/`.
+
 ```bash
 # from "lmms/build" directory
 make install     # builds the app bundle
