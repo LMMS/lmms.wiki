@@ -23,6 +23,7 @@
  * [[Unit testing]]
 
 ## Contact Us
+ * [Project Maintainers](Project-Maintainers)
  * [Discord chat server](https://lmms.io/chat)
  * You can also use the [mailing list](http://lists.sourceforge.net/lists/listinfo/lmms-devel) or find us on [`#lmms`](irc://chat.freenode.net/#lmms)
 
