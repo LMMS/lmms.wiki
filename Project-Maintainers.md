@@ -3,6 +3,7 @@ Maintainers are assumed to be active, sorted alphabetically
 
 | Name | Profile | Country | Since | Function |
 |--------|--------|-----------|-----------|-------|
+| "Haicat" | [`@haicat`](https://github.com/haicat) | 🇺🇸 | 2016 | Discord administrator, [Support](https://lmms.io/chat) |
 | Ian Sannar | [`@iansannar`](https://github.com/iansannar) | 🇺🇸 | 2014 | YouTube, [Support](https://lmms.io/chat) |
 | Lukas W | [`@lukas-w`](https://github.com/lukas-w) | 🇩🇪 | 2014? | Project Organization, Core C++, Project/Site Administration |
 | Oskar Wallgren | [`@zonkmachine`](https://github.com/zonkmachine) | 🇸🇪  | 2014? | Bug Fixing, Testing, [Support](https://lmms.io/chat) |
