@@ -13,6 +13,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸  | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
 | Uros Maravic | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸  | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
 
+... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
 
 ## Inactive
 Maintainers that are attributed with large contributions but no longer maintaining the project.
@@ -27,3 +28,5 @@ Maintainers that are attributed with large contributions but no longer maintaini
 | Vesa Kivimäki  | [`@diizy`](https://github.com/diizy)  | 🇫🇮  | 2014?-|  Project Administration, Core C++/Audio/DSP, Branching |
 
 \* Note: Tobias still actively maintains a PPA used by the project
+
+... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
