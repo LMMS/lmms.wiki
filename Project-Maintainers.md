@@ -19,8 +19,10 @@ Maintainers that are attributed with large contributions but no longer maintaini
 
 | Name | Profile | Country | Active | Function | 
 |--------|--------|-----------|------|-----------|
+| Andrew Kelley | [`@andrewrk `](https://github.com/andrewrk)  | 🇺🇸  | 2008 |  Core C++/Audio/DSP  |
 | Dave French  | [`@curlymorphic`](https://github.com/curlymorphic)  | 🇬🇧  | 2014-2017|  Plugin Development, Testing, Core C++/Audio/DSP  |
 | Javier Serrano Polo | [`@jasp00`](https://github.com/jasp00) | | 2006 | VST header, C++, Packaging, UI
+| Paul Giblock | [`pgiblock`](https://github.com/pgiblock) | 🇺🇸 | 2008 | Core C++/Audio/DSP  |
 | Tobias Junghans (Doerffel)* | [`@tobydox`](https://github.com/tobydox) | 🇩🇪 | 2005 | Project Founder, Packaging Dependencies* |
 | Vesa Kivimäki  | [`@diizy`](https://github.com/diizy)  | 🇫🇮  | 2014?-|  Project Administration, Core C++/Audio/DSP, Branching |
 
