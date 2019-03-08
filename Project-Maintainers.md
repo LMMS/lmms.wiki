@@ -29,4 +29,4 @@ Maintainers that are attributed with large contributions but no longer maintaini
 
 \* Note: Tobias still actively maintains a PPA used by the project
 
-... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
+... name missing?  [Contact us on #devtalk](https://lmms.io/chat) or shoot us [an email](lmms.service+github@gmail.com).
