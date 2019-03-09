@@ -12,6 +12,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Shuyu Liu | [`@liushuyu`](https://github.com/liushuyu) | 🇨🇦 / 🇨🇳 | 2016 | Translations, Branching, Website Development/Administration |
 | "Spekular" | [`@Spekular`](https://github.com/iansannar) | 🇸🇪 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸  | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
+| "qnebra" | [`@qnebra`](https://github.com/qnebra) | | 2018 | Support (Facebook) |
 | Uros Maravic | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸  | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
 
 ... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
