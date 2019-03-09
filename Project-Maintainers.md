@@ -27,7 +27,7 @@ Maintainers that are attributed with large contributions but no longer maintaini
 | Javier Serrano Polo | [`@jasp00`](https://github.com/jasp00) | | 2006 | VST header, C++, Packaging, UI
 | Paul Giblock | [`pgiblock`](https://github.com/pgiblock) | 🇺🇸 | 2008 | Core C++/Audio/DSP  |
 | Tobias Junghans (Doerffel)* | [`@tobydox`](https://github.com/tobydox) | 🇩🇪 | 2005 | Project Founder, Packaging Dependencies* |
-| Vesa Kivimäki  | [`@diizy`](https://github.com/diizy)  | 🇫🇮 | 2014?-|  Project Administration, Core C++/Audio/DSP, Branching |
+| Vesa Kivimäki  | [`@diizy`](https://github.com/diizy)  | 🇫🇮 | 2014-2015 |  Project Administration, Core C++/Audio/DSP, Branching |
 
 \* Note: Tobias still actively maintains a PPA used by the project
 
