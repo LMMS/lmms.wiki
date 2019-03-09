@@ -22,7 +22,8 @@ Maintainers that are attributed with large contributions but no longer maintaini
 
 | Name | Profile | Country | Active | Function | 
 |--------|--------|-----------|------|-----------|
-| Andrew Kelley | [`@andrewrk `](https://github.com/andrewrk)  | 🇺🇸  | 2008 |  Core C++/Audio/DSP  |
+| Andrew Kelley | [`@andrewrk`](https://github.com/andrewrk)  | 🇺🇸  | 2008 |  Core C++/Audio/DSP  |
+| Danny McRae | [`@khjklujn`](https://github.com/khjklujn) | | 2006 - 2010 | Software testing |
 | Dave French  | [`@curlymorphic`](https://github.com/curlymorphic)  | 🇬🇧  | 2014-2017|  Plugin Development, Testing, Core C++/Audio/DSP  |
 | Javier Serrano Polo | [`@jasp00`](https://github.com/jasp00) | | 2006 | VST header, C++, Packaging, UI
 | Paul Giblock | [`pgiblock`](https://github.com/pgiblock) | 🇺🇸 | 2008 | Core C++/Audio/DSP  |
