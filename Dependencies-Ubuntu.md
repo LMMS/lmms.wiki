@@ -41,7 +41,7 @@ Install libraries for [Carla](http://kxstudio.linuxaudio.org/Applications:Carla)
 sudo add-apt-repository -y ppa:kxstudio-debian/libs
 sudo add-apt-repository -y ppa:kxstudio-debian/apps
 sudo apt-get update
-sudo apt-get install -y carla-git
+sudo apt-get install -y carla
 ```
 
 ## Qt4
