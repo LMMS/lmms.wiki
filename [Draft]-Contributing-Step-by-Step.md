@@ -29,7 +29,7 @@ Now it's time to find the part of LMMS's code relevant to your improvement.
 
 #### 4. Implement your improvement
 Finally, get to work!
-  * Your changes should follow the coding conventions [defined here](https://github.com/LMMS/lmms/wiki/Coding-conventions)
+  * Your changes should follow the coding conventions [defined here](https://github.com/LMMS/lmms/wiki/Coding-conventions).
     * This includes writing good in-code documentation (comments). If there's something in the code you had a hard time understanding, leave a comment explaining it to make things easier for the next person. Of course, this also applies to the code you add yourself!
   * If appropriate, you should add tests according to the wiki page on [unit testing](https://github.com/LMMS/lmms/wiki/Unit-testing). You should also confirm that your changes don't fail any of the existing tests.
 
