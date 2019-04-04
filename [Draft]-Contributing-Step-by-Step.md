@@ -8,7 +8,7 @@ Before you start, you should know that you can ask for help if you get stuck som
 #### 1. Decide what you'd like to work on
 Whether it's a feature or a bug fix, you'll need to know exactly how you want to improve LMMS.
   * There's lots of [existing issues](https://github.com/lmms/lmms/issues) to choose from, and some of them are [good for beginners](https://github.com/lmms/lmms/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
-   * If there's a specific area of LMMS you want to work on, you can check if there's a relevant [meta issue](https://github.com/lmms/lmms/issues?q=is%3Aissue+is%3Aopen+label%3Ameta) and pick something from there.
+   * If you know what area of LMMS you want to work on, you can check if there's a relevant [meta issue](https://github.com/lmms/lmms/issues?q=is%3Aissue+is%3Aopen+label%3Ameta) and pick something from there.
   * If you've have something specific in mind and there's no existing issue for it, you can follow [this guide](https://github.com/LMMS/lmms/wiki/Reporting-Issues) and open an issue yourself.
 
 #### 2. Build your own copy of LMMS
