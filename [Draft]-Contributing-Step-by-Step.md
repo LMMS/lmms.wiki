@@ -39,4 +39,4 @@ Once your changes work on your local copy, it's time to share them.
   * Your changes will be reviewed according to [this guide](https://github.com/LMMS/lmms/wiki/Reviewing-Pull-Requests). If you'd like this step to be faster, you can help out by reviewing other's pull requests!
 
 #### 6. Celebrate!
-Actually, you might get a few comments about things you have to change first. Even so, you've come a long way, so give yourself a pat on the back! Once any issues with your change are worked out, it can be merged and LMMS will be better for it :)
+Actually, you might get a few comments about things you have to change first. Even so, you've come a long way, so give yourself a pat on the back! Once any issues with your pull request are worked out, it can be merged and LMMS will be better for it :)
