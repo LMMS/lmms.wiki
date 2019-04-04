@@ -2,7 +2,7 @@ If you'd like to help develop LMMS, you've come to the right place. This guide g
 
 ### The process
 
-###### 0. Ask for help when you need to
+#### 0. Ask for help when you need to
 Before you start, you should know that you can ask for help if you get stuck somewhere along the line. If you pop into the #devtalk channel on the [LMMS Discord](discord.gg/PruNxpG) someone can hopefully help you out.
 
 #### 1. Decide what you'd like to work on
