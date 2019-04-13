@@ -1,9 +1,17 @@
-So, you finally decided to contribute a plugin to LMMS! That's cool! First of all, you should read the sourcecode of one of the provided plugins. Preferably the one that resembles your planned plugin at most. Nevertheless, you will find information on the plugin structure here.
+So, you finally decided to contribute a plugin to LMMS! That's cool! There are many plugin formats you can use:
 
-### Required skills ###
-* C++/C
-* Some experiences with Qt
-* Basic DSP knowledge
+|      |Req. skill |LMMS integration|usable outside LMMS|disadvantages|
+|------|-----------|----------------|-------------------|---|
+|LMMS  |Qt, C++    |best            |no                 |bound to LMMS|
+|LADSPA|C          |basic           |yes                |deprecated, very limited, effects only|
+|LV2   |C, Lv2, ...|basic           |yes                |difficult to write|
+|SPA   |C++        |yet basic       |yes                |only avail on branch, unfinished|
+
+Summarizing, LADSPA is deprecated (and not recommended), LV2 is difficult, SPA is unfinished, and LMMS will only reach LMMS users.
+
+## LMMS plugins ##
+
+First of all, you should read the sourcecode of one of the provided plugins. Preferably the one that resembles your planned plugin at most. The Amplifier effect is the easiest effect and may be a good example. Nevertheless, you will find information on the plugin structure here.
 
 ### Plugin meta data ###
 Your plugin has to define a plugin meta data structure in the following style:
@@ -55,3 +63,15 @@ Create two PNG files. One called _logo.png_ (48x48 px) which will be displayed a
 
 ### Hints ###
 * Do __not__ give the plugin and the class the same name as this causes conflicts of your classname and your plugin namespace - of course you can use compiler's case-sensitivity, e.g. PLUGIN_NAME in _Makefile.am_ is "myplugin" and your class is called "myPlugin"
+
+## LADSPA plugins ##
+
+Write your LADSPA plugin as usual. Move it to one of the directories from the settings, or set the `LADSPA_PATH` variable.
+
+## Lv2 plugins ##
+
+Write your Lv2 plugin as usual. Set the variable `LV2_PATH` apropriately.
+
+## SPA plugins ##
+
+Write your SPA plugin as usual. Set the variable `SPA_PATH` apropriately.
