@@ -2,20 +2,23 @@ If you'd like to help develop LMMS, you've come to the right place. This guide g
 
 ### The process
 
-#### 0. Ask for help when you need to
-Before you start, you should know that you can ask for help if you get stuck somewhere along the way. If you pop into the #devtalk channel on the [LMMS Discord](discord.gg/PruNxpG) someone can hopefully help you out.
+#### 0. Get connected
+It's _recommended_ to join our **#devtalk channel** on the [LMMS Discord](discord.gg/PruNxpG). Discussions and questions go here.
 
 #### 1. Decide what you'd like to work on
-Whether it's a feature or a bug fix, you'll need to know exactly how you want to improve LMMS.
+Take your pick!
   * There's lots of [existing issues](https://github.com/lmms/lmms/issues) to choose from, and some of them are [good for beginners](https://github.com/lmms/lmms/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
    * If you know what area of LMMS you want to work on, you can check if there's a relevant [meta issue](https://github.com/lmms/lmms/issues?q=is%3Aissue+is%3Aopen+label%3Ameta) and pick something from there.
-  * If you've have something specific in mind and there's no existing issue for it, you can follow [this guide](https://github.com/LMMS/lmms/wiki/Reporting-Issues) and open an issue yourself.
+  * Else, [open an issue](https://github.com/LMMS/lmms/wiki/Reporting-Issues) yourself (but please _check no such issue exists yet_). Ask on #devtalk, if in doubt.
 
 #### 2. Build your own copy of LMMS
-In order to try out the changes you make, you'll want a local copy of LMMS's source code that you build yourself. The [compiling](https://github.com/LMMS/lmms/wiki/Compiling) wiki page covers the whole process.
+Before coding, get a local copy of LMMS' source code and [compile it](https://github.com/LMMS/lmms/wiki/Compiling).
 
-#### 3. Familiarize yourself with the relevant code
-Now it's time to find the part of LMMS's code relevant to your improvement.
+#### 3. Set up your IDE
+To be explained...
+
+#### 4. Familiarize yourself with the relevant code
+Now it's time to find the part of LMMS' code relevant to your improvement.
   * As for the code itself:
     * Our internal effects and instrument plugins are found in [lmms/plugins](https://github.com/LMMS/lmms/tree/master/plugins).
     * GUI stuff is in [src/gui](https://github.com/LMMS/lmms/tree/master/src/gui).
@@ -27,16 +30,35 @@ Now it's time to find the part of LMMS's code relevant to your improvement.
     * [Plugin development](https://github.com/LMMS/lmms/wiki/Plugin-development) for development of instruments or effects.
     * [Automation Internals](https://github.com/LMMS/lmms/wiki/Automation-Internals) for automation improvements.
 
-#### 4. Implement your improvement
+#### 5. Implement your improvement
 Finally, get to work!
-  * Your changes should follow the coding conventions [defined here](https://github.com/LMMS/lmms/wiki/Coding-conventions).
-    * This includes writing good in-code documentation (comments). If there's something in the code you had a hard time understanding, leave a comment explaining it to make things easier for the next person. Of course, this also applies to the code you add yourself!
-  * If appropriate, you should add tests according to the wiki page on [unit testing](https://github.com/LMMS/lmms/wiki/Unit-testing). You should also confirm that your changes don't fail any of the existing tests.
+  * Your changes should follow the [coding conventions](https://github.com/LMMS/lmms/wiki/Coding-conventions).
+    * Comment your code where required.
+    * Comment members using doxygen, unless they're obvious.
+    * If you had to dive into other classes, don't waste that effort, comment those as well.
+  * If appropriate, add [unit tests](https://github.com/LMMS/lmms/wiki/Unit-testing).
 
-#### 5. Create a pull request and await review
+#### 6. Check your code
+Check the following points to make your review pass:
+  * Check existing [unit tests](https://github.com/LMMS/lmms/wiki/Unit-testing) still run: `make tests && tests/tests`.
+  * Make manual tests for everything your code may have affected
+    * Does the new solution work?
+    * Is no old functionality destroyed?
+  * Did you follow the [coding conventions](https://github.com/LMMS/lmms/wiki/Coding-conventions)?
+    * Especially, spaces after `if`, `else`, `for`, `while` and `switch` are often forgotten. A quick check: `git diff <base-version> | grep -v '^-' | grep '[^A-Za-z]\(if\|else\|for\|while\|switch\)('`
+    * Another common mistake: `{` and `}` should be alone in their code line, unless the block is closed in the same line: ` git diff <base-version> | grep '{' | grep -v '\${' | grep -v '^-' | grep -v '^+\?[[:space:]]*{[[:space:]]*$' | grep -v '^[^{}]*{[^{}]*}[^{}]*$'`
+  * If you plan to let your PR being merged via a merge commit, clean up (`git rebase -i`) all commits. 
+    * *Commit messages will be visible even after merge*. Change commit message like "Changes." into something significant!
+    * Commits that won't compile or that fixed previous commits should be squashed.
+
+#### 7. Create a pull request ("PR") and await review
 Once your changes work on your local copy, it's time to share them.
-  * Create a pull request. The process is explained [here](https://github.com/LMMS/lmms/wiki/Submitting-a-patch).
-  * Your changes will be reviewed according to [this guide](https://github.com/LMMS/lmms/wiki/Reviewing-Pull-Requests). If you'd like this step to be faster, you can help out by reviewing other's pull requests!
+  * [Create a PR](https://github.com/LMMS/lmms/wiki/Submitting-a-patch).
+  * Investigate CI failures on the PR webpage.
+  * Label your PR if you have permission:
+    * As long as it's not ready for review, use "in progress" or "needs clarification"
+    * When ready for review, label as "needs code review" and "needs style review"
+  * Your changes will be reviewed according to [this guide](https://github.com/LMMS/lmms/wiki/Reviewing-Pull-Requests). If you'd like this step to be faster, you can help out by reviewing other's PRs!
 
-#### 6. Celebrate!
+#### 8. Celebrate!
 Actually, you might get a few comments about things you have to change first. Even so, you've come a long way, so give yourself a pat on the back! Once any issues with your pull request are worked out, it can be merged and LMMS will be better for it :)
