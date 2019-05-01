@@ -12,7 +12,9 @@ Take your pick!
   * Else, [open an issue](https://github.com/LMMS/lmms/wiki/Reporting-Issues) yourself (but please _check no such issue exists yet_). Ask on #devtalk, if in doubt.
 
 #### 2. Build your own copy of LMMS
-Before coding, get a local copy of LMMS' source code and [compile it](https://github.com/LMMS/lmms/wiki/Compiling).
+Before coding, get a local copy of LMMS' source code:
+  * Decide for a branch to start at. This can be a hard decision! Clarify it in the issue or on discord.
+  * [Compile it](https://github.com/LMMS/lmms/wiki/Compiling).
 
 #### 3. Set up your IDE
 To be explained...
