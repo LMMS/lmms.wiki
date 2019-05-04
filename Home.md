@@ -1,5 +1,5 @@
 ## Getting Started
-
+ * [[Contributing Step by Step]]
  * [[Cloning the source code|Accessing git repository]]
  * [[Compiling]]  
  * [[FAQ]]
