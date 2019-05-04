@@ -1,11 +1,11 @@
 ## Getting Started
- * [[Contributing Step by Step]]
  * [[Cloning the source code|Accessing git repository]]
  * [[Compiling]]  
  * [[FAQ]]
 
 ## Getting Involved
 
+ * [[Contributing Step by Step]]
  * [Issue tracker](../issues)
  * [[Reporting Issues]]
  * [[Creating a localization]]
