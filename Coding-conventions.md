@@ -86,7 +86,7 @@ Example:
 ```c++
 	if (m_sample > 0) {--m_sample;}
 ```
-but note that the braces must always be included.
+but note that the braces must always be included. You can check this whole point using `git diff -b HEAD <base> | grep '{' | grep -v '\${' | grep -v '^-' | grep -v '^+\?[[:space:]]*{[[:space:]]*$' | grep -v '^[^{}]*{[^{}]*}[^{}]*$'` (as long as clang is not set up yet).
 
 **• Return without parenthesis.**  
 Example:
