@@ -73,7 +73,7 @@ Example:
 	sub_note_key_base = base_note_key + octave_cnt * NOTES_PER_OCTAVE;
 ```
 
-**• `if`, `else if`,`else`, `for`, `do`,`while` and `switch` should use explicit blocking.**  
+**• `if`, `else if`,`else`, `for`, `do`,`while` and `switch` should use explicit blocking, and the curly brackets should be on extra lines**  
 Example:
 ```c++
 	if (m_sample > 0)
@@ -84,7 +84,7 @@ Example:
 
 **If you can comfortably fit the block on one line, then it's acceptable to format it like this:**  
 ```c++
-	if (m_sample > 0) {--m_sample;}
+	if (m_sample > 0) { --m_sample; }
 ```
 but note that the braces must always be included. You can check this whole point using `git diff -b HEAD <base> | grep '{' | grep -v '\${' | grep -v '^-' | grep -v '^+\?[[:space:]]*{[[:space:]]*$' | grep -v '^[^{}]*{[^{}]*}[^{}]*$'` (as long as clang is not set up yet).
 
