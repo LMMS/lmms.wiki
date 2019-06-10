@@ -100,7 +100,7 @@ pacman -Su
 # Download and install the 32-bit and 64-bit toolchains (about 85MB)
 pacman -S mingw-w64-x86_64-gcc mingw-w64-i686-gcc
 
-# Download and install dependencies (about 726MB, 3.3GB installed)
+# Download and install dependencies (about 1.6GB, 8.2GB installed)
 pacman -S git mingw-w64-x86_64-pkg-config make cmake wget p7zip gzip tar binutils mingw-w64-x86_64-qt4 mingw-w64-i686-qt4 gdb diffutils perl-List-MoreUtils perl-XML-Parser
 
 ```
