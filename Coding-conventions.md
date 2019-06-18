@@ -7,7 +7,7 @@ Mixing tabs and spaces is evil. Please, please, please make sure your editor is 
 Not an absolute requirement – sometimes longer lines can't be avoided. But it is a friendly thing to do.  
 
 **• Add a space after `if`, `else if`, `else`, `for`, `do`, `while` and `switch`.**
-If you can use a shell: `git diff <base> HEAD | grep -v '^-' | grep '\(if\|else\|switch\|for\|do\|while\)[^[:space:]a-z]'`.
+If you can use a shell: `git diff <base> | grep -v '^-' | grep '\(if\|else\|switch\|for\|do\|while\)[^[:space:]a-z]'`.
 
 **• Do not add a space after opening brackets or a space before closing brackets.**
 
@@ -87,7 +87,7 @@ Example:
 ```c++
 	if (m_sample > 0) { --m_sample; }
 ```
-but note that the braces must always be included. You can check this whole point using `git diff -b <base> HEAD | grep '{' | grep -v '\${' | grep -v '^-' | grep -v '^+\?[[:space:]]*{[[:space:]]*$' | grep -v '^[^{}]*{[^{}]*}[^{}]*$'` (as long as clang is not set up yet).
+but note that the braces must always be included. You can check this whole point using `git diff -b <base> | grep '{' | grep -v '\${' | grep -v '^-' | grep -v '^+\?[[:space:]]*{[[:space:]]*$' | grep -v '^[^{}]*{[^{}]*}[^{}]*$'` (as long as clang is not set up yet).
 
 **• Return without parenthesis.**  
 Example:
