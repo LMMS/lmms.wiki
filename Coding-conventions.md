@@ -7,6 +7,7 @@ Mixing tabs and spaces is evil. Please, please, please make sure your editor is 
 Not an absolute requirement – sometimes longer lines can't be avoided. But it is a friendly thing to do.  
 
 **• Add a space after `if`, `else if`, `else`, `for`, `do`, `while` and `switch`.**
+If you can use a shell: `git diff <base> HEAD | grep -v '^-' | grep '\(if\|else\|switch\|for\|do\|while\)[^[:space:]a-z]'`.
 
 **• Do not add a space after opening brackets or a space before closing brackets.**
 
