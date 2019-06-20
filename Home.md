@@ -32,4 +32,4 @@
  * [Troubleshooting guide](Troubleshooting)
  * [Issue tracker](https://github.com/LMMS/lmms/issues)
 
-# You can also choose a page in the panel on the right -->
+# You can also choose a page in the panel on the right.
