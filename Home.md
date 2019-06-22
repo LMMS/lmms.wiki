@@ -11,6 +11,7 @@
  * [[Creating a localization]]
  * [[Reviewing Pull Requests]]
  * [[Becoming a coder]]
+ * [[Becoming a Theme Developer]]
  * ... more resources available [here](https://lmms.io/get-involved/)
 
 ## Start Coding
