@@ -3,11 +3,11 @@
 ```bash
 # For VST support
 sudo dpkg --add-architecture i386
-sudo apt-get update
+sudo apt update
 ```
 
 ```bash
-sudo apt-get install cmake git libsndfile1-dev libsamplerate0-dev libasound2-dev \
+sudo apt install cmake git libsndfile1-dev libsamplerate0-dev libasound2-dev \
 libstk0-dev libsdl1.2-dev portaudio19-dev libjack-dev ladspa-sdk libvorbis-dev \
 libfltk1.3-dev fluid libpulse-dev libfluidsynth-dev libfftw3-dev \
 libxcb-keysyms1-dev libxcb-util0-dev libgig-dev libmp3lame-dev \
@@ -18,7 +18,7 @@ gcc-multilib g++-multilib libwine-dev:i386 wine32 libxml-parser-perl liblist-mor
 ## Qt4
 
 ```bash
-sudo apt-get install cmake ladspa-sdk libsamplerate0-dev libsdl1.2-dev \
+sudo apt install cmake ladspa-sdk libsamplerate0-dev libsdl1.2-dev \
 libsndfile1-dev libvorbis-dev libmp3lame-dev libjack-dev libstk0-dev libfltk1.3-dev \
 fluid libasound2-dev git libpulse-dev libfluidsynth-dev libfftw3-dev \
 portaudio19-dev libgig-dev libwine-dev qt4-qmake libqt4-dev libxcb-keysyms1-dev \
@@ -29,8 +29,8 @@ libxcb-util0-dev libxml-parser-perl liblist-moreutils-perl
 Install libraries for VST support
 ```bash
 sudo dpkg --add-architecture i386
-sudo apt-get update
-sudo apt-get install wine-development wine32-development wine64-development \
+sudo apt update
+sudo apt install wine-development wine32-development wine64-development \
 libwine-development libwine-development:i386 fonts-wine gcc-multilib g++-multilib
 
 # keywords: winegcc: g++ failed
@@ -40,7 +40,7 @@ libwine-development libwine-development:i386 fonts-wine gcc-multilib g++-multili
 
 On Debian i386 systems, also run:
 ```bash
-sudo apt-get install wine32-tools
+sudo apt install wine32-tools
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
