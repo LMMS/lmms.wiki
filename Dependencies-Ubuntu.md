@@ -2,7 +2,7 @@
 
 ## Qt5
 ```bash
-sudo apt-get install build-essential cmake libsndfile1-dev libfftw3-dev \
+sudo apt install build-essential cmake libsndfile1-dev libfftw3-dev \
 libvorbis-dev libogg-dev libmp3lame-dev libasound2-dev libjack-jackd2-dev \
 libsamplerate0-dev libsdl-dev libstk0-dev stk libfluidsynth-dev portaudio19-dev \
 libfltk1.3-dev libxinerama-dev libxft-dev libgig-dev git perl libxml2-utils \
@@ -18,12 +18,12 @@ qttools5-dev-tools qttools5-dev libqt5x11extras5-dev libxcb-keysyms1-dev libxcb-
 Install libraries for VST support
 ```bash
 sudo dpkg --add-architecture i386
-sudo apt-get update
-sudo apt-get install gcc-multilib g++-multilib libqt5x11extras5-dev \
+sudo apt update
+sudo apt install gcc-multilib g++-multilib libqt5x11extras5-dev \
 libxcb-util0-dev libxcb-keysyms1-dev
 
-sudo apt-get install wine-stable libwine-dev libwine-dev:i386 # for Ubuntu >= 17.10
-sudo apt-get install wine-dev # for Ubuntu <= 17.04
+sudo apt install wine-stable libwine-dev libwine-dev:i386 # for Ubuntu >= 17.10
+sudo apt install wine-dev # for Ubuntu <= 17.04
 
 # note: It is also possible to use wine-(stable, devel, or staging)
 # and corresponding development package from WineHQ repository
@@ -40,13 +40,13 @@ Install libraries for [Carla](http://kxstudio.linuxaudio.org/Applications:Carla)
 ```bash
 sudo add-apt-repository -y ppa:kxstudio-debian/libs
 sudo add-apt-repository -y ppa:kxstudio-debian/apps
-sudo apt-get update
-sudo apt-get install -y carla
+sudo apt update
+sudo apt install -y carla
 ```
 
 ## Qt4
 ```bash
-sudo apt-get install build-essential cmake libsndfile1-dev libfftw3-dev \
+sudo apt install build-essential cmake libsndfile1-dev libfftw3-dev \
 libvorbis-dev libogg-dev libmp3lame-dev libasound2-dev libjack-jackd2-dev \
 libsamplerate0-dev libsdl-dev libstk0-dev stk libfluidsynth-dev portaudio19-dev \
 libfltk1.3-dev libxinerama-dev libxft-dev libgig-dev git libqt4-dev 
@@ -60,17 +60,17 @@ libfltk1.3-dev libxinerama-dev libxft-dev libgig-dev git libqt4-dev
 ## Troubleshooting
 
 ### Unmet dependencies
-Sometimes `apt-get` will not allow all packages to be installed simultaneously. (e.g. `foo : Depends: bar (=1.0.0) but it is not going to be installed`).  Install them or resolve dependencies individually.
+Sometimes `apt` will not allow all packages to be installed simultaneously. (e.g. `foo : Depends: bar (=1.0.0) but it is not going to be installed`).  Install them or resolve dependencies individually.
 ```bash
-sudo apt-get install libfluidsynth-dev
-sudo apt-get install libjack-jackd2-dev
+sudo apt install libfluidsynth-dev
+sudo apt install libjack-jackd2-dev
 
 # keywords: The following packages have unmet dependencies
 ```
 
 This can also happen if you already have Jack1 installed on your system, and you're trying to install Jack2 development files. You should try installing Jack1 dev files instead:
 ```bash
-sudo apt-get install libjack-dev
+sudo apt install libjack-dev
 
 # keywords: The following packages have unmet dependencies
 ```
@@ -80,7 +80,7 @@ Both Jack1 and Jack2 work fine with LMMS, for differences between the two [pleas
 ### qmake
 If `qmake --version` shows an error:
 ```bash
-sudo apt-get install qt5-default
+sudo apt install qt5-default
 
 # keywords: qmake: could not find a Qt installation of ''
 ```
@@ -89,7 +89,7 @@ sudo apt-get install qt5-default
 ### ia32-libs
 Older environments may complain that `ia32-libs` package has been removed.  See [this page](http://askubuntu.com/a/107249/412004) for more information.
 ```bash
-sudo apt-get install wine32
+sudo apt install wine32
 
 # keywords: ia32-libs package has been removed
 ```
