@@ -13,7 +13,7 @@ Whether it's a feature or a bug fix, you'll need to know exactly how you want to
 
 #### 2. Build your own copy of LMMS
 In order to try out the changes you make, you'll want a local copy of LMMS's source code that you build yourself.
-  * Decide which branch you'll work on. This can be tricky, so ask on **#devtalk** if you're unsure.
+  * Decide which branch you'll work on. This can be tricky, so ask on **#devtalk** if you're unsure. At time of writing, master branch is the best choice.
   * [Compile your working branch](https://github.com/LMMS/lmms/wiki/Compiling).
 
 #### 3. Set up your IDE
