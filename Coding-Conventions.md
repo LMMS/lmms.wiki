@@ -1,0 +1,130 @@
+Everybody has their own preferred style for writing code, however, in the interest of making the codebase easier to maintain, we request that the following conventions be observed. Code that is lifted from other projects does not need to be modified to match these rules – no need to fix what isn't broken.
+
+This convention page follows the requirements keywords of [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt). Requirements are seen as CAPITAL letter words.
+
+The majority of LMMS conventions follows the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style). Some conventions are repeated here, and if not noted here MAY fall under the Qt style.
+
+## Header Files and Include Statements
+
+### Header Guards
+Header guards MUST NOT begin with an underscore `_`. Identifiers that begin with an underscore + CAPITAL letter are reserved identifiers in C++. If you edit an older file which contains an improper header guard, please fix it to comply with guidelines.
+
+### Include Order
+The first `#include` in a `cpp` file MUST be its own related header file. Afterwards group `#include`s by type, where groups are separated by a newline, and ordered by name.
+```cpp
+// MySourceFile.cpp
+#include "MySourceFile.h"
+
+#include <QMap>
+#include <QString>
+
+#include "DataFile.h"
+#include "Engine.h"
+#include "GuiApplication.h"
+```
+
+## Naming
+
+### Type Names
+Types MUST begin with an uppercase letter.
+```cpp
+class ResourcesDB;
+enum MyEnum
+{
+...
+};
+typedef QList<AutomatableModel *> AutoModelList;
+```
+
+### Variable Names
+Variables SHOULD use camel case format, for example: `nextValue`.
+
+### Class Members
+1. Non-static member variables MUST be prefixed with `m_`
+1. Static variables MUST be prefixed with `s_`
+
+The remaining variable name MUST follow the Variable Names rule.
+```cpp
+float m_currentValue;
+static int s_quantization;
+```
+
+### Function Parameters
+Some older code prefixed function parameters with an underscore `_`. Function parameters MUST NOT be prefixed with an underscore anymore.
+
+## Formatting
+
+### Line Length
+Every line of text SHOULD be at most 80 characters long.
+
+### Indentation
+Tabs MUST be used for indentation. Instructions for configuring QtCreator can be [found here](https://github.com/LMMS/lmms/pull/2033#issuecomment-98895801).
+
+### Flow Control Statements
+Flow control statements (`if`, `else if`, `else`, `for`, `do`, `while`, and `switch`) MUST have a space between the keyword and the opening parenthesis.
+
+### True/False
+You MUST use the C++ `true`/`false` constants instead of the C-style `TRUE`/`FALSE`.
+```cpp
+b = TRUE; // BAD
+b = true; // GOOD
+```
+
+### Ternary Operator
+The ternary operator `? :` SHOULD be used only when it makes the code more readable or streamlined.
+
+### Whitespace
+#### Braces
+1. Spaces MUST NOT be added after an opening brace
+1. Spaces MUST NOT be added before a closing brace
+1. Flow control statements (`if`, `else if`, `else`, `for`, `do`, `while`, and `switch`) MUST use explicit blocking
+1. Block brackets SHOULD be on their own line
+```cpp
+// Spaces before/after brackets
+void doThis( int a ); // BAD
+void doThis(int a); // GOOD
+if ( m_sample > 0 ) // BAD
+if (m_sample > 0) // GOOD
+array[ offset ] // BAD
+array[offset] // GOOD
+
+// BAD - Example of not explicit blocking
+if (m_sample > 0)
+	--m_sample;
+// GOOD - Example of explicit blocking
+if (m_sample > 0)
+{
+	--m_sample;
+}
+// If the block can fit on one line, it is acceptable to format it as below
+if (m_sample > 0) { --m_sample; }
+```
+
+#### Return Statements
+Return statements MUST NOT have parenthesis around the returned value.
+```cpp
+return (bar); // BAD
+return bar; // GOOD
+```
+
+#### Semicolons
+Spaces MUST NOT be added before semicolons.
+```cpp
+return this ; // BAD
+return this; // GOOD
+```
+
+#### Infix Operators
+Spaces MUST be before and after infix operators (`=`, `+`, `-`, `*`, `/`, etc.).
+```cpp
+sub_note_key_base=base_note_key+octave_cnt*NOTES_PER_OCTAVE; // BAD
+sub_note_key_base = base_note_key + octave_cnt * NOTES_PER_OCTAVE; // GOOD
+```
+
+#### Ternary Operator
+If long ternary expressions don't fit on one line, they MUST be formatted as below. If the expressions are very long or convoluted, you SHOULD use if/else blocks instead.
+```cpp
+a == condition
+	? value
+	: otherValue;
+```
