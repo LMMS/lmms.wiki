@@ -62,6 +62,28 @@ If you want to send different things through one ringbuffer, identifiers before 
 
 A real time safe ringbuffer implementation using atomics can be found in the [ringbuffer repo](https://github.com/JohannesLorenz/ringbuffer), which LMMS could submodule.
 
+# Checking with stoat
+
+Calls of bad functions can be checked using [stoat](https://github.com/fundamental/stoat):
+
+* Prepare stoat once:
+  - `git clone git@github.com:JohannesLorenz/stoat.git -b johannes-fixes`
+  - `mkdir build && cd build && cmake -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ ..`
+  - `make` and then `make test`.
+* Mark any function from LMMS that must meet realtime requirements with `__attribute__((annotate("realtime")))` (right before the semicolon of the declaration). Good candidates are e.g.
+  - `EffectName::processAudioBuffer()` to check a single effect
+  - `AudioJack::staticProcessCallback()` to check the whole core (run with Jack)
+* `mkdir build-stoat && cd build-stoat` (you may have one for gcc or clang already, but the next one will be incompatible)
+* `cmake -DCMAKE_C_COMPILER=/path/to/your/stoat/repo/stoat-compile -DCMAKE_CXX_COMPILER=/path/to/your/stoat/repo/stoat-compile++ ..` (if you only want to check one plugin, combine this with `-DPLUGIN_LIST=<name of dir in plugin/ folder>`, e.g. `-DPLUGIN_LIST=SpectrumAnalyzer`). *Note*: If you entered the wrong compiler, you must remove the build directory and start over.
+* `make -j <cores>`
+* `touch whitelist2.txt`
+* `/path/to/your/stoat/repo/stoat -l /path/to/your/stoat/repo/build/libstoat.so -w whitelist2.txt -r ..`. The `-l` just gives stoat its libary. The `-w` tells stoat that all functions in `whitelist2.txt` are assumed realtime safe and shall not produce warnings. The `-r .` just tells it to scan your whole build dir.
+* Now for every error, you have different choices:
+  - If the function marked as "unsafe" should be safe (for Qt classe, check e.g. the Qt sources), add it to your whitelist
+  - If the function marked as "unsafe" can be unsafe, rewrite the code.
+* If you are finished with 0 errors, your code should be realtime safe in the sense of not calling any bad functions (only assuming you don't use non-direct-connected signals/slots). Keep your whitelist file, it will be needed later. Maybe it is worth to add some of the files to the [stoat](https://github.com/fundamental/stoat) project, or at least to LMMS.
+
+
 # Other minor things that only need to be done ONCE
 
 * [Use mlockall](https://github.com/zynaddsubfx/zynaddsubfx/commit/b5f6a4049a4b9daaacdcc9861f94c2be0d658a58) once in LMMS to keep all memory resident
