@@ -17,4 +17,5 @@ Currently, we don't have a defined set of tests every code should pass. However,
  * Try to randomly change knobs and values while the track is playing and look for crashes. 
  * Create a new automation track, and try to connect a few models. 
  * Export the project into an audio file and make sure was exported properly. 
+ * Poke at things relevant to the PR.
  * Add your ideas here.   
