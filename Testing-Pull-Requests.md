@@ -13,6 +13,10 @@ Look for pull requests with the "[needs testing](https://github.com/LMMS/lmms/pu
 ### What's testing?
 Currently, we don't have a defined set of tests every code should pass. However, we will try to define it here. Until then, in addition to the tests below, try using it like usual and look for strange responses / bugs / crashes. 
 
+
+### Found something? 
+Great! That's one less undiscovered bug in lmms. Now post a comment explaining what is the bug, what is your platform, and what to do to reproduce the problem.  
+
 # Tests list
  * Load a project file (TODO: attach a complex project file), make sure it plays corrects, and saves correctly. 
  * Try to randomly change knobs and values while the track is playing and look for crashes. 
