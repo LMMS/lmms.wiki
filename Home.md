@@ -9,6 +9,7 @@
  * [Issue tracker](../issues)
  * [[Reporting Issues]]
  * [[Creating a localization]]
+ * [[Testing Pull Requests]]
  * [[Reviewing Pull Requests]]
  * [[Becoming a coder]]
  * [[Becoming a Theme Developer]]
