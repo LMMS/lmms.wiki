@@ -5,6 +5,7 @@ That's where you come in, if you want to help to make LMMS more stable and speed
 
 ## Requirements: 
 * Have a working computer with internet access
+(No need to build anything, we have everything ready :smile:)
 
 # What to do? 
 Look for pull requests with the "[needs testing](https://github.com/LMMS/lmms/pulls?q=is%3Apr+is%3Aopen+label%3A%22needs+testing%22)" label. Look for @lmmsbot's comment, download and install lmms according to your OS and begin testing!
