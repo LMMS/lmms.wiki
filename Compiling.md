@@ -29,6 +29,8 @@ If a package is not available for your platform, you may need to [manually insta
 ### Dependencies Quickstart
 Recommended.  Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
 
+Qt 5.6+ is required on the `master` branch. If you're using Linux and your distribution only ships older Qt versions, install Qt using the official installer at https://www.qt.io/download-open-source.
+
 | Ubuntu | Debian | Fedora | openSUSE | Arch | macOS | Windows |
 |--------|--------|--------|----------|------|-------|---------|
 | [Qt5](dependencies-ubuntu#qt5), [Qt4](dependencies-ubuntu#qt4) | [Qt5](dependencies-debian#qt5), [Qt4](dependencies-debian#qt4) | [Qt5](dependencies-fedora#qt5),[Qt4](dependencies-fedora#qt4) | [Qt5](dependencies-opensuse#qt5), [Qt4](dependencies-opensuse#qt4) | [Qt5](dependencies-arch) | [Qt5](dependencies-macos#qt5), [Qt4](dependencies-macos#qt4-macos) | [crosscompile](dependencies-windows#ubuntu-cross-compile), [msys2](dependencies-windows#windows-os), [MSVC](dependencies-windows#msvc) |
@@ -57,7 +59,7 @@ Alternately, you may download and compile each dependency manually.  This is rec
 
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
-| ✔️ | [`Qt5`](http://qt.io) | `>=5.0.0` | Recommended over Qt4, see [Using Qt5](#using-qt5) below. |
+| ✔️ | [`Qt5`](http://qt.io) | `>=5.6` on `master`, `>=5.0` on `stable-1.2` | Recommended over Qt4, see [Using Qt5](#using-qt5) below. |
 | ✔️ | [`Qt4`](http://qt.io) | `>=4.3.0` | Optional instead of Qt5, `>=4.4.x` recommended | 
 | ✔️ | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) | `>=1.0.11` | Reading and writing sound files, `>=1.0.18` for [`lmms>=master`](../tree/master)(`>=1.0.26` for FLAC compression level setting for `lmms>=master`) |
 | ✔️ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
