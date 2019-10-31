@@ -16,6 +16,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Shmuel Hazan | [`@reflexe`](https://github.com/reflexe) | 🇮🇱 / 🇵🇸 | 2017 | Core C++ / Building and CI / Audio devices |
 | Uros Maravic | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
 | "Lost Robot" | [`@DouglasDGI`](https://github.com/DouglasDGI) | 🇺🇸 | 2019 | Audio Plugin Development |
+| Felix Schülke | [`@fschuelke`](https://github.com/fschuelke | 🇩🇪 | 2019 | Feature development (ocasionally plugin development) |
 
 ... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
 
