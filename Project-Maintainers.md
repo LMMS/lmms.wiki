@@ -15,6 +15,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | "qnebra" | [`@qnebra`](https://github.com/qnebra) | 🇵🇱 | 2018 | Support (Facebook) |
 | Shmuel Hazan | [`@reflexe`](https://github.com/reflexe) | 🇮🇱 / 🇵🇸 | 2017 | Core C++ / Building and CI / Audio devices |
 | Uros Maravic | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
+| "Lost Robot" | [`@DouglasDGI`](https://github.com/DouglasDGI) | 🇺🇸 | 2019 | Audio Plugin Development |
 
 ... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
 
