@@ -8,7 +8,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Ian Sannar | [`@iansannar`](https://github.com/iansannar) | 🇺🇸 | 2014 | YouTube, [Support](https://lmms.io/chat) |
 | Lukas W | [`@lukas-w`](https://github.com/lukas-w) | 🇩🇪 | 2014? | Project Organization, Core C++, Project/Site Administration |
 | Oskar Wallgren | [`@zonkmachine`](https://github.com/zonkmachine) | 🇸🇪 | 2014? | Bug Fixing, Testing, [Support](https://lmms.io/chat) |
-| "SecondFlight" | [`@SecondFlight`](https://github.com/secondflight) | 🇺🇸 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
+| "Joshua Wade" | [`@SecondFlight`](https://github.com/secondflight) | 🇺🇸 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
 | Shuyu Liu | [`@liushuyu`](https://github.com/liushuyu) | 🇨🇦 / 🇨🇳 | 2016 | Translations, Branching, Website Development/Administration |
 | "Spekular" | [`@Spekular`](https://github.com/iansannar) | 🇸🇪 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸 | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
