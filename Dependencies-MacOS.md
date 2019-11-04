@@ -31,6 +31,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
 
+<details>
+<summary>Building on macOS 10.8</summary>
 
 ## 10.8
 
@@ -64,6 +66,8 @@ Then apply some manual patches
    curl -O https://gist.githubusercontent.com/tresf/ad797cb09259bff388d8e9beb939a080/raw/88182a0d174d706c006f6b7417c5e6a1c6882fe9/rpmalloc.c.diff
    patch ~/lmms/src/3rdparty/rpmalloc/rpmalloc/rpmalloc/rpmalloc.c rpmalloc.c.diff
    ```
+
+</details>
 
 ## Qt4
    ```bash
