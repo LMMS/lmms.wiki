@@ -34,9 +34,12 @@
 <details>
 <summary>Building on macOS 10.8</summary>
 
-## 10.8
-
 **Note:** This section is for macOS 10.8 only. 
+
+### Remove GIG
+* To prevent a crash,  needs to be disabled via `-DWANT_GIG=False`
+
+### 10.8 Custom Steps
    ```bash
    sudo mv /usr/bin/git /usr/bin/git.old && sudo ln -s /usr/local/bin/git /usr/bin/git # TLS1.0 was highest the OS provided, use brew version instead
    brew reinstall --build-from-source https://gist.githubusercontent.com/tresf/9b87883886f691d0e6711f8c71d362a4/raw/stk.rb
