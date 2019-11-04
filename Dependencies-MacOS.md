@@ -36,9 +36,6 @@
 
 **Note:** This section is for macOS 10.8 only. 
 
-### Remove GIG
-* To prevent a crash,  needs to be disabled via `-DWANT_GIG=False`
-
 ### 10.8 Custom Steps
    ```bash
    sudo mv /usr/bin/git /usr/bin/git.old && sudo ln -s /usr/local/bin/git /usr/bin/git # TLS1.0 was highest the OS provided, use brew version instead
