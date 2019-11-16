@@ -106,6 +106,12 @@ pacman -S git mingw-w64-x86_64-pkg-config make cmake wget p7zip gzip tar binutil
 ```
 Qt5 hasn't been tested and will likely cause problems but can be provided by installing `mingw-w64-x86_64-qt5 mingw-w64-i686-qt5` instead of qt4 packages.
 
+**Qt5 egg**
+```
+# Download and install dependencies (about 1.6GB, 8.2GB installed)
+pacman -S git mingw-w64-x86_64-pkg-config make cmake wget p7zip gzip tar binutils mingw-w64-x86_64-qt5 mingw-w64-i686-qt5 gdb diffutils perl-List-MoreUtils perl-XML-Parser
+```
+
 ### Setup Remaining Dependencies
 Using `Mingw-w64` from Start Menu (or manually via `mingw64.exe`).  
 
