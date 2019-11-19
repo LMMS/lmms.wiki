@@ -209,7 +209,7 @@ For a comprehensive tutorial, see also [[Debugging LMMS]]
    # -- OR for better performance --
    cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=../target/
    # re-run the build
-   sudo make -j4
+   make -j4
    ``` 
 ### Debugging with `gdb`
 Assuming you have `gcc` (most common), you'll need `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
