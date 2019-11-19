@@ -180,7 +180,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
    ```bash
    # from "lmms/build" directory
-   sudo make -j4
+   make -j4
    ```
 
 ... and then run by calling:
