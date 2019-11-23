@@ -62,7 +62,9 @@ If LMMS is fixed, great.  If it doesn't, search for Qt conflicts:
 If that doesn't work you can ask in our `#support` channel on [Discord](https://lmms.io/chat).
 
 ## Linux
-Sorry, there's nothing here yet!  Please help by [contributing](https://lmms.io/get-involved/) or ask in our `#support` channel on [Discord](https://lmms.io/chat).
+
+* VSTs GUI does not display
+   * Try to launch using `LIBGL_ALWAYS_SOFTWARE=1`.  See also [#5323](https://github.com/LMMS/lmms/issues/5323)
 
 
 ## MacOS
