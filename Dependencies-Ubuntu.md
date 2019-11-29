@@ -93,3 +93,15 @@ sudo apt install wine32
 
 # keywords: ia32-libs package has been removed
 ```
+
+### Using `build-dep`
+
+If you are unable to build LMMS after following the steps above, you may want to try `apt-get`'s `build-dep` command.
+
+This command will install required dependencies for a package.
+
+1. Edit `/etc/apt/sources.list`, and uncomment any `deb-src` entries.
+2. `sudo apt update`
+3. `sudo apt build-dep lmms`
+
+__Remember to comment out `deb-src` entries in `/etc/apt/sources.list` when you are finished, or all subsequent `apt update` commands will take twice as long__ 
