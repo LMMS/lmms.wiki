@@ -70,7 +70,7 @@ Write your LADSPA plugin as usual. Move it to one of the directories from the se
 
 ## Lv2 plugins ##
 
-Write your Lv2 plugin as usual. Set the variable `LV2_PATH` apropriately.
+Write your Lv2 plugin as usual. Install it to the unique Lv2 plugin folder (TODO: where is that?).
 
 ## SPA plugins ##
 
