@@ -64,7 +64,7 @@ Tabs MUST be used for indentation. Instructions for configuring QtCreator can be
 Flow control statements (`if`, `else if`, `else`, `for`, `do`, `while`, and `switch`) MUST have a space between the keyword and the opening parenthesis.
 
 ### True/False
-You MUST use the C++ `true`/`false` constants instead of the C-style `TRUE`/`FALSE`.
+You MUST use the `true`/`false` keywords instead of non-standard macros.
 ```cpp
 b = TRUE; // BAD
 b = true; // GOOD
