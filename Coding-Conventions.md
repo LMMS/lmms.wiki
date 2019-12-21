@@ -55,7 +55,7 @@ Some older code prefixed function parameters with an underscore `_`. Function pa
 ## Formatting
 
 ### Line Length
-Every line of text SHOULD be at most 80 characters long.
+Every line of text SHOULD be at most 120 characters long.
 
 ### Indentation
 Tabs MUST be used for indentation. Instructions for configuring QtCreator can be [found here](https://github.com/LMMS/lmms/pull/2033#issuecomment-98895801).
