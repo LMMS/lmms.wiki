@@ -1,5 +1,3 @@
-## Qt5
-
 ```bash
 # For VST support
 sudo dpkg --add-architecture i386
@@ -13,16 +11,6 @@ libfltk1.3-dev fluid libpulse-dev libfluidsynth-dev libfftw3-dev \
 libxcb-keysyms1-dev libxcb-util0-dev libgig-dev libmp3lame-dev \
 libwine-dev qt5-default libqt5x11extras5-dev qttools5-dev qtbase5-private-dev \
 gcc-multilib g++-multilib libwine-dev:i386 wine32 libxml-parser-perl liblist-moreutils-perl
-```
-
-## Qt4
-
-```bash
-sudo apt install cmake ladspa-sdk libsamplerate0-dev libsdl1.2-dev \
-libsndfile1-dev libvorbis-dev libmp3lame-dev libjack-dev libstk0-dev libfltk1.3-dev \
-fluid libasound2-dev git libpulse-dev libfluidsynth-dev libfftw3-dev \
-portaudio19-dev libgig-dev libwine-dev qt4-qmake libqt4-dev libxcb-keysyms1-dev \
-libxcb-util0-dev libxml-parser-perl liblist-moreutils-perl
 ```
 
 ### VST
