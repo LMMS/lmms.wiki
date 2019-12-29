@@ -17,7 +17,6 @@
    ```
    > \*Alternately, you may use [MacPorts](https://macports.org/) instead.
 
-## Qt5
    ```bash
    brew install git cmake pkgconfig fftw libogg libvorbis lame libsndfile libsamplerate jack \
    fluid-synth sdl libgig libsoundio stk portaudio node fltk qt5 glib
@@ -68,15 +67,6 @@ Then apply some manual patches
    ```
 
 </details>
-
-## Qt4
-   ```bash
-   brew tap cartr/qt4
-   brew tap-pin cartr/qt4
-
-   brew install git cmake pkgconfig fftw libogg libvorbis lame libsndfile libsamplerate jack \
-   fluid-synth sdl libgig libsoundio stk portaudio node fltk qt@4
-   ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
