@@ -1,6 +1,5 @@
 **Note:** For cross-compiling Windows binaries on Linux, please see [Windows Dependencies](dependencies-windows) instead.
 
-## Qt5
 ```bash
 sudo apt install build-essential cmake libsndfile1-dev libfftw3-dev \
 libvorbis-dev libogg-dev libmp3lame-dev libasound2-dev libjack-jackd2-dev \
@@ -42,14 +41,6 @@ sudo add-apt-repository -y ppa:kxstudio-debian/libs
 sudo add-apt-repository -y ppa:kxstudio-debian/apps
 sudo apt update
 sudo apt install -y carla
-```
-
-## Qt4
-```bash
-sudo apt install build-essential cmake libsndfile1-dev libfftw3-dev \
-libvorbis-dev libogg-dev libmp3lame-dev libasound2-dev libjack-jackd2-dev \
-libsamplerate0-dev libsdl-dev libstk0-dev stk libfluidsynth-dev portaudio19-dev \
-libfltk1.3-dev libxinerama-dev libxft-dev libgig-dev git libqt4-dev 
 ```
 
  * Don't forget to install libraries for VST support [here](#vst) and Carla support [here](#carla)
