@@ -1,14 +1,3 @@
-# Qt4
-On Fedora 25:
-```
-dnf install git qt4-devel libsndfile-devel fftw3-devel libvorbis-devel \
-    libsamplerate-devel libogg-devel stk-devel fltk-devel doxygen \
-    alsa-lib-devel pulseaudio-libs-devel zynaddsubfx \
-    wine.i686 wine-devel.i686 glibc-devel.i686 perl-List-MoreUtils
-
-```
-
-# Qt5
 ```bash
 sudo dnf install git qt5-devel libsndfile-devel fftw3-devel libvorbis-devel \
      libsamplerate-devel libogg-devel stk-devel fltk-devel fltk-fluid \
