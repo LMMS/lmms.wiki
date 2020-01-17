@@ -18,5 +18,6 @@ libqt5-qtbase-private-headers-devel libqt5-qtx11extras-devel
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
 
+You will also need the perl `List::MoreUtils` module which can be installed with cpan, or with the zypper `perl-List-MoreUtils` package.
 ## Troubleshooting
 &nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
