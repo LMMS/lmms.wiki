@@ -16,13 +16,17 @@ The GSoC student must use Discord for communicating with the team.
 
 **Description**
 
-LMMS is an audio sequencer. When a program computes audio, runtime is crucial, and "realtime safety" is desired, which means the audio is being delivered in time to the soundcard, without any latency (see e.g. [this article from Ross Bencina](http://www.rossbencina.com/code/real-time-audio-programming-101-time-waits-for-nothing)). Historically, not everything in LMMS is realtime safe.
+LMMS is an audio sequencer. When a program computes audio, runtime is crucial, and "realtime safety" is desired, which means the audio is being delivered in time to the soundcard, with low latency. Every X ms you must deliver some output - having a system that's fast is great, but having a system that's consistent is more important, non-realtime programming focuses on total system throughput, but for a realtime system it's the worst case behavior that's important as users will care about any time the timing requirement is violated, not just the average number of times.
 
-A couple of C/C++ functions or operators can not guarantee realtime-safety and must not be called. There is a tool "[stoat](https://github.com/fundamental/stoat)" that has a whitelist of allowed functions and thus finds all potentially dangerous functions in LMMS. Calls to such functions must be replaced with realtime safe code. There are [different techniques](https://github.com/LMMS/lmms/wiki/Realtime-conventions), which include
+Control systems are a great way of illustrating the task, e.g. if you have a system that controls a car's airbags it *must* be able to respond to input within a given window of time, not just usually respond.
+
+Historically, not everything in LMMS is realtime safe. A couple of C/C++ functions or operators can not guarantee realtime-safety and must not be called. There is a tool "[stoat](https://github.com/fundamental/stoat)" that has a whitelist of allowed functions and thus finds all potentially dangerous functions in LMMS. Calls to such functions must be replaced with realtime safe code. There are [different techniques](https://github.com/LMMS/lmms/wiki/Realtime-conventions), which include
 
 * Replacing allocations by fixed size arrays or allocators in other threads
 * Replacing mutexes by atomics
 * Replacing more difficult data exchange between threads by ringbuffers
+
+For more detailed information, see e.g. [this article from Ross Bencina](http://www.rossbencina.com/code/real-time-audio-programming-101-time-waits-for-nothing). 
 
 When speaking of LMMS, we currently mean the LMMS core, i.e. everything except the plugins. Making all plugins realtime safe can be a bonus task, but is not required and it seems unlikely that many plugins can be made realtime safe in the given time.
 
