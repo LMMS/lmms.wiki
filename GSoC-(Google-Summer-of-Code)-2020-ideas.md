@@ -4,7 +4,9 @@ This page is being used to collect ideas and proposals for GSoC 2020 projects.
 
 ### Requirements
 
-The GSoC student must use Discord for communicating with the team.
+The GSoC student must
+* use Discord for communicating with the team.
+* have/create a github.com account.
 
 ### Preparation
 
