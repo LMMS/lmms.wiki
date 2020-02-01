@@ -1,5 +1,7 @@
 This page is being used to collect ideas and proposals for GSoC 2020 projects.
 
+**Important: If you change the URL of this file, you must change the link in the GSoC dashboard**
+
 ## General info
 
 ### Requirements
