@@ -13,7 +13,7 @@
 * [Debugging](#debugging)
 * [Packaging](#packaging)
    * [Windows Installer - nsis](#windows-packaging)
-   * [MacOS Installer - appdmg](macos-packaging)
+   * [MacOS Installer - appdmg](#macos-packaging)
    * [Linux Installer - makeself](#linux-packaging)
 
 <br><!-- End Section --><br>
