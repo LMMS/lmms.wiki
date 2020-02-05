@@ -12,9 +12,9 @@
 * [Compiling](#compiling)
 * [Debugging](#debugging)
 * [Packaging](#packaging)
-   * [Windows Installer - nsis](#packaging-windows)
-   * [MacOS Installer - appdmg](#packaging-macos)
-   * [Linux Installer - makeself](#packaging-linux)
+   * [Windows Installer - nsis](#windows-packaging)
+   * [MacOS Installer - appdmg](macos-packaging)
+   * [Linux Installer - makeself](#linux-packaging)
 
 <br><!-- End Section --><br>
 
