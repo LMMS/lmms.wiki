@@ -13,7 +13,7 @@ The GSoC student must
 ### Preparation
 
 * Check our [coding conventions](https://github.com/LMMS/lmms/wiki/Coding-conventions)
-* Join our LMMS discord channel and say hello (you'll find it on [out website](https://lmms.io/))
+* Join our LMMS discord channel and say hello (you'll find it on [our website](https://lmms.io/))
 * You can try solving an easy task from our [issue list](https://github.com/LMMS/lmms/issues) (e.g. one of the "[good first issues](https://github.com/LMMS/lmms/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)")
 
 ## Project: Make LMMS realtime-safe
@@ -42,7 +42,7 @@ When speaking of LMMS, we currently mean the LMMS core, i.e. everything except t
 
 **Skills preferred** C/C++, git
 
-**Possible mentors** Johannes (Johannes Lorenz)
+**Possible mentors** [`@JohannesLorenz`](https://github.com/JohannesLorenz) (Johannes Lorenz), [`@PhysSong`](https://github.com/PhysSong) (Hyunjin Song)
 
 **Difficulty** Moderate
 
