@@ -4,11 +4,10 @@
 ## Contents
  * [**Cross-compiling on Ubuntu**](#ubuntu-cross-compile)
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
-    * [Setup 32-bit Dependencies](#32-bit)
-    * [Setup 64-bit Dependencies](#64-bit)
+    * [Installing Dependencies](#mingw-dependencies)
  * [**Compiling on Windows using MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
-    * [Installing dependencies](#installing-dependencies)
+    * [Installing Dependencies](#installing-dependencies)
     * [Compile using Qt Creator](#compile-using-qt-creator)
     * [Compile using the command line](#compile-using-the-command-line)
 
@@ -19,25 +18,26 @@ Configure a `mingw-w64` cross-compilation environment for building Windows binar
 
 ### Setup PPA
 ```bash
+# For Ubuntu 18.04 "Bionic"
+sudo add-apt-repository ppa:tobydox/mingw-w64
+sudo apt-get update
+
 # For Ubuntu 14.04 "Trusty"
 sudo add-apt-repository ppa:tobydox/mingw-x-trusty
 sudo apt-get update
 ```
 
-### 32-bit
-Using Qt5 (`lmms>=1.2.0`)
+### Mingw Dependencies
 ```bash
-sudo apt-get install git cmake mingw32-x-sdl mingw32-x-libvorbis mingw32-x-lame \
-mingw32-x-fluidsynth mingw32-x-stk mingw32-x-glib2 mingw32-x-portaudio \
-mingw32-x-libsndfile mingw32-x-fftw mingw32-x-flac mingw32-x-fltk \
-mingw32-x-libgig mingw32-x-libsamplerate mingw32-x-pkgconfig \
-mingw32-x-binutils mingw32-x-gcc mingw32-x-runtime mingw32-x-qt5base \
-nsis qt4-linguist-tools
-```
+# For Ubuntu 18.04 "Bionic"
+sudo apt-get install git cmake sdl-mingw-w64 libvorbis-mingw-w64 lame-mingw-w64 \
+fluidsynth-mingw-w64 stk-mingw-w64 glib2-mingw-w64 portaudio-mingw-w64 \
+libsndfile-mingw-w64 fftw-mingw-w64 flac-mingw-w64 fltk-mingw-w64 \
+libgig-mingw-w64 libsamplerate-mingw-w64 libz-mingw-w64-dev \
+binutils-mingw-w64 gcc-mingw-w64 libsoundio-mingw-w64 \
+qt5base-mingw-w64 gcc-mingw-w64-i686 nsis qttools5-dev-tools
 
-### 64-bit
-Using Qt5 (`lmms>=1.2.0`)
-```bash
+# For Ubuntu 14.04 "Trusty"
 sudo apt-get install git cmake mingw64-x-sdl mingw64-x-libvorbis mingw64-x-lame \
 mingw64-x-fluidsynth mingw64-x-stk mingw64-x-glib2 mingw64-x-portaudio \
 mingw64-x-libsndfile mingw64-x-fftw mingw64-x-flac mingw64-x-fltk \
@@ -45,6 +45,24 @@ mingw64-x-libgig mingw64-x-libsamplerate mingw64-x-pkgconfig \
 mingw64-x-binutils mingw64-x-gcc mingw64-x-runtime mingw64-x-libsoundio \
 mingw64-x-qt5base mingw32-x-gcc mingw32-x-qt5base nsis qt4-linguist-tools
 ```
+
+<details>
+<summary>Click for 32-bit dependencies</summary>
+
+### 32-bit
+```bash
+# For Ubuntu 18.04 "Bionic"
+Sorry, 32-bit instructions are not available for 18.04
+
+# For Ubuntu 14.04 "Trusty"
+sudo apt-get install git cmake mingw32-x-sdl mingw32-x-libvorbis mingw32-x-lame \
+mingw32-x-fluidsynth mingw32-x-stk mingw32-x-glib2 mingw32-x-portaudio \
+mingw32-x-libsndfile mingw32-x-fftw mingw32-x-flac mingw32-x-fltk \
+mingw32-x-libgig mingw32-x-libsamplerate mingw32-x-pkgconfig \
+mingw32-x-binutils mingw32-x-gcc mingw32-x-runtime mingw32-x-qt5base \
+nsis qt4-linguist-tools
+```
+</details>
 
 ## Windows MSVC
 Warning, MSVC building is still experimental.  Some plugins aren't available when compiling with MSVC.
