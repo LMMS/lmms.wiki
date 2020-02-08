@@ -8,7 +8,6 @@
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
     * [Setup 32-bit Dependencies](#32-bit)
     * [Setup 64-bit Dependencies](#64-bit)
-    * [Setup Qt4 (Optional)](#qt4)
  * [**Compiling on Windows using MSYS**](#windows-msys)
     * [Setup Shell](#setup-shell)
     * [Setup Basic Build Environment](#setup-basic-build-environment)
@@ -53,17 +52,6 @@ mingw64-x-libgig mingw64-x-libsamplerate mingw64-x-pkgconfig \
 mingw64-x-binutils mingw64-x-gcc mingw64-x-runtime mingw64-x-libsoundio \
 mingw64-x-qt5base mingw32-x-gcc mingw32-x-qt5base nsis qt4-linguist-tools
 ```
-
-### Qt4
-If Qt4 is required (`lmms<=1.2.0`)
-```
-sudo apt-get install mingw32-x-qt mingw64-x-qt
-```
-### Cross-compile on later version of Ubuntu
-If you want to cross-compile LMMS on Ubuntu later than Trusty(ex. Xenial, Artful), you need to install [libisl10](https://packages.ubuntu.com/trusty/libisl10) to resolve dependencies.
-
-&nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
-<br><!-- End Section--><br>
 
 ## Windows MSVC
 Warning, MSVC building is still experimental.  Some plugins aren't available when compiling with MSVC.
