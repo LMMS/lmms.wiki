@@ -39,6 +39,7 @@ Qt 5.6+ is required on the `master` branch. If you're using Linux and your distr
 * [macOS](dependencies-macos)
 * [Windows](dependencies-windows#windows-msvc)
    * Cross-compile using [mingw](dependencies-windows#ubuntu-cross-compile)
+
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 
 ### Dependencies Detailed
