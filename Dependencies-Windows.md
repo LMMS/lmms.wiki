@@ -1,18 +1,11 @@
 ## Background
- * The `mingw-w64` cross-compiler is required for building a Windows binary, even on Windows.
- * Cross-compiled dependencies are available via [Ubuntu PPA](#setup-ppa), or may be compiled manually or [using a helper script](#setup-remaining-dependencies)
- * Steps are provided for [Ubuntu Linux](#ubuntu-cross-compile) and [Windows OS](#windows-os)
+ * Steps are provided for [Ubuntu](#ubuntu-cross-compile) and [Windows](#windows-os)
 
 ## Contents
  * [**Cross-compiling on Ubuntu**](#ubuntu-cross-compile)
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
     * [Setup 32-bit Dependencies](#32-bit)
     * [Setup 64-bit Dependencies](#64-bit)
- * [**Compiling on Windows using MSYS**](#windows-msys)
-    * [Setup Shell](#setup-shell)
-    * [Setup Basic Build Environment](#setup-basic-build-environment)
-    * [Setup Remaining Dependencies](#setup-remaining-dependencies)
-    * [Setup Additional Workarounds](#setup-additional-workarounds)
  * [**Compiling on Windows using MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
     * [Installing dependencies](#installing-dependencies)
