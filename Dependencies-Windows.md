@@ -65,9 +65,83 @@ If you want to cross-compile LMMS on Ubuntu later than Trusty(ex. Xenial, Artful
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
 
+## Windows MSVC
+Warning, MSVC building is still experimental.  Some plugins aren't available when compiling with MSVC.
+
+Use the `master` branch, MSVC is not supported on `stable-1.2`.
+
+```bat
+git clone -b master https://github.com/LMMS/lmms.git
+```
+
+### Prerequisites
+
+1. Install Visual Studio Community from here: https://www.visualstudio.com/downloads/
+2. Install Qt Open Source version from here: https://www.qt.io/download
+   Select the newest Qt version for MSVC 2017 or MSVC 2015, installing Qt Creator is recommended. If you want to build for 64bit, make sure to install Qt 32bit as well to support 32bit VSTs. Because Qt doesn't offer any 32bit binaries for MSVC 2017, you'll have to install Qt for MSVC 2015 instead. This is fine as MSVC 2017 can safely link against binaries compiled with MSVC 2015.
+3. Install CMake from here: https://cmake.org/download/
+4. Installl Git
+
+### Installing dependencies
+
+1. Install Vcpkg:
+   ```bat
+   git clone https://github.com/Microsoft/vcpkg
+   cd vcpkg
+   .\bootstrap-vcpkg.bat
+   ```
+2. Install LMMS dependencies using Vcpkg:
+   ```
+   .\vcpkg install fftw3 libsamplerate libsndfile sdl2
+   ```
+   If targeting 64bit, add the option `--triplet x64-windows`.
+
+### Compile using Qt Creator
+
+Skip to the [next section](#compile-using-the-command-line) if you want to use the command line instead.
+
+1. Open up Qt Creator
+2. Go to <kbd>Tools</kbd>-><kbd>Options</kbd>->`Build & Run`->`Kits`. Qt Creator should have detected your Qt installation automatically. We need to make adjustments to it so that CMake finds the libraries installed using Vcpkg. Select the detected kit and click <kbd>Change...</kbd> next to "CMake configuration":
+
+   ![](https://user-images.githubusercontent.com/2879917/41245398-36be3486-6da8-11e8-96b9-8ca98b227404.png)
+
+3. Assuming Vcpkg is installed at `C:\vcpkg`, add `;C:\vcpkg\installed\x64-windows` to the line starting with `CMAKE_PREFIX_PATH`:
+
+   ![](https://user-images.githubusercontent.com/2879917/41245528-86437dfe-6da8-11e8-9a10-4c1d898dfbf9.png)
+
+4. Exit the options and open `CMakeLists.txt`.
+
+### Compile using the command line
+
+Configure using CMake. This assumes you are using MSVC2017, installed Qt 5.9.5 MSVC 2015 64bit & 32bit using the default path and installed Vcpkg to `C:\vcpkg`. Change paths accordingly.
+
+```bat
+cd lmms
+mkdir build
+cd build
+cmake .. -DCMAKE_PREFIX_PATH=C:\Qt\5.9.5\msvc2015_64 -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_GENERATOR="Visual Studio 15 2017 Win64"
+```
+If you've build and installed qt5 in vcpkg, you don't need to specify CMAKE_PREFIX_PATH. CMake will find the version inside vcpkg
+
+If configuring succeeded, compile using
+```bat
+cmake --build . --config Release
+```
+### Compile using MSVC IDE
+If you completed the first cmake command in the section above, it will have also created lmms.sln in your build directory. 
+ 
+By default when you generate an msvc solution file, cmake will be configured for release. This means the release version of the libraries in vcpkg will be used even if you choose debug in visual studio. You can use a utility like cmake-gui to change the build type from release to debug and then configure and generate again.
+
+You can also use cmake-gui to create the initial solution file. When you configure for the first time, select your compiler and select the option: Select toolchain file for cross-compiling. The file you should be using is `<vcpkg-install-path>\scripts\buildsystems\vcpkg.cmake`
+<br><!-- End Section--><br>
 
 ## Windows MSYS
-Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/) from Start Menu
+⚠️ Warning: This tutorial is very outdated and is left here for reference only.
+Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/) from Start Menu.
+
+<details>
+<summary>I know what I'm doing, show the tutorial</summary>
+
 
 ### Setup Shell
 
@@ -147,75 +221,8 @@ mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
+</details>
 
-## Windows MSVC
-Warning, MSVC building is still experimental.  Some plugins aren't available when compiling with MSVC.
-
-Use the `master` branch, MSVC is not supported on `stable-1.2`.
-
-```bat
-git clone -b master https://github.com/LMMS/lmms.git
-```
-
-### Prerequisites
-
-1. Install Visual Studio Community from here: https://www.visualstudio.com/downloads/
-2. Install Qt Open Source version from here: https://www.qt.io/download
-   Select the newest Qt version for MSVC 2017 or MSVC 2015, installing Qt Creator is recommended. If you want to build for 64bit, make sure to install Qt 32bit as well to support 32bit VSTs. Because Qt doesn't offer any 32bit binaries for MSVC 2017, you'll have to install Qt for MSVC 2015 instead. This is fine as MSVC 2017 can safely link against binaries compiled with MSVC 2015.
-3. Install CMake from here: https://cmake.org/download/
-4. Installl Git
-
-### Installing dependencies
-
-1. Install Vcpkg:
-   ```bat
-   git clone https://github.com/Microsoft/vcpkg
-   cd vcpkg
-   .\bootstrap-vcpkg.bat
-   ```
-2. Install LMMS dependencies using Vcpkg:
-   ```
-   .\vcpkg install fftw3 libsamplerate libsndfile sdl2
-   ```
-   If targeting 64bit, add the option `--triplet x64-windows`.
-
-### Compile using Qt Creator
-
-Skip to the [next section](#compile-using-the-command-line) if you want to use the command line instead.
-
-1. Open up Qt Creator
-2. Go to <kbd>Tools</kbd>-><kbd>Options</kbd>->`Build & Run`->`Kits`. Qt Creator should have detected your Qt installation automatically. We need to make adjustments to it so that CMake finds the libraries installed using Vcpkg. Select the detected kit and click <kbd>Change...</kbd> next to "CMake configuration":
-
-   ![](https://user-images.githubusercontent.com/2879917/41245398-36be3486-6da8-11e8-96b9-8ca98b227404.png)
-
-3. Assuming Vcpkg is installed at `C:\vcpkg`, add `;C:\vcpkg\installed\x64-windows` to the line starting with `CMAKE_PREFIX_PATH`:
-
-   ![](https://user-images.githubusercontent.com/2879917/41245528-86437dfe-6da8-11e8-9a10-4c1d898dfbf9.png)
-
-4. Exit the options and open `CMakeLists.txt`.
-
-### Compile using the command line
-
-Configure using CMake. This assumes you are using MSVC2017, installed Qt 5.9.5 MSVC 2015 64bit & 32bit using the default path and installed Vcpkg to `C:\vcpkg`. Change paths accordingly.
-
-```bat
-cd lmms
-mkdir build
-cd build
-cmake .. -DCMAKE_PREFIX_PATH=C:\Qt\5.9.5\msvc2015_64 -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake -DCMAKE_GENERATOR="Visual Studio 15 2017 Win64"
-```
-If you've build and installed qt5 in vcpkg, you don't need to specify CMAKE_PREFIX_PATH. CMake will find the version inside vcpkg
-
-If configuring succeeded, compile using
-```bat
-cmake --build . --config Release
-```
-### Compile using MSVC IDE
-If you completed the first cmake command in the section above, it will have also created lmms.sln in your build directory. 
- 
-By default when you generate an msvc solution file, cmake will be configured for release. This means the release version of the libraries in vcpkg will be used even if you choose debug in visual studio. You can use a utility like cmake-gui to change the build type from release to debug and then configure and generate again.
-
-You can also use cmake-gui to create the initial solution file. When you configure for the first time, select your compiler and select the option: Select toolchain file for cross-compiling. The file you should be using is `<vcpkg-install-path>\scripts\buildsystems\vcpkg.cmake`
 
 ## Troubleshooting
 
