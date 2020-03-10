@@ -30,7 +30,7 @@ sudo apt-get update
 ### Mingw Dependencies
 ```bash
 # For Ubuntu 18.04 "Bionic"
-sudo apt-get install git cmake sdl-mingw-w64 libvorbis-mingw-w64 lame-mingw-w64 \
+sudo apt-get install git cmake sdl-mingw-w64 sdl2-mingw-w64 libvorbis-mingw-w64 lame-mingw-w64 \
 fluidsynth-mingw-w64 stk-mingw-w64 glib2-mingw-w64 portaudio-mingw-w64 \
 libsndfile-mingw-w64 fftw-mingw-w64 flac-mingw-w64 fltk-mingw-w64 \
 libgig-mingw-w64 libsamplerate-mingw-w64 libz-mingw-w64-dev \
