@@ -3,6 +3,13 @@ The common way to contribute code to a project on GitHub is by forking it and cr
 If you don't have a GitHub account and don't want to sign up neither, you may just create a patch file and send it to us. Follow the instructions at the very [bottom of this page](#Patch) on how to do this.
 
 ## Using GitHub
+First of all, on LINUX you need to install an 'extension' of Console
+This is named _git_.
+To get git for LINUX use this cmd in an open console in your Home-directory:
+`apt install git`
+LINUX will prompt you for your password. and install git.
+You need git for the communication that is necessary with gitHub, in order to make a setup of a SSH-key.
+ 
 If you have already set up a SSH key and forked our repo, first update your local copy as described [below](#update) and then continue with [step 2](#push).
 ### 1. Initial setup (must be done only once)
 
