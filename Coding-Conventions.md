@@ -7,7 +7,7 @@ The majority of LMMS conventions follows the [Qt Coding Style](https://wiki.qt.i
 ## Header Files and Include Statements
 
 ### Header Guards
-Header guards MUST NOT begin with an underscore `_`. Identifiers that begin with an underscore + CAPITAL letter are reserved identifiers in C++. If you edit an older file which contains an improper header guard, please fix it to comply with guidelines.
+Header guards CANT begin with an underscore `_`. Identifiers that begin with an underscore + CAPITAL letter are reserved identifiers in C++. If you edit an older file which contains an improper header guard, please fix it to comply with guidelines.
 
 ### Include Order
 The first `#include` in a `cpp` file MUST be its own related header file. Afterwards group `#include`s by type, where groups are separated by a newline, and ordered by name.
@@ -37,7 +37,7 @@ typedef QList<AutomatableModel *> AutoModelList;
 ```
 
 ### Variable Names
-Variables SHOULD use camel case format, for example: `nextValue`.
+Variables MUST use camel case format, for example: `nextValue`.
 
 ### Class Members
 1. Non-static member variables MUST be prefixed with `m_`
@@ -50,7 +50,7 @@ static int s_quantization;
 ```
 
 ### Function Parameters
-Some older code prefixed function parameters with an underscore `_`. Function parameters MUST NOT be prefixed with an underscore anymore.
+Some older code prefixed function parameters with an underscore `_`. Function parameters SHOULD NEVER be prefixed with an underscore.
 
 ## Formatting
 
@@ -68,15 +68,16 @@ You MUST use the `true`/`false` keywords instead of non-standard macros.
 ```cpp
 b = TRUE; // BAD
 b = true; // GOOD
+b = 1; // BAD
 ```
 
 ### Ternary Operator
-The ternary operator `? :` SHOULD be used only when it makes the code more readable or streamlined.
+The ternary operator `? :` SHOULD ONLY be used when it makes the code more readable or streamlined.
 
 ### Whitespace
 #### Braces
-1. Spaces MUST NOT be added after an opening brace
-1. Spaces MUST NOT be added before a closing brace
+1. Spaces CANT be added after an opening brace
+1. Spaces CANT be added before a closing brace
 1. Flow control statements (`if`, `else if`, `else`, `for`, `do`, `while`, and `switch`) MUST use explicit blocking
 1. Block brackets SHOULD be on their own line
 ```cpp
@@ -101,14 +102,14 @@ if (m_sample > 0) { --m_sample; }
 ```
 
 #### Return Statements
-Return statements MUST NOT have parenthesis around the returned value.
+Return statements CANT have parenthesis around the returned value.
 ```cpp
 return (bar); // BAD
 return bar; // GOOD
 ```
 
 #### Semicolons
-Spaces MUST NOT be added before semicolons.
+Spaces CANT be added before semicolons.
 ```cpp
 return this ; // BAD
 return this; // GOOD
