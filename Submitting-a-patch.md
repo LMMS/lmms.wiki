@@ -4,10 +4,14 @@ If you don't have a GitHub account and don't want to sign up neither, you may ju
 
 ## Using GitHub
 First of all, on LINUX you need to install an 'extension' of Console
+
 This is named _git_.
+
 To get git for LINUX use this cmd in an open console in your Home-directory:
+
 `apt install git`
-LINUX will prompt you for your password. and install git.
+
+LINUX will prompt you for your password. and install git.<br>
 You need git for the communication that is necessary with gitHub, in order to make a setup of a SSH-key.
  
 If you have already set up a SSH key and forked our repo, first update your local copy as described [below](#update) and then continue with [step 2](#push).
