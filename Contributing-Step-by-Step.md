@@ -17,7 +17,18 @@ In order to try out the changes you make, you'll want a local copy of LMMS's sou
   * [Compile your working branch](https://github.com/LMMS/lmms/wiki/Compiling).
 
 #### 3. Set up your IDE
-To be explained...
+A most common situation is that windows is used on daily basis, but window and building LMMS, does no go hand in hand.<br>
+The solution is a virtual-LINUX-OS in a **virtualBox** as so called _Guest_ in your so called _Host_-windows!<br>
+**Oracle Virtual Box** is a solid implementation.<br>
+Later we may add a guide for VBox, but one thing must be mentioned:  <br>
+Most tutorial addressing LINUX in a virtual box, recommend way to little disk-space! In order to have at solid development environment for LMMS and all its dependencies, you should _at least_ allocate 30 GB to your VBox! Oracle VBox should have dynamic disk-storage, but that has not been the case for me.<br>  
+One more thing that is absolute certain: You will need to get accesses to text in both windows and linux, but you will learn, that you cant use your pc-clipboard in both OS!<br>
+Here is a trick to manage that situation:<br>
+Use _a mail-account_!<br>
+You can have your mail open in both OS, and then you can simply just write mails to the same mail-account<br>
+That way you have complete free access to all documents on both OS!
+
+IDE : To be explained...
 
 #### 4. Familiarize yourself with the relevant code
 Now it's time to find the part of LMMS' code relevant to your improvement.
