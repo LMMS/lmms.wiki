@@ -1,32 +1,24 @@
 The common way to contribute code to a project on GitHub is by forking it and creating a pull request after the changes are done. This is the workflow we recommend. 
 
-If you don't have a GitHub account and don't want to sign up neither, you may just create a patch file and send it to us. Follow the instructions at the very [bottom of this page](#Patch) on how to do this.
+If you don't have a GitHub account and don't want to sign up either, you may just create a patch file and send it to us. Follow the instructions at the very [bottom of this page](#Patch) on how to do this.
 
 ## Using GitHub
-First of all, on LINUX you need to install an 'extension' of Console<br>
-This is named _git_.<br>
-To get git for LINUX use this cmd in an open console in your Home-directory:<br>
-`apt install git`<br>
-LINUX will prompt you for your password. and install git.<br>
-You need git for the communication that is necessary with gitHub, in order to make a setup of a SSH-key.
- 
-If you already _have_ done your setup of a SSH key and forked our repo, then first thing to do is to update your local copy as described [below](#update) and then continue with [step 2](#push).<br>
-If you have _no_ SSH-key then continue this guide.<br>
+
 ### 1. Initial setup (must be done only once)
 
-#### 1.1 Add an SSH key
-Follow [this tutorial](https://help.github.com/articles/generating-ssh-keys) to generate and add SSH keys to your github account.
+#### 1.1 Install Git
+First of all, you need to install Git. You can see the download link/instructions on the [Git homepage](https://git-scm.com/download).
 
 #### 1.2 Fork the official LMMS repository
-First, fork LMMS by clicking [here](https://github.com/LMMS/lmms/fork). 
+Fork LMMS by clicking [here](https://github.com/LMMS/lmms/fork) if you haven't done it yet. 
 After you have done that, clone your newly created fork and configure remotes by running:
 ```sh
 # Clone your repo into the subdirectory "lmms"
-$ git clone git@github.com:yourusername/lmms.git
-# Switch to new source root directory
+$ git clone https://github.com:yourusername/lmms.git
+# Switch to the new source root directory
 $ cd lmms
 # Add upstream repository for later updates
-$ git remote add upstream git://github.com/LMMS/lmms.git
+$ git remote add upstream https://github.com/LMMS/lmms.git
 ```
 For more information on how to fork LMMS, see the GitHub help article [Fork A Repo](https://help.github.com/articles/fork-a-repo).  
 Having forked LMMS and cloned it to your hard drive, you can start working on the code.
@@ -63,7 +55,7 @@ $ git push origin
 
 ### 3. Contributing your changes
 
-Pull requests request the admins to pull from your branch. For more help, read [this github article](https://help.github.com/articles/using-pull-requests).
+Pull requests request the admins to pull from your branch. For more help, read [this GitHub article](https://help.github.com/articles/using-pull-requests).
 
 You need to do these steps:
 * Go to your fork's GitHub site
@@ -79,7 +71,7 @@ Later on, if you want to make another commit, you must first (preferably before 
 
 ```sh
 $ git fetch upstream # Fetches new changes without modifying your files
-$ git rebase upstream/stable-1.0 # Replace stable-1.0 with the branch you're targeting (e.g. master)
+$ git rebase upstream/stable-1.2 # Replace stable-1.2 with the branch you're targeting (e.g. master)
 ```
 
 ## Using only a patch file <a name="Patch"></a>
