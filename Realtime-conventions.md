@@ -67,7 +67,7 @@ A real time safe ringbuffer implementation using atomics can be found in the [ri
 Calls of bad functions can be checked using [stoat](https://github.com/fundamental/stoat):
 
 * Prepare stoat once:
-  - `git clone git@github.com:JohannesLorenz/stoat.git -b johannes-fixes`
+  - `git clone git@github.com:JohannesLorenz/stoat.git -b johannes-fixes` (note, you can probably now take the official fundamtenal/stoat, since the required patches have been merged there. it must be tested though)
   - `mkdir build && cd build && cmake -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ ..`
   - `make` and then `make test`.
 * Mark any function from LMMS that must meet realtime requirements with `__attribute__((annotate("realtime")))` (right before the semicolon of the declaration). Good candidates are e.g.
