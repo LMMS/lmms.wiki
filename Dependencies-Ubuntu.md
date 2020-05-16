@@ -13,6 +13,10 @@ qttools5-dev-tools qttools5-dev libqt5x11extras5-dev libxcb-keysyms1-dev libxcb-
 
 **Replace cmake with cmake3 for Ubuntu 14.04.**
 
+### Lv2
+
+Required packages: `lv2-dev liblilv-dev`
+
 ### VST
 Install libraries for VST support
 ```bash
