@@ -3,7 +3,7 @@ If you'd like to help develop LMMS, you've come to the right place. This guide g
 ### The process
 
 #### 0. Get connected
-In the **#devtalk** channel on the [LMMS Discord](discord.gg/PruNxpG), you can ask questions or discuss things related to LMMS' development.
+In the **#devtalk** channel on the [LMMS Discord](https://discord.gg/PruNxpG), you can ask questions or discuss things related to LMMS' development.
 
 #### 1. Decide what you'd like to work on
 Whether it's a feature or a bug fix, you'll need to know exactly how you want to improve LMMS.
