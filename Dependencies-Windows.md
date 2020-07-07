@@ -221,6 +221,11 @@ mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
+
+If you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed, you can use the Linux commands instead.
+
+**NOTE: You have to type `bash` into Command Prompt in order to use Linux commands.**
+
 </details>
 
 
