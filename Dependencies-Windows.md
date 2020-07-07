@@ -135,6 +135,11 @@ By default when you generate an msvc solution file, cmake will be configured for
 You can also use cmake-gui to create the initial solution file. When you configure for the first time, select your compiler and select the option: Select toolchain file for cross-compiling. The file you should be using is `<vcpkg-install-path>\scripts\buildsystems\vcpkg.cmake`
 <br><!-- End Section--><br>
 
+
+If you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed, you can use the Linux commands instead.
+
+**NOTE: You have to type `bash` into Command Prompt in order to use Linux commands.**
+
 ## Windows MSYS
 ⚠️ Warning: This tutorial is very outdated and is left here for reference only.
 Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/) from Start Menu.
