@@ -233,7 +233,7 @@ Assuming you have `clang` (macOS, FreeBSD), you'll need `lldb` installed via `br
    # macOS, use `make -j4 install` then `lldb LMMS.app/Contents/MacOS/lmms`
    (lldb) run
    # once you hit the crash, CTRL + C
-   thread backtrace
+   thread backtrace all
    ```
 
 <br><!-- End Section --><br>
