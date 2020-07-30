@@ -95,8 +95,17 @@ If you are unable to build LMMS after following the steps above, you may want to
 
 This command will install required dependencies for a package.
 
+For Ubuntu:
+
 1. Edit `/etc/apt/sources.list`, and uncomment any `deb-src` entries.
 2. `sudo apt update`
 3. `sudo apt build-dep lmms`
+
+For Linux Mint:
+
+1. Open "Software Sources".
+2. Flip the "Source code repositories" switch in the Official Repositories tab.
+3. Update the apt cache when prompted.
+4. Run `sudo apt build-dep lmms`.
 
 __Remember to comment out `deb-src` entries in `/etc/apt/sources.list` when you are finished, or all subsequent `apt update` commands will take twice as long__ 
