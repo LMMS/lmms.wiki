@@ -135,6 +135,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
    **Notes:**
    In case you want to build LMMS with Qt5, see [Using Qt5](#using-qt5).
    On MacOS Mojave (10.14+), adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"` to the end of the cmake command will point cmake to Qt5.
+   If CMake complains about not being able to find `wine`, add `-DCMAKE_PREFIX_PATH=/usr/lib/wine` to the end of the cmake command.
 
 ### Build Options
 | Option* | Description | Common Values |
