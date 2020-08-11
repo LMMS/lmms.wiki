@@ -14,7 +14,7 @@ Fork LMMS by clicking [here](https://github.com/LMMS/lmms/fork) if you haven't d
 After you have done that, clone your newly created fork and configure remotes by running:
 ```sh
 # Clone your repo into the subdirectory "lmms"
-$ git clone https://github.com:yourusername/lmms.git
+$ git clone https://github.com/yourusername/lmms.git
 # Switch to the new source root directory
 $ cd lmms
 # Add upstream repository for later updates
