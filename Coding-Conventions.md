@@ -129,3 +129,60 @@ a == condition
 	? value
 	: otherValue;
 ```
+
+## Doxygen comments
+
+### Doxygen layout
+
+Doxygen comments SHOULD use `//! ...` for inline comments about the following line, or `//!< ...` for inline comments for the line they are in, or
+```
+/**
+    ...
+*/
+```
+for larger comments. Example:
+
+```
+/**
+    this
+    is a
+    larger
+    comment
+    about `class s`
+*/
+class s
+{
+    //! this comment is above `f` and explains what `f` does
+    void f();
+    int m_i; //!< this comment is behind `m_i` and explains what `m_i` does
+};
+```
+
+For referencing code, you can use backticks, like above, or e.g. `@p` to reference a parameter name.
+
+### Converting to doxygen
+
+Comments in headers SHOULD use doxygen style whenever possible. For example, if you see code like
+```
+// This function does ...
+void function();
+```
+then change it to
+```
+//! This function does ...
+void function();
+```
+
+When submitting a PR, normal comments should be turned into doxygen comments. However, this must be done with care: In the following examples, blindly replacing `//` by `//!` would lead to bad doxygen comments:
+
+```
+// the next two functions do ...
+void f();
+void g();
+```
+
+
+```
+// This class could need some cleanup
+class c { /* ... */ };
+```
