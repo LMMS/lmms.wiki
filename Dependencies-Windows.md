@@ -80,7 +80,7 @@ git clone -b master https://github.com/LMMS/lmms.git
 2. Install Qt Open Source version from here: https://www.qt.io/download
    Select the newest Qt version for MSVC 2017 or MSVC 2015, installing Qt Creator is recommended. If you want to build for 64bit, make sure to install Qt 32bit as well to support 32bit VSTs. Because Qt doesn't offer any 32bit binaries for MSVC 2017, you'll have to install Qt for MSVC 2015 instead. This is fine as MSVC 2017 can safely link against binaries compiled with MSVC 2015.
 3. Install CMake from here: https://cmake.org/download/
-4. Installl Git
+4. Install Git
 
 ### Installing dependencies
 
