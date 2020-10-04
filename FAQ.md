@@ -1,11 +1,11 @@
 ## Project Compression
-* The compression format used to compress projects is `qCompress` (`libz`).
-* For decompressing projects using lmms, use `lmms -d inputfile.mmpz > output.mmp`
-* To decompress a project using a 3rd party language, such as php, see [here](https://gist.github.com/tresf/e5d4f1edb5a93b36f779359eb44b008a).
+* *What's the compression format used to compress projects?* `qCompress` (`libz`).
+* *How to decompressing projects using lmms?* Use `lmms -d inputfile.mmpz > output.mmp`
+* *How do I decompress a project using a 3rd party language, such as php?* See [here](https://gist.github.com/tresf/e5d4f1edb5a93b36f779359eb44b008a).
 
 ## Artwork Corrupted
-* If LMMS was installed successfully but the artwork displays artifacts, you may have an older LMMS theme selected in the settings. Themes cannot be used between releases.  A `1.0.x` theme will not work with `1.1.x`, etc.
-* You may reset the LMMS theme by renaming `~/.lmmsrc.xml` or setting the theme to blank using Preferences, Directories, Theme Directory.  See also issue [#1187](../issues/1187).
+* *I have LMMS installed successfully. Why does the artwork display artifacts?* You may have an older LMMS theme selected in the settings. Themes cannot be used between releases.  A `1.0.x` theme will not work with `1.1.x`, etc.
+* *How do I reset the LMMS theme?* By renaming `~/.lmmsrc.xml` or setting the theme to blank using Preferences, Directories, Theme Directory.  See also issue [#1187](../issues/1187).
 
 ## Source Code
 * *After a pull, I end up with a modified submodule ('Changes not staged for commit'). What does this mean?* Someone updated a submodule and then committed an LMMS commit with the submodule updated. When you pulled that LMMS commit, it showed you that a new version of the submodule must be used, but you still have to manually update the submodule: Use `git submodule update --init --recursive`
