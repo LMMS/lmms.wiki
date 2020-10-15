@@ -1,5 +1,5 @@
 ## Background
- * Steps are provided for [Ubuntu](#ubuntu-cross-compile) and [Windows](#windows-os)
+ * Steps are provided for [Ubuntu](#ubuntu-cross-compile) and [Windows](#windows-msvc)
 
 ## Contents
  * [**Cross-compiling on Ubuntu**](#ubuntu-cross-compile)
