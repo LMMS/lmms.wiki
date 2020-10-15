@@ -65,6 +65,22 @@ nsis qt4-linguist-tools
 ```
 </details>
 
+### Configure the build to use mingw
+```bash
+git clone https://github.com/lmms/lmms
+cd lmms
+mkdir build
+cd build
+../cmake/build_win64.sh
+```
+
+### Create a Windows desktop installer
+```bash
+make -j4 package
+```
+
+... see more compiling options [here](https://github.com/LMMS/lmms/wiki/Compiling#compiling).
+
 ## Windows MSVC
 Warning, MSVC building is still experimental.  Some plugins aren't available when compiling with MSVC.
 
