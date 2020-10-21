@@ -93,9 +93,9 @@ git clone -b master https://github.com/LMMS/lmms.git
 ### Prerequisites
 
 1. Install Visual Studio Community from here: https://www.visualstudio.com/downloads/
-2. Install Qt Open Source version from here: https://www.qt.io/downloadSelect the newest Qt version for MSVC 2017 or MSVC 2015, installing Qt Creator is recommended. If you want to build for 64bit, make sure to install Qt 32bit as well to support 32bit VSTs. Because Qt doesn't offer any 32bit binaries for MSVC 2017, you'll have to install Qt for MSVC 2015 instead. This is fine as MSVC 2017 can safely link against binaries compiled with MSVC 2015.
+2. Install Qt Open Source version from here: https://www.qt.io/download. Expand the newest Qt version (5.15.1 at the time of writing), and just select 'MSVC 2019 64-bit' and 'MSVC 2019 32-bit'. If you only want to build for 32-bit, you can just select the 32-bit option. If you want to build for 64-bit, you need to also install the 32-bit package as well to support 32-bit VSTs. Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator').
 3. Install CMake from here: https://cmake.org/download/
-4. Install Git
+4. Install Git from here: https://git-scm.com/download/win
 
 ### Installing dependencies
 
