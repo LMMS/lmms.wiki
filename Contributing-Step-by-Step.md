@@ -17,18 +17,20 @@ In order to try out the changes you make, you'll want a local copy of LMMS's sou
   * [Compile your working branch](https://github.com/LMMS/lmms/wiki/Compiling).
 
 #### 3. Set up your IDE
-A most common situation is that windows is used on daily basis, but window and building LMMS, does no go hand in hand.<br>
-The solution is a virtual-LINUX-OS in a **virtualBox** as so called _Guest_ in your so called _Host_-windows!<br>
-**Oracle Virtual Box** is a solid implementation.<br>
-Later we may add a guide for VBox, but one thing must be mentioned:  <br>
-Most tutorial addressing LINUX in a virtual box, recommend way to little disk-space! In order to have at solid development environment for LMMS and all its dependencies, you should _at least_ allocate 30 GB to your VBox! Oracle VBox should have dynamic disk-storage, but that has not been the case for me.<br>  
-One more thing that is absolute certain: You will need to get accesses to text in both windows and linux, but you will learn, that you cant use your pc-clipboard in both OS!<br>
-Here is a trick to manage that situation:<br>
-Use _a mail-account_!<br>
-You can have your mail open in both OS, and then you can simply just write mails to the same mail-account<br>
-That way you have complete free access to all documents on both OS!
+In order to get started with coding, you need to set up an environment suitable for LMMS development.
+* Virtualizing a Linux instance:
+  * Windows is often used on a daily basis, but building LMMS on Windows is not very smooth.
+  * To solve this, we need to get a virtual instance of **Linux** running, in a virtual machine software, such as **Oracle’s VirtualBox**.
+  * Here are some points to note while using a virtual machine:
+    * Often virtual machine tutorials recommend too little disk space. We recommend at least **30GB** for a smooth developing experience.
+    * VBox has a useful dynamic disk space option, which you may make use of if you don’t want to set a hard limit.
+    * Your clipboard will most probably not work between your host and guest, so here are some workarounds to that problem:
+      * Use a common email account. You may mail code snippets or text to and fro, and use them in the host/guest as you need.
+      * Another workaround may be to set up a shared folder, and copy/paste with a text file in that shared folder.
+* Setting up the IDE:
+  * This is optional, as you may use something as simple as vim or gedit and the terminal for working with and building the code.
+  * A full guide on common IDEs is pending.
 
-IDE : To be explained...
 
 #### 4. Familiarize yourself with the relevant code
 Now it's time to find the part of LMMS' code relevant to your improvement.
