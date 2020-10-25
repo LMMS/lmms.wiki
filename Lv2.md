@@ -40,3 +40,13 @@ Currently, we support
 * MIDI atoms
 
 Run `LMMS_LV2_DEBUG <path to lmms>` to get a complete list of unsupported plugins.
+
+## Debugging plugins
+
+If a system-installed plugin has no debugging symbols, compile it and prepend the self-compiled version to the `LV2_PATH`:
+
+`LV2_PATH=/path/above/plugin/path:$LV2_PATH /path/to/lmms`
+
+For example, if you want to debug ZynAddSubFX, and it is in `/a/b/c/ZynAddSubFX.lv2`:
+
+`LV2_PATH=/a/b/c:$LV2_PATH /path/to/lmms`
