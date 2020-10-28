@@ -54,7 +54,7 @@ for installing LMMS to an appropriate location. Then run it and it should speak 
 * Russian `ru`
 * Spanish `es`
 * Swedish `sv`
-* Ukrainian uk`
+* Ukrainian `uk`
 
 </details>
 
