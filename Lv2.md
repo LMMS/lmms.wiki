@@ -14,6 +14,19 @@ Lv2 is supported on master.
 
 For compiling: `lv2-dev liblilv-dev`
 
+### Windows
+
+From the directory containing vcpkg:
+```
+.\vcpkg install lilv lv2
+```
+
+If you get an error about missing ports, you may need to update vcpkg first:
+```
+git pull
+.\bootstrap-vcpkg.bat
+```
+
 ## Plugins
 
 Lv2 plugins are not shipped with LMMS. This section shall describe which packages you need to install to get as many Lv2 plugins as possible.
@@ -30,6 +43,10 @@ Lv2 plugins are not shipped with LMMS. This section shall describe which package
 ### Ubuntu
 
 `(to be done)`
+
+### Windows
+
+You can download LV2 plugins from the internet. A good place to get started is https://x42-plugins.com/.
 
 ## Supported plugins
 
