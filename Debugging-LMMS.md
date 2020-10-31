@@ -95,3 +95,5 @@ After reproducing your error in lmms, you'll hopefully see at least some output 
 ```
 
 This info can be used in a similar way as the backtrace obtained in gdb and is worth including in bug reports, if possible/relevant.
+
+If Valgrind crashes while launching LMMS, try adding `--smc-check=all --error-limit=no` flags. Qt internally uses a JIT engine, so `--smc-check=all` flag is required to not break it. `--error-limit=no` flag prevents Valgrind from not printing real errors after flooding error messages from JIT.
