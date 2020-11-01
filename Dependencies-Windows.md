@@ -107,7 +107,7 @@ git clone -b master https://github.com/LMMS/lmms.git
    ```
 2. Install LMMS dependencies using Vcpkg:
    ```
-   .\vcpkg install fftw3 libsamplerate libsndfile sdl2
+   .\vcpkg install fftw3 libsamplerate libsndfile lilv lv2 sdl2
    ```
    If targeting 64bit, add the option `--triplet x64-windows`.
 
