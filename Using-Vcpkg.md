@@ -17,7 +17,7 @@ Compiling LMMS with MSVC is most easily done using [Vcpkg](https://github.com/Mi
    ```
 6. Install remaining dependencies using Vcpkg:
    ```
-   vcpkg install fftw3 libsamplerate libsndfile sdl2
+   vcpkg install fftw3 libsamplerate libsndfile lilv lv2 sdl2
    ```
    If targeting 64bit, add the option `--triplet x64-windows`.
 
