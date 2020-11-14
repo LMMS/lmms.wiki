@@ -186,3 +186,21 @@ void g();
 // This class could need some cleanup
 class c { /* ... */ };
 ```
+
+## TODO Comments
+
+Sometimes it's worth merging code even if there are improvements to be made. In these cases its helpful to leave comments highlighting what improvements should be made and where. For the sake of discoverability, please use a searchable keyword in these comments. Some keywords currently used in the codebase are `TODO`, `HACK`, `Workaround`, and `FIXME`. An example from PR #5427: `// TODO: We should do this work outside the event thread`.
+
+### Qt Versions
+
+If a piece of code is only relevant for some versions of Qt, `QT_VERSION` and `QT_VERSION_CHECK(MAJ, MIN, PAT)` can be used to exclude it in other versions. This has the added benefit that when we update our minimum Qt version, a simple search for `QT_VERSION` can be used to remove outdated code. A simplified example based on PR #5777:
+
+```
+#if QT_VERSION < QT_VERSION_CHECK(5, 12, 2)
+	// Your code here
+#endif
+```
+
+### C++ Versions
+
+Changes to the C++ standard can simplify or otherwise improve existing code. Since we lag behind the standards, sometimes we can know ahead of time that a particular section of code could be better written if a newer standard were used. In this case, a comment along the lines of `// TODO C++##:` should be added. An example from PR #5589: `// TODO C++17 and above: use std::optional instead`
