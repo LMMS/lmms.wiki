@@ -71,6 +71,14 @@ b = true; // GOOD
 b = 1; // BAD
 ```
 
+### Null pointers
+You MUST use the `nullptr` keyword instead of macros or integers.
+```cpp
+p = NULL; // BAD
+p = nullptr; // GOOD
+p = 0; // BAD
+```
+
 ### Ternary Operator
 The ternary operator `? :` SHOULD be used only when it makes the code more readable or streamlined.
 
