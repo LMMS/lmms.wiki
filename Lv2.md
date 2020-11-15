@@ -33,16 +33,24 @@ Lv2 plugins are not shipped with LMMS. This section shall describe which package
 
 ### Arch Linux
 
-`pacman -S calf lsp-plugins mda.lv2 noise-repellent surge x42-plugins`
-`yay -S lv2-plugins-aur-meta`
+```
+pacman -S calf lsp-plugins mda.lv2 noise-repellent surge x42-plugins
+yay -S lv2-plugins-aur-meta
+```
 
-### MacOs (HomeBrew)
+### macOS (HomeBrew)
 
 `(to be done)`
 
 ### Ubuntu
 
-`(to be done)`
+```
+# TODO: add more plugins
+sudo apt-get install calf-plugins mda-lv2 x42-plugins swh-lv2
+
+# Additional plugins for Ubuntu 20.04 or higher
+sudo apt-get install lsp-plugins-lv2 dpf-plugins-lv2
+```
 
 ### Windows
 
