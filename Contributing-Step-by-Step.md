@@ -67,12 +67,12 @@ Check the following points to make your review pass:
     * Commits that won't compile or that fixed previous commits should be squashed.
     * *Commit messages will be visible even after merge*. Change any uninformative commit messages into something significant!
 
-#### 7. Create a pull request ("PR") and await review
+#### 7. Create a pull request ("PR") and wait for reviews
 Once your changes work on your local copy, it's time to share them.
   * [Create a PR](https://github.com/LMMS/lmms/wiki/Submitting-a-patch).
   * Investigate CI failures on the PR webpage.
   * Label your PR if you have permission:
-    * As long as it's not ready for review, use "in progress" or "needs clarification"
+    * As long as it's not ready for review, use "in progress" label or create a PR as draft.
     * When ready for review, label as "needs code review" and "needs style review"
   * Your changes will be reviewed according to [this guide](https://github.com/LMMS/lmms/wiki/Reviewing-Pull-Requests). If you'd like this step to be faster, you can help out by reviewing other's PRs!
 
