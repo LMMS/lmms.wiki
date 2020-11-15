@@ -17,7 +17,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | "qnebra" | [`@qnebra`](https://github.com/qnebra) | 🇵🇱 | 2018 | Support (Facebook) |
 | Shuyu Liu | [`@liushuyu`](https://github.com/liushuyu) | 🇨🇦 / 🇨🇳 | 2016 | Translations, Branching, Website Development/Administration |
 | Shmuel Hazan | [`@reflexe`](https://github.com/reflexe) | 🇮🇱 / 🇵🇸 | 2017 | Core C++ / Building and CI / Audio devices |
-| "Spekular" | [`@Spekular`](https://github.com/iansannar) | 🇸🇪 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
+| "Spekular" | [`@Spekular`](https://github.com/Spekular) | 🇸🇪 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸 | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
 | Uros Maravic | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
 
@@ -32,7 +32,7 @@ Maintainers that are attributed with large contributions but no longer maintaini
 | Danny McRae | [`@khjklujn`](https://github.com/khjklujn) | | 2006 - 2010 | Software testing |
 | Dave French  | [`@curlymorphic`](https://github.com/curlymorphic)  | 🇬🇧  | 2014-2017|  Plugin Development, Testing, Core C++/Audio/DSP  |
 | Javier Serrano Polo | [`@jasp00`](https://github.com/jasp00) | | 2006 | VST header, C++, Packaging, UI
-| Paul Giblock | [`pgiblock`](https://github.com/pgiblock) | 🇺🇸 | 2008 | Core C++/Audio/DSP  |
+| Paul Giblock | [`@pgiblock`](https://github.com/pgiblock) | 🇺🇸 | 2008 | Core C++/Audio/DSP  |
 | Tobias Junghans (Doerffel)* | [`@tobydox`](https://github.com/tobydox) | 🇩🇪 | 2005 | Project Founder, Packaging Dependencies* |
 | Vesa Kivimäki  | [`@diizy`](https://github.com/diizy)  | 🇫🇮 | 2014-2015 |  Project Administration, Core C++/Audio/DSP, Branching |
 
