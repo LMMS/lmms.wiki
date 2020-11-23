@@ -23,7 +23,7 @@ Troubleshooting guide for running LMMS on various platforms.  You may also ask i
  * If this doesn't help, force removal of the 3rd party driver and use the one provided by Microsoft.  This is how:
    1.  Open Device Manager
    2.  Expand Sound and Game controllers 
-   3.  Locate your sound card, Right Click, Remove Device
+   3.  Locate your sound card, Right Click, Uninstall Device
    4.  Click the Checkbox that says "Remove driver software for this device"
    5.  Reboot
    6.  Windows should automatically search for a sound driver.  This will take a few minutes.
