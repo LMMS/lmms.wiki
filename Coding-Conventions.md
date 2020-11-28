@@ -131,11 +131,15 @@ sub_note_key_base = base_note_key + octave_cnt * NOTES_PER_OCTAVE; // GOOD
 ```
 
 #### Ternary Operator
-If long ternary expressions don't fit on one line, they MUST be formatted as below. If the expressions are very long or convoluted, you SHOULD use if/else blocks instead.
+If long ternary expressions don't fit on one line, they MUST be formatted as one of the below, depending on the readability of the surrounding code. If the expressions are very long or convoluted, you SHOULD use if/else blocks instead.
 ```cpp
 a == condition
 	? value
 	: otherValue;
+// OR, depending on surrounding code readability
+a == condition
+? value
+: otherValue;
 ```
 
 ## Doxygen comments
