@@ -75,3 +75,20 @@ If a system-installed plugin has no debugging symbols, compile it and prepend th
 For example, if you want to debug ZynAddSubFX, and it is in `/a/b/c/ZynAddSubFX.lv2`:
 
 `LV2_PATH=/a/b/c:$LV2_PATH /path/to/lmms`
+
+## lv2lint
+
+https://github.com/OpenMusicKontrollers/lv2lint#lv2lint
+
+It needs to be compiled from source.
+
+By default lv2lint will look for plugins in `LV2_PATH`. For a complete list of options type `lv2lint -h`.
+
+The simplest example command would be to just pass the plugin uri:
+
+`lv2lint http://calf.sourceforge.net/plugins/Vinyl`
+
+For a more extensive report:
+
+`lv2lint -d -E warn -E note http://calf.sourceforge.net/plugins/Vinyl`
+
