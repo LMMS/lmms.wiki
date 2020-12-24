@@ -60,7 +60,11 @@ If you want to send different things through one ringbuffer, identifiers before 
 
 **Note**: It can be better to copy small buffers into ringbuffers, instead of using pointers. That way, a UI thread can delete its pointer, knowing it's not in use by the audio thread.
 
-A real time safe ringbuffer implementation using atomics can be found in the [ringbuffer repo](https://github.com/JohannesLorenz/ringbuffer), which LMMS could submodule.
+A real time safe ringbuffer implementation using atomics can be found in the [ringbuffer repo](https://github.com/JohannesLorenz/ringbuffer), which LMMS uses as a submodule.
+
+## Ringbuffer messages vs direct atomic access
+
+This is often a decision between readability/paradigm (messages) and runtime (direct). Messages can be good when access patterns are sparse or there is non-deterinism in regards to what's available. Direct access can make it more difficult to understand which thread owns which variable and in what order the communications work.
 
 # Checking with stoat
 
