@@ -8,7 +8,6 @@
 * [Build Environment](#build-environment)
    * [CMake Quickstart](#cmake-quickstart)
    * [Advanced - Build Options](#build-options)
-    <!--  * [Using Qt5](#using-qt5) --> 
 * [Compiling](#compiling)
 * [Debugging](#debugging)
 * [Packaging](#packaging)
@@ -127,15 +126,15 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
    #### Running CMake for [Windows](dependencies-windows)*
    ```bash
    # from "lmms/build" directory
-   ../cmake/build_mingw64.sh
+   ../cmake/build_win64.sh
    ```
-   > \* For 32-bit,  use `build_mingw32.sh` instead. On `master`, use `build_win64.sh` or `build_win32.sh` respectively.
+   > \* For 32-bit,  use `build_win32.sh` instead. On `stable-1.2` or older, use `build_mingw64.sh` or `build_mingw32.sh` respectively.
 
 
    **Notes:**
-   In case you want to build LMMS with Qt5, see [Using Qt5](#using-qt5).
-   On MacOS Mojave (10.14+), adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"` to the end of the cmake command will point cmake to Qt5.
-   If CMake complains about not being able to find `wine`, add `-DCMAKE_PREFIX_PATH=/usr/lib/wine` to the end of the cmake command.
+   - In case you want to build LMMS <= `stable-1.2` with Qt5, see [Using Qt5](#using-qt5).
+   - On macOS, adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt)"` to the end of the cmake command will point CMake to Qt5.
+   - If CMake complains about not being able to find `wine`, add `-DCMAKE_PREFIX_PATH=/usr/lib/wine` to the end of the cmake command.
 
 ### Build Options
 | Option* | Description | Common Values |
@@ -152,10 +151,10 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 > \* When provided on command line, all [options](#build-options) must be prefixed with `-D`, e.g<br>
 > `cmake -DCMAKE_BUILD_TYPE=Debug`
 
-#### Using Qt5
-Note:  These flags are only required for `stable-1.2` branch.  Newer branches (e.g. `master`) use Qt5 by default and Qt4 support has been removed. Skip this section if you're compiling `master`.
+#### Using Qt5(Obsolete)
+**Note**: These flags are ONLY required for `stable-1.2` branch. Newer branches (e.g. `master`) use Qt5 by default and doesn't require this.
 
-
+<details>
 In order to build LMMS with Qt5, add the following flag when invoking cmake:
 
    ```bash
@@ -172,9 +171,10 @@ If your Qt5 installation does not reside in standard installation paths, additio
 
    ```bash
    -DCMAKE_PREFIX_PATH=/path/to/qt5
-   # e.g. on Mac, -DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"
+   # e.g. on Mac, -DCMAKE_PREFIX_PATH="$(brew --prefix qt)"
    ```
 &nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
+</details>
 
 <br><!-- End Section --><br>
 
