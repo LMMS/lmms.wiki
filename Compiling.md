@@ -132,7 +132,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 
    **Notes:**
-   - In case you want to build LMMS <= `stable-1.2` with Qt5, see [Using Qt5](#using-qt5).
+   - In case you want to build LMMS <= `stable-1.2` with Qt5, see [Using Qt5](#using-qt5obsolete).
    - On macOS, adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt)"` to the end of the cmake command will point CMake to Qt5.
    - If CMake complains about not being able to find `wine`, add `-DCMAKE_PREFIX_PATH=/usr/lib/wine` to the end of the cmake command.
 
