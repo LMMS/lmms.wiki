@@ -84,12 +84,12 @@ The ternary operator `? :` SHOULD be used only when it makes the code more reada
 
 ### Whitespace
 #### Braces
-1. Spaces MUST NOT be added after an opening brace
-1. Spaces MUST NOT be added before a closing brace
+1. Spaces MUST NOT be added after an opening parenthesis or bracket
+1. Spaces MUST NOT be added before a closing parenthesis or bracket
 1. Flow control statements (`if`, `else if`, `else`, `for`, `do`, `while`, and `switch`) MUST use explicit blocking
-1. Block brackets SHOULD be on their own line
+1. Block braces SHOULD be on their own line
 ```cpp
-// Spaces before/after brackets
+// Spaces before/after parentheses and brackets
 void doThis( int a ); // BAD
 void doThis(int a); // GOOD
 if ( m_sample > 0 ) // BAD
@@ -105,7 +105,8 @@ if (m_sample > 0)
 {
 	--m_sample;
 }
-// If the block can fit on one line, it is acceptable to format it as below
+// If the block can fit on one line, it is acceptable to format it as shown below.
+// (Note that rules 1 and 2 do not apply, the contents are separated by a space on either side.)
 if (m_sample > 0) { --m_sample; }
 ```
 
