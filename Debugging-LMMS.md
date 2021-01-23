@@ -29,7 +29,8 @@ In the event a crash only occurs from a Linux AppImage:
 2. Run `export LD_LIBRARY_PATH="$(pwd -P)/squashfs-root/usr/lib:$LD_LIBRARY_PATH"`
 3. Run `gdb squashfs-root/usr/bin/lmms.real` (an optionally second parameter is the path to a core dump)
 4. Type `set sysroot ./squasfs-root` and then `set solib-search-path ./squashfs-root/usr/lib`
-5. Type `thread apply all bt full` to get full backtrace of all threads.
+5. If not working with a core dump, type `run` to run LMMS and reproduce a crash.
+6. Type `thread apply all bt full` to get full backtrace of all threads.
 
 ### Using gdb
 
