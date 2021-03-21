@@ -36,7 +36,7 @@ libsndfile-mingw-w64 fftw-mingw-w64 flac-mingw-w64 fltk-mingw-w64 \
 libgig-mingw-w64 libsamplerate-mingw-w64 libz-mingw-w64-dev \
 binutils-mingw-w64 gcc-mingw-w64 libsoundio-mingw-w64 \
 qt5base-mingw-w64 gcc-mingw-w64-i686 nsis qttools5-dev-tools \
-g++-mingw-w64-x86-64 g++-mingw-w64-i686 mingw-w64-tools
+g++-mingw-w64-x86-64 g++-mingw-w64-i686 mingw-w64-tools libxml-parser-perl liblist-moreutils-perl
 
 # For Ubuntu 14.04 "Trusty"
 sudo apt-get install git cmake mingw64-x-sdl mingw64-x-libvorbis mingw64-x-lame \
