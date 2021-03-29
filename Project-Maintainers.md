@@ -19,7 +19,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Shmuel Hazan | [`@reflexe`](https://github.com/reflexe) | 🇮🇱 / 🇵🇸 | 2017 | Core C++ / Building and CI / Audio devices |
 | "Spekular" | [`@Spekular`](https://github.com/Spekular) | 🇸🇪 | 2014 | GUI, Community Administration, [Support](https://lmms.io/chat) |
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸 | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
-| Uros Maravic | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
+| Uroš Maravić | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
 
 ... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
 
