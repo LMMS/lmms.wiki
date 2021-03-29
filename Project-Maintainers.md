@@ -5,7 +5,7 @@ Maintainers are assumed to be active, sorted alphabetically
 |--------|--------|-----------|-----------|-------|
 | Dominic Clark | [`@DomClark`](https://github.com/DomClark) | 🇬🇧 | 2017 | VST interface, Core C++ |
 | Felix Schülke | [`@fschuelke`](https://github.com/fschuelke) | 🇩🇪 | 2019 | Feature development (ocasionally plugin development) |
-| "Haicat" | [`@haicat`](https://github.com/haicat) | 🇺🇸 | 2016 | Community Administration, [Support](https://lmms.io/chat) |
+| Charlotte "Haicat" | [`@haicat`](https://github.com/haicat) | 🇺🇸 | 2016 | Community Administration, [Support](https://lmms.io/chat) |
 | Hussam al-Homsi | [`@Sawuare`](https://github.com/Sawuare) | 🇨🇦 / 🇸🇾 | 2017 | GUI, Translations
 | Hyunjin Song | [`@PhysSong`](https://github.com/physsong) | 🇰🇷 | 2017 | Project Organization, Core C++ |
 | Ian Sannar | [`@iansannar`](https://github.com/iansannar) | 🇺🇸 | 2014 | YouTube, [Support](https://lmms.io/chat) |
