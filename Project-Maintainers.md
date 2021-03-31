@@ -10,6 +10,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Hyunjin Song | [`@PhysSong`](https://github.com/physsong) | 🇰🇷 | 2017 | Project Organization, Core C++ |
 | Ian Sannar | [`@iansannar`](https://github.com/iansannar) | 🇺🇸 | 2014 | YouTube, [Support](https://lmms.io/chat) |
 | Johannes Lorenz | [`@JohannesLorenz`](https://github.com/JohannesLorenz) | 🇩🇪 | 2018 | Core C++, Plugin Development, Bugs |
+| Jacoby Davis | [`@davisjacobym`](https://github.com/davisjacobym) | :us: | 2016 | Brand enforcement; public forms administration, [Support](https://lmms.io/chat) |
 | Joshua Wade | [`@SecondFlight`](https://github.com/secondflight) | 🇺🇸 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
 | "Lost Robot" | [`@DouglasDGI`](https://github.com/DouglasDGI) | 🇺🇸 | 2019 | Audio Plugin Development |
 | Lukas W | [`@lukas-w`](https://github.com/lukas-w) | 🇩🇪 | 2014 | Project Organization, Core C++, Project/Site Administration |
