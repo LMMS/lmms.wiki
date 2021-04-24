@@ -78,6 +78,8 @@ Alternately, you may download and compile each dependency manually.  This is rec
 |   | [`alsa`](http://www.alsa-project.org/) |  | Audio interface library* |
 |   | [`libportaudio`](http://www.portaudio.com/)|  | Audio interface library* | 
 |   | [`libsoundio`](http://libsound.io/)|  | Audio interface library* |
+|   | [`perl`](https://www.perl.org/)|  | For compiling the `swh` LADSPA plugins |
+|   | [`perl`&nbsp;`XML::Parser`](https://metacpan.org/pod/XML::Parser) |  | For compiling the `swh` LADSPA plugins |
 
    > \*One or more required for audio playback
 
