@@ -236,4 +236,5 @@ QMainWindow
               ::item:selected etc
       SideBar
         QToolButton (sidebar buttons)
-```
+
+See also https://docs.lmms.io/developer-guides/gui/
