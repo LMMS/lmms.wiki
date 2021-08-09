@@ -38,3 +38,5 @@ LMMS has a class for audio rendering, named `Mixer`. `Mixer::renderNextBuffer` c
 One goal is that the mixer runs normally without using locks. The mixer will lock at an appropriate moment when changes to the song are requested, such as removing tracks and changing sample files, avoiding the use of freed data.
 
 When a non-automated change to the song is needed, instead of calling `lock()` and `unlock()` on a mutex, the mixer functions `requestChangeInModel()` and `doneChangeInModel()` are used. These functions synchronize GUI threads to do changes when the mixer deems appropriate. The functions do nothing if they are called from the mixer main thread. If they were called from a mixer worker thread, that would be a design error.
+
+More information is available at GitBook: https://docs.lmms.io/developer-guides/core/ 
