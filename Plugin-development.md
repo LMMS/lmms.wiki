@@ -75,3 +75,5 @@ Write your Lv2 plugin as usual. Install it to the unique Lv2 plugin folder (TODO
 ## SPA plugins ##
 
 Write your SPA plugin as usual. Set the variable `SPA_PATH` apropriately.
+
+See also https://docs.lmms.io/developer-guides/core/instruments-and-effects on GitBook.
