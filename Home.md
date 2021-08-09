@@ -18,11 +18,12 @@
 ## Start Coding
 
  * [[Guidelines on coding style|Coding Conventions]]  
- * [[Plugin development]]
- * [[Automation Internals]]
- * [[Submitting a patch]]
- * [[Core architecture|LMMS Architecture]]  
+ * [[Plugin development]] (GitBook: [Instruments and Effects](https://docs.lmms.io/developer-guides/core/instruments-and-effects))
+ * UI Components [Themes](https://github.com/LMMS/lmms/wiki/Becoming-a-Theme-Developer), (GitBook: [GUI Components](https://docs.lmms.io/developer-guides/gui/))
+ * [[Automation Internals]] (GitBook: [Controlling Playback](https://docs.lmms.io/developer-guides/core/controlling-playback))
+ * [[Core architecture|LMMS Architecture]] (GitBook: [Core Structure](https://docs.lmms.io/developer-guides/core))
  * [[Unit testing]]
+ * [[Submitting a patch]]
 
 ## Contact Us
  * [Project Maintainers](Project-Maintainers)
