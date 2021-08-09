@@ -40,3 +40,5 @@ Automation is usually done by saving an XML node "automationpattern" (inside a n
 When loading a savefile, LMMS can load automation patterns and automatable models in arbitrary order. When loading a pattern's object node, a variable `AutomationPattern::m_idsToResolve` gets filled with the journalling IDs. After the full song has been loaded, `AutomationPattern::resolveAllIDs()` adds model pointers to the `AutomationPattern::m_objects` array.
 
 Now, when `AutomationPatternView::paintEvent` is being called to draw a pattern view, the minimum and maximum value are fetched directly from the first object (i.e. the first `AutomatableModel`) of the `AutomatablePattern`.
+
+See also https://docs.lmms.io/developer-guides/core/controlling-playback
