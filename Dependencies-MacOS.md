@@ -73,6 +73,14 @@ Then apply some manual patches
 
 ## Troubleshooting
 
+### Namespace Errors
+> ```diff
+> - include/QtCore/qglobal.h:675:70: error: no template named 'is_arithmetic_v' in namespace 'std'; did you mean 'is_arithmetic'?
+> ```
+
+Check to make sure only `qt5` is installed, the build system may be getting headers from another Qt version.
+
+
 ### Library Loading Issues
    ```bash
    export DYLD_PRINT_LIBRARIES=1
