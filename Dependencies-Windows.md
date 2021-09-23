@@ -2,9 +2,10 @@
  * Steps are provided for [Ubuntu](#ubuntu-cross-compile) and [Windows](#windows-msvc)
 
 ## Contents
- * [**Cross-compiling on Ubuntu**](#ubuntu-cross-compile)
+ * [**Cross-compiling on Ubuntu-based systems**](#ubuntu-cross-compile)
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
     * [Installing Dependencies](#mingw-dependencies)
+ * [**Cross-compiling on Arch-based systems**](#arch-cross-compile)
  * [**Compiling on Windows using MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
     * [Installing Dependencies](#installing-dependencies)
