@@ -68,9 +68,6 @@ nsis qt4-linguist-tools
 
 ## Arch Cross Compile
 ```bash
-# mingw-w64-libjpeg fails the checksum, install -turbo first instead
-yay -S mingw-w64-libjpeg-turbo
-
 yay -S mingw-w64-sdl2 mingw-w64-libvorbis mingw-w64-lame \
 mingw-w64-fluidsynth mingw-w64-glib2 mingw-w64-portaudio \
  mingw-w64-libsndfile mingw-w64-fftw mingw-w64-flac \ 
