@@ -1,5 +1,5 @@
 ```bash
-sudo dnf install git qt5-devel qt5-qtbase-private-devel libsndfile-devel fftw3-devel libvorbis-devel \
+sudo dnf install git qt5-base qt5-qtbase-devel qt5-qtbase-private-devel libsndfile-devel fftw3-devel libvorbis-devel \
      libsamplerate-devel libogg-devel stk-devel fltk-devel fltk-fluid \
      fluidsynth-devel alsa-lib-devel pulseaudio-libs-devel gcc-c++ xcb-util-devel \
      Carla Carla-devel Carla-vst lv2-carla \
