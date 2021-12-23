@@ -167,6 +167,8 @@ If you completed the first cmake command in the section above, it will have also
 By default when you generate an msvc solution file, cmake will be configured for release. This means the release version of the libraries in vcpkg will be used even if you choose debug in visual studio. You can use a utility like cmake-gui to change the build type from release to debug and then configure and generate again.
 
 You can also use cmake-gui to create the initial solution file. When you configure for the first time, select your compiler and select the option: Select toolchain file for cross-compiling. The file you should be using is `<vcpkg-install-path>\scripts\buildsystems\vcpkg.cmake`
+
+Alternately, Visual Studio should automatically detect that you are running a CMAKE project if you open the root LMMS folder. You will however need to set the QT path in `CMakeSettings.json`. This can easily be managed by right clicking on `CMakeSettings.json` and selecting `Edit CMake Settings`. Then scroll down to the `Qt5_DIR` variable and browser for the QT installation folder.
 <br><!-- End Section--><br>
 
 
