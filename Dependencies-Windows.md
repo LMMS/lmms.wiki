@@ -112,7 +112,9 @@ git clone -b master https://github.com/LMMS/lmms.git
          * If you want to build for 64-bit, you need to also install the 32-bit package as well to support 32-bit VSTs.
     * Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator'.
 3. Install CMake from here: https://cmake.org/download/
-4. Install Git from here: https://git-scm.com/download/win
+    * This is included in visual studio, do we really need to download it here as well...?
+4. (Optional) Install Git from here: https://git-scm.com/download/win
+    * This is only needed if you want to use git in the command line as seen in the following section.
 
 ### Installing dependencies
 
