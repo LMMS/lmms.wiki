@@ -113,8 +113,7 @@ git clone -b master https://github.com/LMMS/lmms.git
     * Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator'.
 3. Install CMake from here: https://cmake.org/download/
     * This is included in visual studio, do we really need to download it here as well...?
-4. (Optional) Install Git (if you don't already have it) from here: https://git-scm.com/download/win
-    * This is only needed if you want to use git in the command line as seen in the following section.
+4. Install Git (if you don't already have it) from here: https://git-scm.com/download/win
 
 ### Installing dependencies
 
