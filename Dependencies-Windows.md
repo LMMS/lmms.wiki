@@ -107,7 +107,7 @@ git clone -b master https://github.com/LMMS/lmms.git
     * Make sure to download the `Desktop Development with C++` tools. If you already have Visual Studio downloaded, you can 'modify' it with the Visual Studio Installer.
 2. Install Qt Open Source version from here: https://www.qt.io/download.
     * Follow the installer and create a free account if you do not have one already.
-    * When you get to the 'Select Components' stage, expand the newest Qt version (5.15.1 at the time of writing) and just select 'MSVC 2019 64-bit' and 'MSVC 2019 32-bit'.
+    * When you get to the 'Select Components' stage, select version 5.15.2 and just select 'MSVC 2019 64-bit' and 'MSVC 2019 32-bit'.
          * If you only want to build for 32-bit, you can just select the 32-bit option.
          * If you want to build for 64-bit, you need to also install the 32-bit package as well to support 32-bit VSTs.
     * Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator'.
