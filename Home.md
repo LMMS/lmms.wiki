@@ -1,13 +1,3 @@
-### LMMS 1.2.2 (Stable Version)
-
-<a href="https://linkify.me/AJfhjG3"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/AJfhjG3">LMMS for Windows</a>
-
-<a href="https://github.com/LMMS/lmms/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LMMS/lmms/releases">LMMS for Mac</a>
-
-<a href="https://github.com/LMMS/lmms/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LMMS/lmms/releases">LMMS for Linux</a>
-
-
-
 ## Getting Started
  * [[Cloning the source code|Accessing git repository]]
  * [[Compiling]]  
