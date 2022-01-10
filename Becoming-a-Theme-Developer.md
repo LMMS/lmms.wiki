@@ -90,8 +90,8 @@ LMMS developers have created several tags for elements, some of which have uniqu
  EffectRackView
  EffectSelectDialog (add effect dialog)
  Fader
- FxLine
- FxMixerView
+ MixerLine
+ MixerView
  LmmsPalette
  PatternView
  PianoRoll
@@ -178,15 +178,15 @@ QMainWindow
             QMdiSubWindow
               QMainWindow
                 PianoRoll (and it continues like AutomationEditor)
-            [FX Mixer]
+            [Mixer]
             QMdiSubWindow
-              FxMixerView
-                FxLine (master channel)
+              MixerView
+                MixerLine (master channel)
                 QScrollArea
                   QWidget
                     QScrollBar
                     QWidget
-                      FxLine
+                      MixerLine
               QPushButton (close)
               QWidget
                 QPushButton (+)
