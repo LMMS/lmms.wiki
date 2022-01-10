@@ -30,7 +30,7 @@ LMMS has a class for audio rendering, named `AudioEngine` (previously called `Mi
 ### Audio engine worker threads
 `AudioEngineWorkerThread` (previously called `MixerWorkerThread`) processes `ThreadableJob`s queued in `AudioEngine::renderNextBuffer`. There are three kinds of jobs that `AudioEngineWorkerThread` runs:
 - `AudioPort`: Processes intermediate audio signals(Currently used for audio effects for tracks)
-- `FxChannel`: Processes audio effects per FX channel
+- `MixerChannel`: Processes audio effects per Mixer channel (previously called `FxChannel`)
 - `PlayHandle`: Plays notes/instruments/audio samples
 
 ### Synchronization with the audio engine
