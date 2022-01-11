@@ -39,7 +39,7 @@ Now it's time to find the part of LMMS' code relevant to your improvement.
     * GUI stuff is in [src/gui](https://github.com/LMMS/lmms/tree/master/src/gui).
       * Piano roll and the other editors are in, you guessed it, [src/gui/editors](https://github.com/LMMS/lmms/tree/master/src/gui/editors).
     * You can try looking at [merged pull requests](https://github.com/LMMS/lmms/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged) to see what files are changed for what kind of feature.
-      * For example, [adding ghost notes](https://github.com/LMMS/lmms/pull/4575) involved a lot of [changes in PianoRoll.cpp and Pattern.cpp](https://github.com/LMMS/lmms/pull/4575/files).
+      * For example, [adding ghost notes](https://github.com/LMMS/lmms/pull/4575) involved a lot of [changes in PianoRoll.cpp and MidiClip.cpp](https://github.com/LMMS/lmms/pull/4575/files).
   * In addition, we have some wiki pages about how parts of the code work:
     * [LMMS Architecture](https://github.com/LMMS/lmms/wiki/LMMS-Architecture) for a general overview.
     * [Plugin development](https://github.com/LMMS/lmms/wiki/Plugin-development) for development of instruments or effects.

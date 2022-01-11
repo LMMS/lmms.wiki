@@ -37,12 +37,12 @@ Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 0ms
 ********* Start testing of AutomationTrackTest *********
 Config: Using QtTest library 5.9.2, Qt 5.9.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 4.8.4)
 PASS   : AutomationTrackTest::initTestCase()
-PASS   : AutomationTrackTest::testPatternLinear()
-PASS   : AutomationTrackTest::testPatternDiscrete()
-PASS   : AutomationTrackTest::testPatterns()
+PASS   : AutomationTrackTest::testClipLinear()
+PASS   : AutomationTrackTest::testClipDiscrete()
+PASS   : AutomationTrackTest::testClips()
 PASS   : AutomationTrackTest::testLengthRespected()
 PASS   : AutomationTrackTest::testInlineAutomation()
-called Track::getTCO( 0 ), but TCO 0 doesn't exist
+called Track::getClip( 0 ), but clip 0 doesn't exist
 PASS   : AutomationTrackTest::testBBTrack()
 PASS   : AutomationTrackTest::testGlobalAutomation()
 PASS   : AutomationTrackTest::cleanupTestCase()

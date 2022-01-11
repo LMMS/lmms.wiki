@@ -82,8 +82,9 @@ LMMS developers have created several tags for elements, some of which have uniqu
  AutomatableSlider (master volume, master pitch)
   :handle:vertical and :handle:horizontal
  AutomationEditor
- AutomationPatternView
- BBTCOView
+ AutomationClipView
+ BBClipView
+ ClipView
  ComboBox
  ControllerRackView
  CPULoadWidget
@@ -93,12 +94,11 @@ LMMS developers have created several tags for elements, some of which have uniqu
  MixerLine
  MixerView
  LmmsPalette
- PatternView
  PianoRoll
  PianoView
  PluginDescList
  PluginDescWidget
- SampleTCOView
+ SampleClipView
  SubWindow (windows in the QMdiArea)
  TextFloat (appears when adjusting dials)
  TrackContainerView
@@ -143,7 +143,7 @@ QMainWindow
             [Song Editor and Beat+Bassline/Pattern Editor]
             QMdiSubWindow
               QLabel
-              QMainWindow (song/pattern editor)
+              QMainWindow (song/clip editor)
                 QToolBar (a mysterious empty toolbar with a handle)
                 QToolBar (song editor/bb-editor toolbar)
                   ComboBox (not QComboBox, this is a custom model)
@@ -159,10 +159,10 @@ QMainWindow
                             QPushButton (menu button)
                             TrackLabelButton
                           TrackContentWidget
-                            AutomationPatternView
-                            BBTCOView
-                            PatternView
-                            SampleTCOView
+                            AutomationClipView
+                            BBClipView
+                            MidiClipView
+                            SampleClipView
                       QScrollBar
                   QScrollBar
               QPushButton (Resize, close)

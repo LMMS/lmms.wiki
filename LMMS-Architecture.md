@@ -14,11 +14,11 @@ Model emits `Model::dataChanged` signal when its data is changed and `Model::pro
 
 ## BB tracks
 
-A list of TCOs(`TrackContentObjects`) by calling `Track::getTCOs` for beat/bassline(BB) tracks(type `Track::BBTrack`) are actually blocks within the song editor, not within the BB editor.
+A list of clips by calling `Track::getClips` for beat/bassline(BB) tracks(type `Track::BBTrack`) are actually blocks within the song editor, not within the BB editor.
 
-All tracks in BB editor are located within a separate track container `BBTrackContainer`. You can access the container by `Engine::getBBTrackContainer()`. Playing a certain BB track (i.e. all TCOs of the tracks inside at a certain position) is achieved via `BBTrack::play(...)`.
+All tracks in BB editor are located within a separate track container `BBTrackContainer`. You can access the container by `Engine::getBBTrackContainer()`. Playing a certain BB track (i.e. all clips of the tracks inside at a certain position) is achieved via `BBTrack::play(...)`.
 
-Tracks in BB editor has one TCO per each beat/bassline. The index of BB track corresponds to the index of TCO for parent BB track in the track.
+Tracks in BB editor has one clip per each beat/bassline. The index of BB track corresponds to the index of clip for parent BB track in the track.
 
 ## Audio rendering
 LMMS has a class for audio rendering, named `AudioEngine` (previously called `Mixer`). `AudioEngine::renderNextBuffer` contains the main functionality of `AudioEngine`. Major works that the function does:
