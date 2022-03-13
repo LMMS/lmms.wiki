@@ -171,10 +171,6 @@ Alternately, Visual Studio should automatically detect that you are running a CM
 
 **Note:** Visual Studio can be very strange, and sometimes you may have to do some fudging around with saving the CMakeSettings.json file, cleaning, rebuilding, restarting visual studio etc to get lmms building…
 
-
-<br><!-- End Section--><br>
-
-
 If you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed, you can use the Linux commands instead.
 
 **NOTE: You have to type `bash` into Command Prompt in order to use Linux commands.**
