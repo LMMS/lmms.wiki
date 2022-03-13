@@ -169,6 +169,8 @@ You can also use cmake-gui to create the initial solution file. When you configu
 
 Alternately, Visual Studio should automatically detect that you are running a CMAKE project if you open the root LMMS folder. You will however need to set the QT path in `CMakeSettings.json`. This can easily be managed by right clicking on `CMakeSettings.json` and selecting `Edit CMake Settings`. Then scroll down to the `Qt5_DIR` variable and browser for the QT installation folder, then go into the version you have downloaded and navigate to `msvc2019_64/lib/cmake`. You will also need to set the locations for the libraries you downloaded through vcpkg, which can be found in the `packages` folder of wherever you installed vcpkg.
 
+**Note:** Visual Studio can be very strange, and sometimes you may have to do some fudging around with saving the CMakeSettings.json file, cleaning, rebuilding, restarting visual studio etc to get lmms building…
+
 
 <br><!-- End Section--><br>
 
