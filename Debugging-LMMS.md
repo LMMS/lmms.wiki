@@ -57,10 +57,10 @@ Generally, the most useful bit of debugging information you can obtain here is a
 #1  0x00007ffff6929ea3 in QObject::~QObject() () from /usr/lib/x86_64-linux-gnu/libQtCore.so.4
 #2  0x000000000062eea4 in Engine::~Engine (this=0xa12d2d0, __in_chrg=<optimized out>) at /home/user/lmms/build-debug-gcc/src/../../include/Engine.h:45
 #3  0x00007fffc06e4ab9 in NulEngine::~NulEngine (this=0xa12d2a0, __in_chrg=<optimized out>, __vtt_parm=<optimized out>)
-    at /home/user/lmms/plugins/zynaddsubfx/zynaddsubfx/src/Nio/NulEngine.cpp:76
-#4  0x00007fffc06949d7 in LocalZynAddSubFx::~LocalZynAddSubFx (this=0xa12d0d0, __in_chrg=<optimized out>) at /home/user/lmms/plugins/zynaddsubfx/LocalZynAddSubFx.cpp:92
-#5  0x00007fffc022fbfa in ZynAddSubFxInstrument::~ZynAddSubFxInstrument (this=0x7fffec9cb960, __in_chrg=<optimized out>) at /home/user/lmms/plugins/zynaddsubfx/ZynAddSubFx.cpp:150
-#6  0x00007fffc022fda9 in ZynAddSubFxInstrument::~ZynAddSubFxInstrument (this=0x7fffec9cb960, __in_chrg=<optimized out>) at /home/user/lmms/plugins/zynaddsubfx/ZynAddSubFx.cpp:155
+    at /home/user/lmms/plugins/ZynAddSubFx/zynaddsubfx/src/Nio/NulEngine.cpp:76
+#4  0x00007fffc06949d7 in LocalZynAddSubFx::~LocalZynAddSubFx (this=0xa12d0d0, __in_chrg=<optimized out>) at /home/user/lmms/plugins/ZynAddSubFx/LocalZynAddSubFx.cpp:92
+#5  0x00007fffc022fbfa in ZynAddSubFxInstrument::~ZynAddSubFxInstrument (this=0x7fffec9cb960, __in_chrg=<optimized out>) at /home/user/lmms/plugins/ZynAddSubFx/ZynAddSubFx.cpp:150
+#6  0x00007fffc022fda9 in ZynAddSubFxInstrument::~ZynAddSubFxInstrument (this=0x7fffec9cb960, __in_chrg=<optimized out>) at /home/user/lmms/plugins/ZynAddSubFx/ZynAddSubFx.cpp:155
 #7  0x000000000060a2c3 in InstrumentTrack::~InstrumentTrack (this=0x7fffec9c9520, __in_chrg=<optimized out>) at /home/user/lmms/src/tracks/InstrumentTrack.cpp:162
 [...]
 ```
