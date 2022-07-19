@@ -2,18 +2,21 @@ Everybody has their own preferred style for writing code, however, in the intere
 
 This convention page follows the requirements keywords of [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt). Requirements are seen as CAPITAL letter words.
 
-The majority of LMMS conventions follows the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style). Some conventions are repeated here, and if not noted here MAY fall under the Qt style.
+The majority of LMMS conventions follows the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style). Some conventions are repeated here, and if not noted here MAY fall under the Qt style. The [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) also contain good advice, and MAY be referenced in situations not covered by these conventions.
 
 ## Header Files and Include Statements
 
 ### Header Guards
-Header guards MUST NOT begin with an underscore `_`. Identifiers that begin with an underscore + CAPITAL letter are reserved identifiers in C++. If you edit an older file which contains an improper header guard, please fix it to comply with guidelines.
+Header guards MUST NOT begin with an underscore `_`. Identifiers that begin with an underscore followed by a CAPITAL letter are reserved identifiers in C++. If you edit an older file which contains an improper header guard, please fix it to comply with guidelines.
 
 ### Include Order
 The first `#include` in a `cpp` file MUST be its own related header file. Afterwards group `#include`s by type, where groups are separated by a newline, and ordered by name.
 ```cpp
 // MySourceFile.cpp
 #include "MySourceFile.h"
+
+#include <algorithm>
+#include <vector>
 
 #include <QMap>
 #include <QString>
@@ -26,14 +29,21 @@ The first `#include` in a `cpp` file MUST be its own related header file. Afterw
 ## Naming
 
 ### Type Names
-Types MUST begin with an uppercase letter.
+Types MUST begin with an uppercase letter, unless a lowercase letter is required for the code to function.
 ```cpp
 class ResourcesDB;
-enum MyEnum
+enum class MyEnum
 {
-...
+	// ...
 };
-typedef QList<AutomatableModel *> AutoModelList;
+using AutoModelList = std::vector<AutomatableModel*>;
+
+struct MyCustomDeleter
+{
+	using pointer = int; // Okay, since unique_ptr requires this specific type name
+	void operator()(int);
+};
+using MyCustomPointer = std::unique_ptr<int, MyCustomDeleter>;
 ```
 
 ### Variable Names
@@ -51,6 +61,9 @@ static int s_quantization;
 
 ### Function Parameters
 Some older code prefixed function parameters with an underscore `_`. Function parameters SHOULD NOT be prefixed with an underscore.
+
+### Namespaces
+Namespaces MUST use `lower_snake_case`.
 
 ## Formatting
 
@@ -80,7 +93,23 @@ p = 0; // BAD
 ```
 
 ### Ternary Operator
-The ternary operator `? :` SHOULD be used only when it makes the code more readable or streamlined.
+The ternary operator `? :` SHOULD be used only when conditionally selecting one of two values. It SHOULD NOT be used when the value of the expression is not used.
+```cpp
+// BAD - result begins uninitialised and cannot be made const. Ample opportunity for bugs.
+int value;
+if (useA()) { value = getA(); }
+else { value = getB(); }
+
+// GOOD - can initialise the result variable at declaration and make it const.
+const auto value = useA() ? getA() : getB();
+
+// BAD - result is unused, code is unclear
+hasError() ? throw error{"oh no"} : doSomethingElse();
+
+// GOOD - clear
+if (hasError()) { throw error{"oh no"}; }
+doSomethingElse();
+```
 
 ### Whitespace
 #### Braces
@@ -111,7 +140,7 @@ if (m_sample > 0) { --m_sample; }
 ```
 
 #### Return Statements
-Return statements MUST NOT have parenthesis around the returned value.
+Return statements SHOULD NOT have parentheses around the returned value.
 ```cpp
 return (bar); // BAD
 return bar; // GOOD
@@ -124,11 +153,45 @@ return this ; // BAD
 return this; // GOOD
 ```
 
+#### Colons
+Colons MUST be surrounded by spaces in range-based for loops and in base class specifications. Colons MUST NOT be preceeded by space when following a label or access specifier.
+```cpp
+class Foo: public Bar // BAD
+class Foo : public Bar // GOOD
+{
+public : // BAD
+public: // GOOD
+	void foo()
+	{
+		for (const auto bar: m_baz) // BAD
+		for (const auto bar : m_baz) // GOOD
+		{
+			switch (bar)
+			{
+			default : // BAD
+			default: // GOOD
+				break;
+			}
+		}
+	}
+};
+```
+
 #### Infix Operators
-Spaces MUST be before and after infix operators (`=`, `+`, `-`, `*`, `/`, etc.).
+Spaces MUST be used before and after infix operators (`=`, `+`, `-`, `*`, `/`, etc.).
 ```cpp
 sub_note_key_base=base_note_key+octave_cnt*NOTES_PER_OCTAVE; // BAD
 sub_note_key_base = base_note_key + octave_cnt * NOTES_PER_OCTAVE; // GOOD
+```
+
+When wrapping long expressions, infix operators SHOULD be placed at the beginning of the line, not the end.
+```cpp
+someVariable = someLongNameThatMeansTheLineNeedsWrapping -
+	someOtherRatherLongName +
+	iCantThinkOfWhatToCallThisOne; // BAD
+someVariable = someLongNameThatMeansTheLineNeedsWrapping
+	- someOtherRatherLongName
+	+ iCantThinkOfWhatToCallThisOne; // GOOD
 ```
 
 #### Ternary Operator
@@ -150,24 +213,24 @@ a == condition
 Doxygen comments SHOULD use `//! ...` for inline comments about the following line, or `//!< ...` for inline comments for the line they are in, or
 ```
 /**
-    ...
+	...
 */
 ```
 for larger comments. Example:
 
 ```
 /**
-    this
-    is a
-    larger
-    comment
-    about `class s`
+	this
+	is a
+	larger
+	comment
+	about `class s`
 */
 class s
 {
-    //! this comment is above `f` and explains what `f` does
-    void f();
-    int m_i; //!< this comment is behind `m_i` and explains what `m_i` does
+	//! this comment is above `f` and explains what `f` does
+	void f();
+	int m_i; //!< this comment is behind `m_i` and explains what `m_i` does
 };
 ```
 
