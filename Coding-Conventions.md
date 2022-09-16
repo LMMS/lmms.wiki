@@ -59,6 +59,8 @@ float m_currentValue;
 static int s_quantization;
 ```
 
+As an exception, member variables of POD structs with no member functions (except perhaps constructors) SHALL omit these prefixes. Such member variables will only ever be accessed in a way which makes their member status obvious, so the prefix in this case only adds visual clutter.
+
 ### Function Parameters
 Some older code prefixed function parameters with an underscore `_`. Function parameters SHOULD NOT be prefixed with an underscore.
 
