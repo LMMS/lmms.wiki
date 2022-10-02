@@ -20,6 +20,7 @@
 ## Dependencies
 
 The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](#dependencies-quickstart) for most purposes.
+In case you are using windows for building lmms, where package managers do not really exist, we recommend using [vcpkg](https://vcpkg.io/en/index.html)
 
 If you get stuck, please ask in the `#support` channel on [Discord](https://lmms.io/chat).
 
