@@ -161,6 +161,11 @@ If configuring succeeded, compile using
 ```bat
 cmake --build . --config Release
 ```
+The building part is over but LMMS fails to run at this stage. You might get "qt5 dlls missing" errors. To fix that, you need to install LMMS using cmake. I am installing LMMS at `C:/lmms` for this tutorial.
+
+```bat
+cmake --install . --config Release --prefix=C:/lmms
+```
 
 ### Compile using MSVC IDE
 If you completed the first cmake command in the section above, it will have also created lmms.sln in your build directory. 
