@@ -283,6 +283,9 @@ open .           # optional: view in Finder
 #### Linux Packaging
 
 Assumes you've already [installed dependencies](#dependencies-quickstart) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.  This command will fail if `CMAKE_INSTALL_PREFIX` was not provided.
+
+Due to [restrictions](https://github.com/probonopd/linuxdeployqt/issues/340) and [best practice](https://docs.appimage.org/introduction/concepts.html#build-on-old-systems-run-on-newer-systems) you can't build AppImages on systems newer than the [oldest still-supported Ubuntu release](https://wiki.ubuntu.com/Releases) (not counting Extended Security Maintenance).
+
 ```bash
 # from "lmms/build" directory
 make install     # installs to target
