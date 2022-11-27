@@ -125,11 +125,11 @@ git clone -b master https://github.com/LMMS/lmms.git
    cd vcpkg
    .\bootstrap-vcpkg.bat
    ```
-2. Install LMMS dependencies using Vcpkg:
+2. Install LMMS dependencies using Vcpkg
    ```
-   .\vcpkg install fftw3 libsamplerate libsndfile lilv lv2 sdl2 fluidsynth
+   .\vcpkg install --triplet=x64-windows fftw3 libsamplerate libsndfile lilv lv2 sdl2 fluidsynth
    ```
-   If targeting 64bit, add the option `--triplet x64-windows`.
+   Replace `x64-windows` with `x86-windows` if you want to build 32-bit version instead of 64-bit.
 
 ### Compile using Qt Creator
 
