@@ -140,11 +140,11 @@ Skip to the [next section](#compile-using-the-command-line) if you want to use t
 
    ![](https://user-images.githubusercontent.com/2879917/41245398-36be3486-6da8-11e8-96b9-8ca98b227404.png)
 
-3. Assuming Vcpkg is installed at `C:\vcpkg`, add `;C:\vcpkg\installed\x64-windows` to the line starting with `CMAKE_PREFIX_PATH`:
+3. Assuming Vcpkg is installed at `C:\vcpkg`, add `;C:\vcpkg\installed\x64-windows` to the line starting with `CMAKE_PREFIX_PATH`(or `-DCMAKE_PREFIX_PATH`):
 
    ![](https://user-images.githubusercontent.com/2879917/41245528-86437dfe-6da8-11e8-9a10-4c1d898dfbf9.png)
 
-4. Exit the options and open `CMakeLists.txt`.
+4. Exit the options and open `CMakeLists.txt` in the Qt creator window.
 
 ### Compile using the command line
 
