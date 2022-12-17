@@ -35,14 +35,4 @@
  * [Troubleshooting guide](Troubleshooting)
  * [Issue tracker](https://github.com/LMMS/lmms/issues)
 
-## Latest release 1.2.2
-
-
-<a href="https://tracker.iplocation.net/pnsh/"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tracker.iplocation.net/pnsh/">lmms for Windows</a>
-
-<a href="https://github.com/mockito/mockito/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/mockito/mockito/releases">lmms for Mac</a>
-
-<a href="https://github.com/mockito/mockito/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/mockito/mockito/releases">lmms for Linux</a>
-
-
 # You can also choose a page in the panel on the right.
