@@ -103,7 +103,7 @@ git clone -b master https://github.com/LMMS/lmms.git
 
 ### Prerequisites
 
-1. Install Visual Studio Community (if you don't already have it) from here: [https://www.visualstudio.com/downloads/](https://yip.su/2FfeR4)
+1. Install Visual Studio Community (if you don't already have it) from here: [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
     * Make sure to download the `Desktop Development with C++` tools. If you already have Visual Studio downloaded, you can 'modify' it with the Visual Studio Installer.
     * Alternatively, you can use Visual Studio build tools (which includes the compiler and the other stuff but without the ide).
 2. Install Qt Open Source version from here: [https://www.qt.io/download](https://www.qt.io/download).
@@ -112,9 +112,9 @@ git clone -b master https://github.com/LMMS/lmms.git
          * If you only want to build for 32-bit, you can just select the 32-bit option.
          * If you want to build for 64-bit, you need to also install the 32-bit package as well to support 32-bit VSTs.
     * Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator'.
-3. Install CMake from here: [https://cmake.org/download/](https://yip.su/2FfeR4)
+3. Install CMake from here: [https://cmake.org/download/](https://cmake.org/download/)
     * This is included in visual studio, do we really need to download it here as well...?
-4. Install Git (if you don't already have it) from here: [https://git-scm.com/download/win](https://yip.su/2FfeR4)
+4. Install Git (if you don't already have it) from here: [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
 ### Installing dependencies
 
