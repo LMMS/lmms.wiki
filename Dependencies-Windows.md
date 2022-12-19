@@ -148,14 +148,15 @@ Skip to the [next section](#compile-using-the-command-line) if you want to use t
 
 ### Compile using the command line
 
-Configure using CMake. Pass in `Visual Studio 17 2022` (or the version you have in your machine) as the build tool. Also pass in the path to Qt 5.12.5 MSVC 2019 64bit using `-DCMAKE_PREFIX_PATH` and installed Vcpkg to `C:/vcpkg`. Change paths accordingly. For 32 bit qt, we use another argument `-DQT_32_PREFIX=<path to qt install>/msvc2019`
+Configure using CMake. Pass in `Visual Studio 17 2022` (or the version you have in your machine) as the build tool. Also pass in the path to Qt 5.15.2 MSVC 2019 64bit using `-DCMAKE_PREFIX_PATH` and installed Vcpkg to `C:/vcpkg`. Change paths accordingly. For 32 bit qt, we use another argument `-DQT_32_PREFIX=<path to qt install>/msvc2019`
 
 ```bat
 cd lmms
 mkdir build
 cd build
-cmake .. -G "Visual Studio 17 2022" -DCMAKE_PREFIX_PATH=C:/Qt/5.12.5/msvc2019_64 -DQT_32_PREFIX=C:/Qt/5.12.5/msvc2019 -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake
+cmake .. -G "Visual Studio 17 2022" -DCMAKE_PREFIX_PATH=C:/Qt/5.15.2/msvc2019_64 -DQT_32_PREFIX=C:/Qt/5.15.2/msvc2019 -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
+
 If you've build and installed qt5 in vcpkg, you don't need to specify CMAKE_PREFIX_PATH. CMake will find the version inside vcpkg
 
 If configuring succeeded, compile using
@@ -167,6 +168,8 @@ The building part is over but LMMS fails to run at this stage. You might get "qt
 ```bat
 cmake --install . --config Release --prefix=C:/lmms
 ```
+
+If LMMS still gives a "dlls missing" error, or if you saw a "cannot analyze prerequisites" error in the previous two steps, ou may need to switch to the VS Developer Command Prompt in Visual Studio 2022 to run the commands.
 
 ### Compile using MSVC IDE
 If you completed the first cmake command in the section above, it will have also created lmms.sln in your build directory. 
