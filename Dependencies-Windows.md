@@ -169,7 +169,7 @@ The building part is over but LMMS fails to run at this stage. You might get "qt
 cmake --install . --config Release --prefix=C:/lmms
 ```
 
-If LMMS still gives a "dlls missing" error, or if you saw a "cannot analyze prerequisites" error in the previous two steps, ou may need to switch to the VS Developer Command Prompt in Visual Studio 2022 to run the commands.
+If LMMS still gives a "dlls missing" error, or if you saw a "cannot analyze prerequisites" error in the previous two steps, you may need to switch to the VS Developer Command Prompt in Visual Studio 2022 to run the commands.
 
 ### Compile using MSVC IDE
 If you completed the first cmake command in the section above, it will have also created lmms.sln in your build directory. 
