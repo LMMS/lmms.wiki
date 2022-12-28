@@ -212,15 +212,9 @@ a == condition
 
 ### Doxygen layout
 
-Doxygen comments SHOULD use `//! ...` for inline comments about the following line, or `//!< ...` for inline comments for the line they are in, or
-```
-/**
-	...
-*/
-```
-for larger comments. Example:
+Single-line doxygen comments SHOULD use `//! ...` for comments about the following line, and `//!< ...` for comments about the current line. Multi-line doxygen comments SHOULD use `/** ... */`.
 
-```
+```cpp
 /**
 	this
 	is a
@@ -232,35 +226,43 @@ class s
 {
 	//! this comment is above `f` and explains what `f` does
 	void f();
-	int m_i; //!< this comment is behind `m_i` and explains what `m_i` does
+	int m_i; //!< this comment comes after `m_i` and explains what `m_i` does
 };
 ```
 
 For referencing code, you can use backticks, like above, or e.g. `@p` to reference a parameter name.
 
-### Converting to doxygen
+### When to use doxygen comments
 
-Comments in headers SHOULD use doxygen style whenever possible. For example, if you see code like
-```
+Doxygen comments SHOULD be used when writing documentation that is relevant when using the documented entity elsewhere in the codebase. Examples include: the purpose of a function and what its parameters mean, what the data in a member variable means, what a particular class represents, or what sort of functions are contained in a namespace.
+
+Doxygen comments SHOULD NOT be used for comments that are only relevant in the context of the code that contains them. Examples include: what the purpose of a local variable in a function is, details of how a particular algorithm works, or a note indicating that a piece of code needs refactoring.
+
+Most comments in headers will be candidates for doxygen-style comments.
+
+### Converting existing comments to doxygen
+
+When submitting a PR, normal comments relevant to the modified code should be turned into doxygen comments if appropriate. For example, if you see code like
+
+```cpp
 // This function does ...
 void function();
 ```
 then change it to
-```
+```cpp
 //! This function does ...
 void function();
 ```
 
-When submitting a PR, normal comments should be turned into doxygen comments. However, this must be done with care: In the following examples, blindly replacing `//` by `//!` would lead to bad doxygen comments:
+However, changes must be done with care: in the following examples, blindly replacing `//` by `//!` would lead to bad doxygen comments:
 
-```
+```cpp
 // the next two functions do ...
 void f();
 void g();
 ```
 
-
-```
+```cpp
 // This class could need some cleanup
 class c { /* ... */ };
 ```
