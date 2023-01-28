@@ -22,6 +22,7 @@
  * UI Components [Themes](https://github.com/LMMS/lmms/wiki/Becoming-a-Theme-Developer), (GitBook: [GUI Components](https://docs.lmms.io/developer-guides/gui/))
  * [[Automation Internals]] (GitBook: [Controlling Playback](https://docs.lmms.io/developer-guides/core/controlling-playback))
  * [[Core architecture|LMMS Architecture]] (GitBook: [Core Structure](https://docs.lmms.io/developer-guides/core))
+ * [[Generating Documentation With Doxygen]]
  * [[Unit testing]]
  * [[Submitting a patch]]
 
