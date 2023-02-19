@@ -4,7 +4,7 @@ sudo dnf install git qt5-qtbase qt5-qtbase-devel qt5-qtbase-private-devel libsnd
      fluidsynth-devel alsa-lib-devel pulseaudio-libs-devel gcc-c++ xcb-util-devel \
      Carla Carla-devel Carla-vst lv2-carla \
      perl-XML-Parser xcb-util-keysyms-devel \
-     wine.i686 wine-devel.i686 glibc-devel.i686 perl-List-MoreUtils
+     wine.i686 wine-devel.i686 glibc-devel.i686 perl-List-MoreUtils qt5-qtx11extras-devel
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
