@@ -9,6 +9,24 @@ The majority of LMMS conventions follows the [Qt Coding Style](https://wiki.qt.i
 ### Header Guards
 Header guards MUST NOT begin with an underscore `_`. Identifiers that begin with an underscore followed by a CAPITAL letter are reserved identifiers in C++. If you edit an older file which contains an improper header guard, please fix it to comply with guidelines.
 
+Header guards should also prepend the namespace of the class the file declares. For example:
+
+```cpp
+// SongEditor.h
+#ifndef LMMS_GUI_SONG_EDITOR_H
+#define LMMS_GUI_SONG_EDITOR_H
+
+namespace lmms::gui
+{
+
+class SongEditor;
+
+} // namespace lmms::gui
+
+#endif // LMMS_GUI_SONG_EDITOR_H
+
+```
+
 ### Include Order
 The first `#include` in a `cpp` file MUST be its own related header file. Afterwards group `#include`s by type, where groups are separated by a newline, and ordered by name.
 ```cpp
