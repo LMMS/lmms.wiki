@@ -238,9 +238,9 @@ Single-line doxygen comments SHOULD use `//! ...` for comments about the followi
 	is a
 	larger
 	comment
-	about `class s`
+	about `class S`
 */
-class s
+class S
 {
 	//! this comment is above `f` and explains what `f` does
 	void f();
