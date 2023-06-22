@@ -9,6 +9,7 @@ libxml-perl liblist-moreutils-perl qtbase5-dev qtbase5-private-dev \
 qttools5-dev-tools qttools5-dev libqt5x11extras5-dev libx11-xcb-dev libxcb-keysyms1-dev libxcb-util0-dev
 
 # keywords: Unknown command PKG_GET_VARIABLE
+# note: libsdl-dev might need a version number when installing dependencies. Example: libsdl1.2-dev 
 ```
 
 **Replace cmake with cmake3 for Ubuntu 14.04.**
