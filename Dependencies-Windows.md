@@ -184,6 +184,8 @@ Alternately, Visual Studio should automatically detect that you are running a CM
 
 When building, select the 'lmms.exe (Install)' option. It may complain about Perl being missing. If so, you can install Perl and set the appropriate environment variable.
 
+You may only be able to build on Visual Studio 2019, and not a newer version of Visual Studio. This is because QT 5.12 only seems to have options available for up to MSVC 2019.
+
 If you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed, you can use the Linux commands instead.
 
 **NOTE: You have to type `bash` into Command Prompt in order to use Linux commands.**
