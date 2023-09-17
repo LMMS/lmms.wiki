@@ -106,7 +106,7 @@ git clone -b master https://github.com/LMMS/lmms.git
 1. Install Visual Studio Community (if you don't already have it) from here: [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
     * Make sure to download the `Desktop Development with C++` tools. If you already have Visual Studio downloaded, you can 'modify' it with the Visual Studio Installer.
     * Alternatively, you can use Visual Studio build tools (which includes the compiler and the other stuff but without the ide).
-2. Install Qt Open Source version from here: [https://www.qt.io/download](https://www.qt.io/download).
+2. Install Qt Open Source version from here: [https://www.qt.io/download-qt-installer-oss](https://www.qt.io/download-qt-installer-oss).
     * Follow the installer and create a free account if you do not have one already.
     * When you get to the 'Select Components' stage, select version 5.15.2 and just select 'MSVC 2019 64-bit' and 'MSVC 2019 32-bit'.
          * If you only want to build for 32-bit, you can just select the 32-bit option.
