@@ -48,17 +48,17 @@ Alternately, you may download and compile each dependency manually.  This is rec
 #### Build Toolchain
 | Supported | Toolchain | Version | Branch | 
 |-----------|-----------|---------|-------| 
-| ✔️ | [`cmake`](https://cmake.org/) | [`3.3.0`](../blob/master/CMakeLists.txt#L1) |  [`master`](../tree/master) |
+| ✔️ | [`cmake`](https://cmake.org/) | [`3.9.0`](../blob/master/CMakeLists.txt#L1) |  [`master`](../tree/master) |
 | ✔️ | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | [`stable-1.2`](../tree/stable-1.2) |
 | ✔️ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`stable-1.1`](../tree/stable-1.1) |
 
 #### Compiler
-| Supported | Compiler | Version |
-|-----------|----------|---------|
-| ✔️ | [`gcc/g++`](http://gcc.gnu.org/) | `c++11` |
-| ✔️ | [`clang`](https://clang.llvm.org/) |  |
-| ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
-| ⚠️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Experimental, some plugins not supported yet |
+| Supported | Compiler |
+|-----------|----------|
+| ✔️ | [`gcc/g++`](https://gcc.gnu.org/) |
+| ✔️ | [`clang`](https://clang.llvm.org/) |
+| ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |
+| ⚠️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) |
 
 #### Libraries
 
