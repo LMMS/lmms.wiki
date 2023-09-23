@@ -58,7 +58,7 @@ Alternately, you may download and compile each dependency manually.  This is rec
 | ✔️ | [`gcc/g++`](https://gcc.gnu.org/) |
 | ✔️ | [`clang`](https://clang.llvm.org/) |
 | ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |
-| ⚠️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) |
+| ✔️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) |
 
 #### Libraries
 
