@@ -184,6 +184,8 @@ If your Qt5 installation does not reside in standard installation paths, additio
 
 
 ## Compiling
+
+# Do note that this section is for linux and mac. For windows, refer [here](dependencies-windows#troubleshooting)
 Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
 
    ```bash
@@ -199,7 +201,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 Compilation errors are usually attributed to missing packages, misconfigured system or specific compatibility problems.  Please jump to the appropriate troubleshooting guide:
 
-**Troubleshooting:** [Ubuntu](dependencies-ubuntu#troubleshooting), [Debian](dependencies-debian#troubleshooting), [Fedora](dependencies-fedora#troubleshooting), [openSUSE](dependencies-openSUSE#troubleshooting), [Arch](dependencies-arch#troubleshooting), [macOS](dependencies-macOS#troubleshooting), [Windows](dependencies-windows#troubleshooting)
+**Troubleshooting:** [Ubuntu](dependencies-ubuntu#troubleshooting), [Debian](dependencies-debian#troubleshooting), [Fedora](dependencies-fedora#troubleshooting), [openSUSE](dependencies-openSUSE#troubleshooting), [Arch](dependencies-arch#troubleshooting), [macOS](dependencies-macOS#troubleshooting)
 
 
 <br><!-- End Section --><br>
