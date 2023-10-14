@@ -185,7 +185,8 @@ If your Qt5 installation does not reside in standard installation paths, additio
 
 ## Compiling
 
-# Do note that this section is for linux and mac. For windows, refer [here](dependencies-windows#troubleshooting)
+Do note that this section is for linux and mac. For windows, refer [here](dependencies-windows#troubleshooting)
+
 Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
 
    ```bash
