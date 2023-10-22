@@ -98,22 +98,22 @@ Warning, MSVC building is still experimental. Some plugins aren't available when
 Use the `master` branch, MSVC is not supported on `stable-1.2`.
 
 ```bat
-git clone -b master https://github.com/LMMS/lmms.git
+git clone -b master https://github.com/LMMS/lmms.git --recursive-submodules
 ```
 
 ### Prerequisites
 
-1. Install Visual Studio Community (if you don't already have it) from here: [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
+1. Install Visual Studio Community (if you don't already have it) from here: https://www.visualstudio.com/downloads/
     * Make sure to download the `Desktop Development with C++` tools. If you already have Visual Studio downloaded, you can 'modify' it with the Visual Studio Installer.
     * Alternatively, you can use Visual Studio build tools (which includes the compiler and the other stuff but without the ide).
-2. Install Qt Open Source version from here: [https://www.qt.io/download-qt-installer-oss](https://www.qt.io/download-qt-installer-oss).
+2. Install Qt Open Source version from here: https://www.qt.io/download-qt-installer-oss.
     * Follow the installer and create a free account if you do not have one already.
-    * When you get to the 'Select Components' stage, select version 5.15.2 and just select 'MSVC 2019 64-bit' and 'MSVC 2019 32-bit'.
+    * When you get to the 'Select Components' stage, select version 5.15.x and just select 'MSVC 2019 64-bit' and 'MSVC 2019 32-bit'.
          * If you only want to build for 32-bit, you can just select the 32-bit option.
          * If you want to build for 64-bit, you need to also install the 32-bit package as well to support 32-bit VSTs.
     * Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator'.
-3. Install CMake from here: [https://cmake.org/download/](https://cmake.org/download/)
-    * This is included in visual studio, do we really need to download it here as well...?
+3. Install CMake from here: https://cmake.org/download/
+    * This is included in visual studio but we can't use the visual studio one. So we need to manually install it.
 4. Install Git (if you don't already have it) from here: [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
 ### Installing dependencies
@@ -136,19 +136,19 @@ git clone -b master https://github.com/LMMS/lmms.git
 Skip to the [next section](#compile-using-the-command-line) if you want to use the command line instead.
 
 1. Open up Qt Creator
-2. Go to <kbd>Tools</kbd>-><kbd>Options</kbd>->`Build & Run`->`Kits`. Qt Creator should have detected your Qt installation automatically. We need to make adjustments to it so that CMake finds the libraries installed using Vcpkg. Select the detected kit and click <kbd>Change...</kbd> next to "CMake configuration":
+2. Go to `Edit` -> `Preferences` -> `Kits`. Qt Creator should have detected your Qt installation automatically. We need to make adjustments to it so that CMake finds the libraries installed using Vcpkg. 
 
-   ![](https://user-images.githubusercontent.com/2879917/41245398-36be3486-6da8-11e8-96b9-8ca98b227404.png)
+3. Go to `Cmake` -> `Vcpkg` and add your Vcpkg path to Qt. Click apply.
 
-3. Assuming Vcpkg is installed at `C:\vcpkg`, add `;C:\vcpkg\installed\x64-windows` to the line starting with `CMAKE_PREFIX_PATH`(or `-DCMAKE_PREFIX_PATH`):
-
-   ![](https://user-images.githubusercontent.com/2879917/41245528-86437dfe-6da8-11e8-9a10-4c1d898dfbf9.png)
+![image](https://github.com/LMMS/lmms/assets/74815851/5ff4a46d-b05a-44a9-b25f-ebba58b0c712)
 
 4. Exit the options and open `CMakeLists.txt` in the Qt creator window.
 
+5. In the bottom left corner, choose your configuration and click build.
+
 ### Compile using the command line
 
-Configure using CMake. Pass in `Visual Studio 17 2022` (or the version you have in your machine) as the build tool. Also pass in the path to Qt 5.15.2 MSVC 2019 64bit using `-DCMAKE_PREFIX_PATH` and installed Vcpkg to `C:/vcpkg`. Change paths accordingly. For 32 bit qt, we use another argument `-DQT_32_PREFIX=<path to qt install>/msvc2019`
+Configure using CMake. Pass in `Visual Studio 17 2022` (or the version you have in your machine) as the build tool. Also pass in the path to Qt 5.15.2 MSVC 2019 64bit using `-DCMAKE_PREFIX_PATH` and installed Vcpkg toolchain file using `-DCMAKE_TOOLCHAIN_FILE=<path to vcpkg>/scripts/buildsystems/vcpkg.cmake`. Change paths accordingly. For 32 bit qt, we use another argument `-DQT_32_PREFIX=<path to qt install>/msvc2019`
 
 ```bat
 cd lmms
@@ -161,7 +161,8 @@ If you've built and installed qt5 in vcpkg, you don't need to specify CMAKE_PREF
 
 If configuring succeeded, compile using
 ```bat
-cmake --build . --config Release
+cmake --build . --config "Release" 
+:: or Debug if you want to build in debug mode
 ```
 The building part is over but LMMS fails to run at this stage. You might get "qt5 dlls missing" errors. To fix that, you need to install LMMS using cmake. I am installing LMMS at `C:/lmms` for this tutorial.
 
