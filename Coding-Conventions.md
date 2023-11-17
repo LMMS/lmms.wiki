@@ -84,6 +84,17 @@ Exceptions:
 - Public non-static member variables of POD structs with no member functions (except perhaps constructors) which are only ever accessed in a way which makes their member status obvious. These variables SHALL use camel case format in order to limit visual clutter, for example: `sampleRate`.
 - Public static constants. Public static constants SHALL use `UpperCamelCase`.
 
+```cpp
+struct MyPair
+{
+	static constexpr int MyPublicConstant = 123; // GOOD
+	static constexpr int s_myPublicConstant = 123; // BAD
+	int firstMember; // GOOD
+private:
+	int secondMember; // BAD
+};
+```
+
 ### Global Constants
 Global scope constants SHALL use `UpperCamelCase`.
 
