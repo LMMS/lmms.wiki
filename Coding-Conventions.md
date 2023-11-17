@@ -67,9 +67,9 @@ using MyCustomPointer = std::unique_ptr<int, MyCustomDeleter>;
 ### Variable Names
 Variables MUST use camel case format, for example: `nextValue`.
 
-### Class Members
+### Private/Protected Data Members
 1. Non-static member variables MUST be prefixed with `m_`
-1. Static variables MUST be prefixed with `s_`
+1. Static member variables MUST be prefixed with `s_`
 
 The remaining variable name MUST follow the Variable Names rule.
 ```cpp
@@ -77,10 +77,15 @@ float m_currentValue;
 static int s_quantization;
 ```
 
-As an exception, member variables of POD structs with no member functions (except perhaps constructors) SHALL omit these prefixes. Such member variables will only ever be accessed in a way which makes their member status obvious, so the prefix in this case only adds visual clutter.
+### Public Data Members
+The exposure of data members MUST be minimized by choosing more restrictive access specifiers and providing getters/setters if needed.
+
+Exceptions:
+- Public non-static member variables of POD structs with no member functions (except perhaps constructors) which are only ever accessed in a way which makes their member status obvious. These variables SHALL use camel case format in order to limit visual clutter, for example: `sampleRate`.
+- Public static constants. Public static constants SHALL use `UpperCamelCase`.
 
 ### Global Constants
-Global scope constants should use `UpperCamelCase`.
+Global scope constants SHALL use `UpperCamelCase`.
 
 ### Function Parameters
 Some older code prefixed function parameters with an underscore `_`. Function parameters SHOULD NOT be prefixed with an underscore.
@@ -123,7 +128,7 @@ int value;
 if (useA()) { value = getA(); }
 else { value = getB(); }
 
-// GOOD - can initialise the result variable at declaration and make it const.
+// GOOD - can initialize the result variable at declaration and make it const.
 const auto value = useA() ? getA() : getB();
 
 // BAD - result is unused, code is unclear
