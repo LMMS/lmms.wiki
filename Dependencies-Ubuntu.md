@@ -3,16 +3,12 @@
 ```bash
 sudo apt install build-essential cmake libsndfile1-dev libfftw3-dev \
 libvorbis-dev libogg-dev libmp3lame-dev libasound2-dev libjack-jackd2-dev \
-libsamplerate0-dev libsdl-dev libstk0-dev stk libfluidsynth-dev portaudio19-dev \
+libsamplerate0-dev libsdl2-dev libstk0-dev stk libfluidsynth-dev portaudio19-dev \
 libfltk1.3-dev libxinerama-dev libxft-dev libgig-dev git perl libxml2-utils \
 libxml-perl liblist-moreutils-perl qtbase5-dev qtbase5-private-dev \
-qttools5-dev-tools qttools5-dev libqt5x11extras5-dev libx11-xcb-dev libxcb-keysyms1-dev libxcb-util0-dev
-
-# keywords: Unknown command PKG_GET_VARIABLE
-# note: libsdl-dev might need a version number when installing dependencies. Example: libsdl1.2-dev 
+qttools5-dev-tools qttools5-dev libqt5x11extras5-dev libx11-xcb-dev \
+libxcb-keysyms1-dev libxcb-util0-dev
 ```
-
-**Replace cmake with cmake3 for Ubuntu 14.04.**
 
 ### Lv2
 
@@ -40,11 +36,19 @@ sudo apt install wine-dev # for Ubuntu <= 17.04
 
 ### Carla
 
-Install libraries for [Carla](http://kxstudio.linuxaudio.org/Applications:Carla) support (Ubuntu 14.04 provided as example)
+Install libraries for [Carla](http://kxstudio.linuxaudio.org/Applications:Carla) support:
 ```bash
-sudo add-apt-repository -y ppa:kxstudio-debian/libs
-sudo add-apt-repository -y ppa:kxstudio-debian/apps
-sudo apt update
+# Update software sources
+sudo apt-get update
+
+# Install required dependencies if needed
+sudo apt-get install apt-transport-https gpgv wget
+
+# Download kxstudio package file
+wget https://launchpad.net/~kxstudio-debian/+archive/kxstudio/+files/kxstudio-repos_11.1.0_all.deb
+
+# Install it
+sudo dpkg -i kxstudio-repos_11.1.0_all.deb
 sudo apt install -y carla
 ```
 
@@ -62,6 +66,8 @@ sudo apt install libfluidsynth-dev
 sudo apt install libjack-jackd2-dev
 
 # keywords: The following packages have unmet dependencies
+# keywords: Unknown command PKG_GET_VARIABLE
+# note: libsdl-dev might need a version number when installing dependencies. Example: libsdl1.2-dev 
 ```
 
 This can also happen if you already have Jack1 installed on your system, and you're trying to install Jack2 development files. You should try installing Jack1 dev files instead:
