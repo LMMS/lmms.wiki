@@ -63,6 +63,9 @@ Currently, we support
 * Core (except CV ports)
 * URIDs
 * MIDI atoms
+* Buffer Size
+* Options
+* Worker
 
 Run `LMMS_LV2_DEBUG <path to lmms>` to get a complete list of unsupported plugins.
 
