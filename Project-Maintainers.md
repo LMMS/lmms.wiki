@@ -3,6 +3,7 @@ Maintainers are assumed to be active, sorted alphabetically
 
 | Name | Profile | Country | Since | Function |
 |--------|--------|-----------|-----------|-------|
+| Dalton Messmer | [`@messmerd`](https://github.com/messmerd) | 🇺🇸 | 2022 | CLAP interface, Core C++, Bug fixes |
 | Dominic Clark | [`@DomClark`](https://github.com/DomClark) | 🇬🇧 | 2017 | VST interface, Core C++ |
 | Felix Schülke | [`@fschuelke`](https://github.com/fschuelke) | 🇩🇪 | 2019 | Feature development (ocasionally plugin development) |
 | Charlotte "Haicat" | [`@haicat`](https://github.com/haicat) | 🇺🇸 | 2016 | Community Administration, [Support](https://lmms.io/chat) |
