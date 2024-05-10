@@ -81,9 +81,9 @@ For example, if you want to debug ZynAddSubFX, and it is in `/a/b/c/ZynAddSubFX.
 
 ## lv2lint
 
-https://github.com/OpenMusicKontrollers/lv2lint#lv2lint
+https://git.open-music-kontrollers.ch/~hp/lv2lint
 
-It needs to be compiled from source.
+If there isn't a package for it in your linux distro you will need to compile it from source. The lv2lint page above has an up to date description of this process.
 
 By default lv2lint will look for plugins in `LV2_PATH`. For a complete list of options type `lv2lint -h`.
 
