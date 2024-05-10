@@ -98,7 +98,7 @@ Warning, MSVC building is still experimental. Some plugins aren't available when
 Use the `master` branch, MSVC is not supported on `stable-1.2`.
 
 ```bat
-git clone -b master https://github.com/LMMS/lmms.git --recursive-submodules
+git clone -b master https://github.com/LMMS/lmms.git --recurse-submodules
 ```
 
 ### Prerequisites
