@@ -114,6 +114,7 @@ git clone -b master https://github.com/LMMS/lmms.git --recurse-submodules
     * Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator'.
 3. Install CMake from here: https://cmake.org/download/
     * This is included in visual studio but we can't use the visual studio one. So we need to manually install it.
+    * When prompted to add CMake to your `PATH`, [answer yes](https://github.com/LMMS/lmms/assets/6345473/dfd68aa3-8a62-4a01-be15-2dd791e2c780).
 4. Install Git (if you don't already have it) from here: [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
 ### Installing dependencies
