@@ -38,6 +38,7 @@ libgig-mingw-w64 libsamplerate-mingw-w64 libz-mingw-w64-dev \
 binutils-mingw-w64 gcc-mingw-w64 libsoundio-mingw-w64 \
 qt5base-mingw-w64 gcc-mingw-w64-i686 nsis qttools5-dev-tools \
 g++-mingw-w64-x86-64 g++-mingw-w64-i686 mingw-w64-tools libxml-parser-perl liblist-moreutils-perl
+```
 
 <details>
 <summary>Click for 32-bit dependencies</summary>
