@@ -22,7 +22,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | "Spekular" | [`@Spekular`](https://github.com/Spekular) | 🇸🇪 | 2014 | GUI, Community Administration, [Support](https://lmms.io/chat) |
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸 | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
 | Uroš Maravić | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
-| Roshan M R (Ross Maxx) | [`@rossmaxx`](https://github.com/rossmaxx) | IN | 2023 | Build tooling, CMake, Wiki |
+| Roshan M R (Ross Maxx) | [`@rossmaxx`](https://github.com/rossmaxx) | 🇮🇳 | 2023 | Build tooling, CMake, Wiki |
 
 ... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
 
