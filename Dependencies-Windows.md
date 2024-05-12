@@ -47,6 +47,7 @@ g++-mingw-w64-x86-64 g++-mingw-w64-i686 mingw-w64-tools libxml-parser-perl libli
 ```bash
 # For Ubuntu 18.04 "Bionic"
 Sorry, 32-bit instructions are not available for 18.04
+```
 
 </details>
 
