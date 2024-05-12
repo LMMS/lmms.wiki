@@ -13,7 +13,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Johannes Lorenz | [`@JohannesLorenz`](https://github.com/JohannesLorenz) | 🇩🇪 | 2018 | Core C++, Plugin Development, Bugs |
 | Jacoby Davis | [`@davisjacobym`](https://github.com/davisjacobym) | :us: | 2016 | Brand enforcement; public forms administration, [Support](https://lmms.io/chat) |
 | Joshua Wade | [`@SecondFlight`](https://github.com/secondflight) | 🇺🇸 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
-| "Lost Robot" | [`@DouglasDGI`](https://github.com/DouglasDGI) | 🇺🇸 | 2019 | Audio Plugin Development |
+| "Lost Robot" | [`@LostRobotMusic`](https://github.com/LostRobotMusic) | 🇺🇸 | 2019 | Audio Plugin Development |
 | Lukas W | [`@lukas-w`](https://github.com/lukas-w) | 🇩🇪 | 2014 | Project Organization, Core C++, Project/Site Administration |
 | Oskar Wallgren | [`@zonkmachine`](https://github.com/zonkmachine) | 🇸🇪 | 2014 | Bug Fixing, Testing, [Support](https://lmms.io/chat) |
 | "qnebra" | [`@qnebra`](https://github.com/qnebra) | 🇵🇱 | 2018 | Support (Facebook) |
@@ -22,6 +22,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | "Spekular" | [`@Spekular`](https://github.com/Spekular) | 🇸🇪 | 2014 | GUI, Community Administration, [Support](https://lmms.io/chat) |
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸 | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
 | Uroš Maravić | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
+| Roshan M R (Ross Maxx) | [`@rossmaxx`](https://github.com/rossmaxx) | IN | 2023 | Build tooling, CMake, Wiki |
 
 ... name missing?  [Contact us on #devtalk](https://lmms.io/chat).
 
