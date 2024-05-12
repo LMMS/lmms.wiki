@@ -39,15 +39,6 @@ binutils-mingw-w64 gcc-mingw-w64 libsoundio-mingw-w64 \
 qt5base-mingw-w64 gcc-mingw-w64-i686 nsis qttools5-dev-tools \
 g++-mingw-w64-x86-64 g++-mingw-w64-i686 mingw-w64-tools libxml-parser-perl liblist-moreutils-perl
 
-# For Ubuntu 14.04 "Trusty"
-sudo apt-get install git cmake mingw64-x-sdl mingw64-x-libvorbis mingw64-x-lame \
-mingw64-x-fluidsynth mingw64-x-stk mingw64-x-glib2 mingw64-x-portaudio \
-mingw64-x-libsndfile mingw64-x-fftw mingw64-x-flac mingw64-x-fltk \
-mingw64-x-libgig mingw64-x-libsamplerate mingw64-x-pkgconfig \
-mingw64-x-binutils mingw64-x-gcc mingw64-x-runtime mingw64-x-libsoundio \
-mingw64-x-qt5base mingw32-x-gcc mingw32-x-qt5base nsis qt4-linguist-tools
-```
-
 <details>
 <summary>Click for 32-bit dependencies</summary>
 
@@ -56,14 +47,6 @@ mingw64-x-qt5base mingw32-x-gcc mingw32-x-qt5base nsis qt4-linguist-tools
 # For Ubuntu 18.04 "Bionic"
 Sorry, 32-bit instructions are not available for 18.04
 
-# For Ubuntu 14.04 "Trusty"
-sudo apt-get install git cmake mingw32-x-sdl mingw32-x-libvorbis mingw32-x-lame \
-mingw32-x-fluidsynth mingw32-x-stk mingw32-x-glib2 mingw32-x-portaudio \
-mingw32-x-libsndfile mingw32-x-fftw mingw32-x-flac mingw32-x-fltk \
-mingw32-x-libgig mingw32-x-libsamplerate mingw32-x-pkgconfig \
-mingw32-x-binutils mingw32-x-gcc mingw32-x-runtime mingw32-x-qt5base \
-nsis qt4-linguist-tools
-```
 </details>
 
 ## Arch Cross Compile
@@ -186,105 +169,9 @@ Alternately, Visual Studio should automatically detect that you are running a CM
 
 When building, select the 'lmms.exe (Install)' option. It may complain about Perl being missing. If so, you can install Perl and set the appropriate environment variable.
 
-You may only be able to build on Visual Studio 2019, and not a newer version of Visual Studio. This is because QT 5.12 only seems to have options available for up to MSVC 2019.
-
 If you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed, you can use the Linux commands instead.
 
 **NOTE: You have to type `bash` into Command Prompt in order to use Linux commands.**
-
-## Windows MSYS
-⚠️ Warning: This tutorial is very outdated and is left here for reference only.
-Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/) from Start Menu.
-
-<details>
-<summary>I know what I'm doing, show the tutorial</summary>
-
-
-### Setup Shell
-
-Setup a unix-like shell environment using [`msys2`](https://msys2.github.io/)
-
-First, [download](https://msys2.github.io/), install and launch msys2 from Start Menu (or manually from `msys2_shell.cmd`).
-
-**Important** The msys2 mirrors have reliability problems and this causes packages to fail during download.  At any time setting up dependencies if an error occurs, try the command again.  For longer tasks, [scroll up and look for them](https://cloud.githubusercontent.com/assets/6345473/25561734/60bd3132-2d40-11e7-975b-5723a218b0f7.png).
-
-```bash
-# From msys2 desktop application, fetch all available packages
-pacman -Sy
-
-# Update essential utilities
-pacman --needed -S bash pacman pacman-mirrors msys2-runtime
-
-# Restart msys2 (mandatory)
-```
-
-### Setup Basic Build Environment
-Using `msys2` from Start Menu
-
-```bash
-# Fetch list of outdated packages.
-# If this errors out, follow instructions carefully and try again.
-pacman -Su
-
-# "Errors occurred, no packages were upgraded" is normal, just try again
-
-# Download and install the 32-bit and 64-bit toolchains (about 85MB)
-pacman -S mingw-w64-x86_64-gcc mingw-w64-i686-gcc
-
-# Download and install dependencies (about 1.6GB, 8.2GB installed)
-pacman -S git mingw-w64-x86_64-pkg-config make cmake wget p7zip gzip tar binutils mingw-w64-x86_64-qt4 mingw-w64-i686-qt4 gdb diffutils perl-List-MoreUtils perl-XML-Parser
-
-```
-Qt5 hasn't been tested and will likely cause problems but can be provided by installing `mingw-w64-x86_64-qt5 mingw-w64-i686-qt5` instead of qt4 packages.
-
-**Qt5 egg**
-```
-# Download and install dependencies (about 1.6GB, 8.2GB installed)
-pacman -S git mingw-w64-x86_64-pkg-config make cmake wget p7zip gzip tar binutils mingw-w64-x86_64-qt5 mingw-w64-i686-qt5 gdb diffutils perl-List-MoreUtils perl-XML-Parser
-```
-
-### Setup Remaining Dependencies
-Using `Mingw-w64` from Start Menu (or manually via `mingw64.exe`).  
-
-**Important** The following commands **won't work** from msys2 console.  It needs to be mingw!
-
-```bash
-# Delete any old helper scripts
-rm -f msys_helper.sh
-
-# Download latest msys_helper.sh helper script from master
-wget https://raw.githubusercontent.com/lmms/lmms/master/cmake/msys/msys_helper.sh --no-check-certificate
-
-# Run the helper script. This will automatically:
-# - Download/extract/install the Ubuntu mingw ppa (400MB)
-# - Download/compile any conflicting libraries
-# - Configure git for use with msys
-./msys_helper.sh
-
-# "cp: cannot create regular file" is normal, please ignore
-
-# There will be warnings during library compilations, please ignore
-```
-
-### Setup Additional Workarounds
-From `cmd.exe`, as Administrator
-```bash
-# Create symlinks, moc.exe work-around
-# - Adjust paths if msys2 was installed in non-standard location
-mklink /d %SystemDrive%\mingw64 %SystemDrive%\msys64\mingw64
-mklink /d %SystemDrive%\mingw32 %SystemDrive%\msys64\mingw32
-mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
-```
-
-&nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
-<br><!-- End Section--><br>
-
-If you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed, you can use the Linux commands instead.
-
-**NOTE: You have to type `bash` into Command Prompt in order to use Linux commands.**
-
-</details>
-
 
 ## Troubleshooting
 
