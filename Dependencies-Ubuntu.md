@@ -59,6 +59,17 @@ sudo apt install -y carla
 
 ## Troubleshooting
 
+### CMake
+
+Some project operations -- such as generating AppImages -- may require a newer version of CMake.  To force a newer version, install from `snap`:
+
+```bash
+sudo snap install cmake --classic
+alias cmake='snap run cmake'
+
+# keywords: WARNING AppImage creation requires at least CMake 3.19
+```
+
 ### Unmet dependencies
 Sometimes `apt` will not allow all packages to be installed simultaneously. (e.g. `foo : Depends: bar (=1.0.0) but it is not going to be installed`).  Install them or resolve dependencies individually.
 ```bash
