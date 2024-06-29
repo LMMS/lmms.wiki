@@ -58,7 +58,7 @@ nsis mingw-w64-tools
 ```bash
 git clone https://github.com/lmms/lmms
 cd lmms
-cmake -S . -B build -DCMAKE_INSTALL_PREFIX=./install -DCMAKE_TOOLCHAIN_FILE="./cmake/toolchains/MinGW-W64-64.cmake"
+cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE="./cmake/toolchains/MinGW-W64-64.cmake"
 cmake --build build
 ```
 
