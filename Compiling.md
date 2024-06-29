@@ -292,6 +292,6 @@ Using [GitHub releases](https://help.github.com/articles/creating-releases/), Pr
 * **Project Release**: Used for distributing official stable and release candidate packages.
    * URL: `https://github.com/lmms/lmms/releases`
 
-> Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
+Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
 
-&nbsp;&nbsp;&nbsp; ... example release notes available [here](../releases/tag/v1.1.0).
+Example release notes available [here](../releases/tag/v1.1.0).
