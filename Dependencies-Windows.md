@@ -16,9 +16,11 @@
 <br><!-- End Section--><br>
 
 ## Linux Cross Compile
+
+### Debian Cross Compile
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Ubuntu.
 
-### Setup PPA
+#### Setup PPA
 ```bash
 # For Ubuntu 18.04 "Bionic" and above
 sudo add-apt-repository ppa:tobydox/mingw-w64
@@ -29,7 +31,7 @@ sudo add-apt-repository ppa:tobydox/mingw-x-trusty
 sudo apt-get update
 ```
 
-### MinGW Dependencies
+#### MinGW Dependencies
 ```bash
 # For Ubuntu 18.04 "Bionic"
 sudo apt-get install git cmake sdl-mingw-w64 sdl2-mingw-w64 libvorbis-mingw-w64 lame-mingw-w64 \
