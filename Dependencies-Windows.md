@@ -1,11 +1,12 @@
 ## Background
- * Steps are provided for [Ubuntu](#ubuntu-cross-compile) and [Windows](#windows-msvc)
+ * Steps are provided for [Linux](#linux-cross-compile) and [Windows](#windows-msvc)
 
 ## Contents
- * [**Cross-compiling on Ubuntu-based systems**](#ubuntu-cross-compile)
-    * [Setup Ubuntu PPA Mirrors](#setup-ppa)
-    * [Installing Dependencies](#mingw-dependencies)
- * [**Cross-compiling on Arch-based systems**](#arch-cross-compile)
+ * [**Cross-compiling on Linux-based systems**](#linux-cross-compile)
+   * [**Cross-compiling on Debian-based systems**](#debian-cross-compile)
+      * [Setup PPA Mirrors](#setup-ppa)
+      * [Installing Dependencies](#mingw-dependencies)
+   * [**Cross-compiling on Arch-based systems**](#arch-cross-compile)
  * [**Compiling on Windows using MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
     * [Installing Dependencies](#installing-dependencies)
@@ -14,12 +15,12 @@
 
 <br><!-- End Section--><br>
 
-## Ubuntu Cross Compile
+## Linux Cross Compile
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Ubuntu.
 
 ### Setup PPA
 ```bash
-# For Ubuntu 18.04 "Bionic"
+# For Ubuntu 18.04 "Bionic" and above
 sudo add-apt-repository ppa:tobydox/mingw-w64
 sudo apt-get update
 
@@ -28,7 +29,7 @@ sudo add-apt-repository ppa:tobydox/mingw-x-trusty
 sudo apt-get update
 ```
 
-### Mingw Dependencies
+### MinGW Dependencies
 ```bash
 # For Ubuntu 18.04 "Bionic"
 sudo apt-get install git cmake sdl-mingw-w64 sdl2-mingw-w64 libvorbis-mingw-w64 lame-mingw-w64 \
