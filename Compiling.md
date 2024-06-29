@@ -37,8 +37,12 @@ Qt 5.9+ is required on the `master` branch. If you're using Linux and your distr
 * [openSUSE](dependencies-opensuse)
 * [Arch | Manjaro](dependencies-arch)
 * [macOS](dependencies-macos)
-* [Windows](dependencies-windows#windows-msvc)
-   * Cross-compile using [mingw](dependencies-windows#ubuntu-cross-compile)
+* [Windows]
+   * [Compile using MSVC](dependencies-windows#windows-msvc)
+<!--
+   * [Compile using MSYS2 and MinGW](dependencies-windows#msys)
+-->
+   * [Cross-compile on Linux using MinGW](dependencies-windows#linux-cross-compile)
 
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 
@@ -58,6 +62,9 @@ Alternately, you may download and compile each dependency manually.  This is rec
 | ✔️ | [`gcc/g++`](https://gcc.gnu.org/) |
 | ✔️ | [`clang`](https://clang.llvm.org/) |
 | ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |
+<!--
+| ✔️ | [`msys2`](https://www.msys2.org/) |
+-->
 | ✔️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) |
 
 #### Libraries
@@ -86,8 +93,6 @@ Alternately, you may download and compile each dependency manually.  This is rec
 
 <br><!-- End Section --><br>
 
-
-
 ## Clone Source Code
 Before preparing the build environment, you must have a [`branch`](../branches) copy of the source code*.
 ```bash
@@ -101,8 +106,6 @@ For most users, this will create a folder `~/lmms` which can be used for buildin
 &nbsp;&nbsp;&nbsp; ... want to switch branches or fast-forward?  See [[Accessing git repository]].
 
 <br><!-- End Section --><br>
-
-
 
 ## Build Environment
 The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.  We recommend using the [CMake Quickstart](#cmake-quickstart) for most purposes.
@@ -155,7 +158,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 > \* When provided on command line, all [options](#build-options) must be prefixed with `-D`, e.g<br>
 > `cmake -DCMAKE_BUILD_TYPE=Debug`
 
-#### Using Qt5(Obsolete)
+#### Using Qt5 (Obsolete)
 **Note**: These flags are ONLY required for `stable-1.2` branch. Newer branches (e.g. `master`) use Qt5 by default and doesn't require this.
 
 <details>
@@ -186,7 +189,7 @@ If your Qt5 installation does not reside in standard installation paths, additio
 
 ## Compiling
 
-Do note that this section is for linux and mac. For windows, refer [here](dependencies-windows)
+Do note that this section is for Linux and Mac. For Windows, refer to [this page](dependencies-windows)
 
 Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
 
