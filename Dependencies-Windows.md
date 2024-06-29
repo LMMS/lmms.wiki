@@ -2,12 +2,12 @@
  * Steps are provided for [Linux](#linux-cross-compile) and [Windows](#windows-msvc)
 
 ## Contents
- * [**Cross-compiling on Linux-based systems**](#linux-cross-compile)
-   * [**Cross-compiling on Debian-based systems**](#debian-cross-compile)
+ * [**Linux Cross-Compile**](#linux-cross-compile)
+   * [**Debian Cross-Compile**](#debian-cross-compile)
 <!--
-   * [**Cross-compiling on Arch-based systems**](#arch-cross-compile)
+   * [**Arch Cross-Compile**](#arch-cross-compile)
 -->
- * [**Compiling on Windows using MSVC**](#windows-msvc)
+ * [**Windows MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
     * [Installing Dependencies](#installing-dependencies)
     * [Compile using Qt Creator](#compile-using-qt-creator)
@@ -15,9 +15,9 @@
 
 <br><!-- End Section--><br>
 
-## Linux Cross Compile
+## Linux Cross-Compile
 
-### Debian Cross Compile
+### Debian Cross-Compile
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Ubuntu.
 
 ```bash
