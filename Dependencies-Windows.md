@@ -54,19 +54,17 @@ mingw-w64-libsoundio mingw-w64-gcc mingw-w64-binutils \
 nsis mingw-w64-tools
 ```
 -->
-### Configure the build to use Min
+### Build the app (64-bit example)
 ```bash
 git clone https://github.com/lmms/lmms
 cd lmms
-mkdir build
-cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=../target/
-cmake --build .
+cmake -S . -B build -DCMAKE_INSTALL_PREFIX=./install -DCMAKE_TOOLCHAIN_FILE="./cmake/toolchains/MinGW-W64-64.cmake"
+cmake --build build
 ```
 
-### Create a Windows desktop installer
+### Create a Windows NSIS installer
 ```bash
-make -j4 package
+cmake --build build --target package
 ```
 
 ... see more compiling options [here](https://github.com/LMMS/lmms/wiki/Compiling#compiling).
