@@ -127,19 +127,9 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
    cmake .. -DCMAKE_INSTALL_PREFIX=../target/
    ```
 
-   -- OR --
-
-   #### Running CMake for [Windows](dependencies-windows)*
-   ```bash
-   # from "lmms/build" directory
-   ../cmake/build_win64.sh
-   ```
-   > \* For 32-bit,  use `build_win32.sh` instead. On `stable-1.2` or older, use `build_mingw64.sh` or `build_mingw32.sh` respectively.
-
-
    **Notes:**
    - In case you want to build LMMS <= `stable-1.2` with Qt5, see [Using Qt5](#using-qt5obsolete).
-   - On macOS, adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"` to the end of the cmake command will point CMake to Qt5.
+   - On MacOS, adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"` to the end of the cmake command will point CMake to Qt5.
    - If CMake complains about not being able to find `wine`, add `-DCMAKE_PREFIX_PATH=/usr/lib/wine` to the end of the cmake command.
 
 ### Build Options
