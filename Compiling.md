@@ -44,7 +44,7 @@ Qt 5.9+ is required on the `master` branch. If you're using Linux and your distr
    * [Compile using MSYS2 and MinGW](dependencies-windows#msys)
 -->
 
-&nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
+A platform is missing?  Add it [like this](dependencies-foobar).
 
 ### Dependencies Detailed
 Alternately, you may download and compile each dependency manually.  This is recommended for advanced users only.
