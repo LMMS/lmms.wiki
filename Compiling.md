@@ -175,8 +175,6 @@ If your Qt5 installation does not reside in standard installation paths, additio
 
 <br><!-- End Section --><br>
 
-
-
 ## Compiling
 
 Do note that this section is for Linux and Mac. For Windows, refer to [this page](dependencies-windows)
@@ -198,10 +196,7 @@ Compilation errors are usually attributed to missing packages, misconfigured sys
 
 **Troubleshooting:** [Ubuntu](dependencies-ubuntu#troubleshooting), [Debian](dependencies-debian#troubleshooting), [Fedora](dependencies-fedora#troubleshooting), [openSUSE](dependencies-openSUSE#troubleshooting), [Arch](dependencies-arch#troubleshooting), [macOS](dependencies-macOS#troubleshooting)
 
-
 <br><!-- End Section --><br>
-
-
 
 ## Debugging
 Debugging LMMS requires a re-run of the `cmake` command, but with the debug symbols turned on.
@@ -238,8 +233,6 @@ Assuming you have `clang` (macOS, FreeBSD), you'll need `lldb` installed via `br
    ```
 
 <br><!-- End Section --><br>
-
-
 
 ## Packaging
 
