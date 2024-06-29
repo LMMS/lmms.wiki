@@ -4,7 +4,9 @@
 ## Contents
  * [**Cross-compiling on Linux-based systems**](#linux-cross-compile)
    * [**Cross-compiling on Debian-based systems**](#debian-cross-compile)
+<!--
    * [**Cross-compiling on Arch-based systems**](#arch-cross-compile)
+-->
  * [**Compiling on Windows using MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
     * [Installing Dependencies](#installing-dependencies)
@@ -40,9 +42,8 @@ update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc
 update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix
 ```
 
-</details>
-
-## Arch Cross Compile
+<!--
+### Arch Cross Compile
 ```bash
 yay -S \
 mingw-w64-sdl2 mingw-w64-libvorbis mingw-w64-lame \
@@ -52,14 +53,15 @@ mingw-w64-fltk mingw-w64-libsamplerate \
 mingw-w64-libsoundio mingw-w64-gcc mingw-w64-binutils \
 nsis mingw-w64-tools
 ```
-
-### Configure the build to use mingw
+-->
+### Configure the build to use Min
 ```bash
 git clone https://github.com/lmms/lmms
 cd lmms
 mkdir build
 cd build
-../cmake/build_win64.sh
+cmake .. -DCMAKE_INSTALL_PREFIX=../target/
+cmake --build .
 ```
 
 ### Create a Windows desktop installer
