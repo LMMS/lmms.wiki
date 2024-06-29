@@ -4,8 +4,6 @@
 ## Contents
  * [**Cross-compiling on Linux-based systems**](#linux-cross-compile)
    * [**Cross-compiling on Debian-based systems**](#debian-cross-compile)
-      * [Setup PPA Mirrors](#setup-ppa)
-      * [Installing Dependencies](#mingw-dependencies)
    * [**Cross-compiling on Arch-based systems**](#arch-cross-compile)
  * [**Compiling on Windows using MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
@@ -20,45 +18,36 @@
 ### Debian Cross Compile
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Ubuntu.
 
-#### Setup PPA
 ```bash
-# For Ubuntu 18.04 "Bionic" and above
+# add PPA with dependency libs
 sudo add-apt-repository ppa:tobydox/mingw-w64
 sudo apt-get update
 
-# For Ubuntu 14.04 "Trusty"
-sudo add-apt-repository ppa:tobydox/mingw-x-trusty
-sudo apt-get update
-```
-
-#### MinGW Dependencies
-```bash
-# For Ubuntu 18.04 "Bionic"
-sudo apt-get install git cmake sdl-mingw-w64 sdl2-mingw-w64 libvorbis-mingw-w64 lame-mingw-w64 \
+# add dependencies
+sudo apt-get install \
+git cmake sdl-mingw-w64 sdl2-mingw-w64 libvorbis-mingw-w64 lame-mingw-w64 \
 fluidsynth-mingw-w64 stk-mingw-w64 glib2-mingw-w64 portaudio-mingw-w64 \
 libsndfile-mingw-w64 fftw-mingw-w64 flac-mingw-w64 fltk-mingw-w64 \
 libgig-mingw-w64 libsamplerate-mingw-w64 libz-mingw-w64-dev \
 binutils-mingw-w64 gcc-mingw-w64 libsoundio-mingw-w64 \
 qt5base-mingw-w64 gcc-mingw-w64-i686 nsis qttools5-dev-tools \
 g++-mingw-w64-x86-64 g++-mingw-w64-i686 mingw-w64-tools libxml-parser-perl liblist-moreutils-perl
-```
 
-<details>
-<summary>Click for 32-bit dependencies</summary>
-
-### 32-bit
-```bash
-# For Ubuntu 18.04 "Bionic"
-Sorry, 32-bit instructions are not available for 18.04
+# configure to use POSIX MinGW libs
+update-alternatives --set i686-w64-mingw32-gcc /usr/bin/i686-w64-mingw32-gcc-posix
+update-alternatives --set i686-w64-mingw32-g++ /usr/bin/i686-w64-mingw32-g++-posix
+update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc-posix
+update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix
 ```
 
 </details>
 
 ## Arch Cross Compile
 ```bash
-yay -S mingw-w64-sdl2 mingw-w64-libvorbis mingw-w64-lame \
+yay -S \
+mingw-w64-sdl2 mingw-w64-libvorbis mingw-w64-lame \
 mingw-w64-fluidsynth mingw-w64-glib2 mingw-w64-portaudio \
- mingw-w64-libsndfile mingw-w64-fftw mingw-w64-flac \
+mingw-w64-libsndfile mingw-w64-fftw mingw-w64-flac \
 mingw-w64-fltk mingw-w64-libsamplerate \
 mingw-w64-libsoundio mingw-w64-gcc mingw-w64-binutils \
 nsis mingw-w64-tools
