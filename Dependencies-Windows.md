@@ -3,7 +3,7 @@
 
 ## Contents
  * [**Linux Cross-Compile**](#linux-cross-compile)
-   * [**Debian Cross-Compile**](#debian-cross-compile)
+   * [**Ubuntu Cross-Compile**](#ubuntu-cross-compile)
 <!--
    * [**Arch Cross-Compile**](#arch-cross-compile)
 -->
@@ -19,7 +19,8 @@
 
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Linux.
 
-### Debian Cross-Compile
+### Ubuntu Cross-Compile
+Ubuntu 20.04 (focal) is currently our only officially supported Ubuntu version for cross-compilation.
 
 ```bash
 # add PPA with dependency libs
