@@ -82,7 +82,7 @@ Alternately, you may download and compile each dependency manually.  This is rec
 |   | [`libfluidsynth`](http://fluidsynth.sourceforge.net/) | | SoundFont synthesis library |
 |   | [`fltk`](http://www.fltk.org/) |  | Lightweight GUI library (needed by ZynAddSubFX) |
 |   | [`jack`](http://jackaudio.org/)|  | Software and hardware audio routing |
-|   | [`sdl`](http://www.libsdl.org/)|  | Audio interface library* |
+|   | [`sdl2`](http://www.libsdl.org/)|  | Audio interface library* |
 |   | [`alsa`](http://www.alsa-project.org/) |  | Audio interface library* |
 |   | [`libportaudio`](http://www.portaudio.com/)|  | Audio interface library* | 
 |   | [`libsoundio`](http://libsound.io/)|  | Audio interface library* |
