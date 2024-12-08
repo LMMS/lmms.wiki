@@ -24,7 +24,10 @@ sudo apt install libwine-dev gcc-multilib g++-multilib
 
 ```
 
-# note: It is possible to use wine-(stable, devel, or staging)
+if you still don't get vst support, try running 
+`sudo apt install --install-recommends wine-devel`
+
+#### note: It is possible to use wine-(stable, devel, or staging)
 ```
 
 ### Carla
