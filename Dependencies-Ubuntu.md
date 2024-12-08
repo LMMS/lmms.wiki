@@ -16,12 +16,10 @@ Required packages: `lv2-dev liblilv-dev`
 
 ### VST
 Install libraries for VST support
-On Ubuntu/mint/other stable distros, install wine from WineHQ. Steps available from
-WineHQ site. I'm not listing here because it's a bit too long.
+On Ubuntu/mint/other stable distros, install wine from WineHQ. Follow the steps [listed here](https://gitlab.winehq.org/wine/wine/-/wikis/Debian-Ubuntu) <br>
 After setting up WineHQ, install the packages with the following commands:
 
 ```bash
-sudo apt install --install-recommends winehq-stable
 sudo apt install libwine-dev gcc-multilib g++-multilib
 
 ```
