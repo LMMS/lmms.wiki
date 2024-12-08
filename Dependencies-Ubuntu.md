@@ -16,26 +16,17 @@ Required packages: `lv2-dev liblilv-dev`
 
 ### VST
 Install libraries for VST support
+On Ubuntu/mint/other stable distros, install wine from WineHQ. Steps available from
+WineHQ site. I'm not listing here because it's a bit too long.
+After setting up WineHQ, install the packages with the following commands:
+
 ```bash
-sudo dpkg --add-architecture i386
-sudo apt update
-sudo apt install gcc-multilib g++-multilib libqt5x11extras5-dev \
-libxcb-util0-dev libxcb-keysyms1-dev
+sudo apt install --install-recommends winehq-stable
+sudo apt install libwine-dev gcc-multilib g++-multilib
 
-
-# for Ubuntu <= 17.04
-sudo apt install wine-dev
-
-# for Ubuntu >= 17.10
-sudo apt install wine-stable wine64-tools libwine-dev      # for 64-bit systems
-sudo apt install wine-stable wine32-tools libwine-dev:i386 # for 32-bit systems
+```
 
 # note: It is possible to use wine-(stable, devel, or staging)
-# and corresponding development package from WineHQ repository
-
-# keywords: winegcc: g++ failed
-# keywords: fatal error: bits/c++config.h: No such file or directory
-# keywords: winegcc: File does not exist: /usr/lib/i386/wine/libwinecrt0.a
 ```
 
 ### Carla
