@@ -120,6 +120,7 @@ Skip to the [next section](#compile-using-the-command-line) if you want to use t
 2. Go to `Edit` -> `Preferences` -> `Kits`. Qt Creator should have detected your Qt installation automatically. We need to make adjustments to it so that CMake finds the libraries installed using Vcpkg. 
 
 3. Go to `Cmake` -> `Vcpkg` and add your Vcpkg path to Qt. Click apply.
+    * Depending on your Qt Creator version, you may need to manually enable the `Vcpkg` plugin to be able to see this tab. See [this page](https://doc.qt.io/qtcreator/creator-how-to-enable-plugins.html) for a guide.
 
 ![image](https://github.com/LMMS/lmms/assets/74815851/5ff4a46d-b05a-44a9-b25f-ebba58b0c712)
 
