@@ -19,7 +19,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | "qnebra" | [`@qnebra`](https://github.com/qnebra) | 🇵🇱 | 2018 | Support (Facebook) |
 | Shuyu Liu | [`@liushuyu`](https://github.com/liushuyu) | 🇨🇦 / 🇨🇳 | 2016 | Translations, Branching, Website Development/Administration |
 | Shmuel Hazan | [`@reflexe`](https://github.com/reflexe) | 🇮🇱 / 🇵🇸 | 2017 | Core C++ / Building and CI / Audio devices |
-| Sotonye Atemie | [`@sakertooth`](https://github.com/sakertooth/) | 🇺🇸 | 2022 | Core C++, Bug fixes |
+| Sotonye Atemie | [`@sakertooth`](https://github.com/sakertooth/) | 🇺🇸 / 🇳🇬 | 2022 | Core C++, Bug fixes |
 | "Spekular" | [`@Spekular`](https://github.com/Spekular) | 🇸🇪 | 2014 | GUI, Community Administration, [Support](https://lmms.io/chat) |
 | Tres Finocchiaro | [`@tresf`](https://github.com/tresf) | 🇺🇸 | 2014 | Packaging, Project/Site Administration, [Support](https://lmms.io/chat) |
 | Uroš Maravić | [`@umcaruje`](https://github.com/umcaruje) | 🇷🇸 | 2014 | Website, UI/UX, Project Administration, [Support](https://lmms.io/chat) |
