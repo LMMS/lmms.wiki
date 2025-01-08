@@ -83,6 +83,8 @@ This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which 
 
 **WARNING:** Currently, the compilation process is missing the Mallets instrument, due to lack of LIBSTK in the MSYS2 package repository.
 
+When compiling from the msys2 enviroment, make sure you are in either mingw64, ucrt64, or clang64, do NOT compile from the "msys" enviroment, since this is only for compatibility with unix programs. (cygwin)
+
 ### Potential issues with older PRs
 
 Older PRs might be missing [the commit where Zyn has a new `windows.h` include preprocessor call](https://github.com/LMMS/lmms/commit/99ab0e20708b6598bd76058d838a7a3e58522894).
