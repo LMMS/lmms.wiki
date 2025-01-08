@@ -7,6 +7,11 @@
 <!--
    * [**Arch Cross-Compile**](#arch-cross-compile)
 -->
+ * [**Windows MSYS2**](#windows-msys2)
+    * [Potential issues with older PRs](#potential-issues-with-older-prs)
+    * [Compiling](#compiling)
+       * [Standard building](#standard-building)
+       * [NSIS building](#nsis-building)
  * [**Windows MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
     * [Installing Dependencies](#installing-dependencies)
@@ -71,6 +76,69 @@ cmake --build build --target package
 ```
 
 ... see more compiling options [here](https://github.com/LMMS/lmms/wiki/Compiling#compiling).
+
+## Windows MSYS2
+
+This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which provides a simple, package-oriented solution to working with libraries and compiling Windows programs. The terminal, down to the MSYS' package manager, resembles the flow you'd experience with Arch-based Linux distros.
+
+**WARNING:** Currently, the compilation process is missing the Mallets instrument, due to lack of LIBSTK in the MSYS2 package repository.
+
+### Potential issues with older PRs
+
+Older PRs might be missing [the commit where Zyn has a new `windows.h` include preprocessor call](https://github.com/LMMS/lmms/commit/99ab0e20708b6598bd76058d838a7a3e58522894).
+
+If you encounter an issue like this:
+
+```
+FAILED: plugins/ZynAddSubFx/zynaddsubfx/src/UI/CMakeFiles/zynaddsubfx_gui.dir/MasterUI.cxx.obj
+...
+ 2378 |   masterwindow->icon((char *)LoadIcon(GetModuleHandle(NULL), "zynaddsubfx_icon"));
+      |                                       ^~~~~~~~~~~~~~~
+...
+ 2378 |   masterwindow->icon((char *)LoadIcon(GetModuleHandle(NULL), "zynaddsubfx_icon"));
+      |                              ^~~~~~~~
+...
+```
+
+... be sure to call `sed -i 's/#ifdef FLTK_GUI/#include <windows.h>\n#ifdef FLTK_GUI/' plugins/ZynAddSubFx/zynaddsubfx/src/UI/common.H` from the root directory of the LMMS project using MSYS2.
+
+### Compiling
+
+Two compilation methods are provided here.
+
+#### Standard building
+
+Installs LMMS to `lmms/target`.
+
+```
+pacman -Syu --noconfirm
+pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --noconfirm
+pacboy -S jack2:p cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p SDL2:p qt5-base:p lv2:p lilv:p suil:p --needed --noconfirm
+git clone https://github.com/LMMS/lmms.git 
+cd lmms
+
+cmake -B build
+cmake --build build # -jNUMOFTHREADS
+cmake --install build --prefix "target"
+```
+
+Feel free to add the `-j` with whatever number of threads you perfer.
+
+#### NSIS building
+
+Identical, with the excpetion of generating an NSIS installer in the build directory.
+
+```
+pacman -Syu --noconfirm
+pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --noconfirm
+pacboy -S jack2:p cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p SDL2:p qt5-base:p lv2:p lilv:p suil:p --needed --noconfirm
+git clone https://github.com/LMMS/lmms.git 
+cd lmms
+
+cmake -B build -DCMAKE_INSTALL_PREFIX=../target
+cmake --build build --target package  # -jNUMOFTHREADS
+cmake --install build --prefix "target"
+```
 
 ## Windows MSVC
 Warning, MSVC building is still experimental. Some plugins aren't available when compiling with MSVC.
