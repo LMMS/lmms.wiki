@@ -83,7 +83,7 @@ This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which 
 
 **WARNING:** Currently, the compilation process is missing the Mallets instrument, due to lack of LIBSTK in the MSYS2 package repository.
 
-When compiling from the msys2 enviroment, make sure you are in either mingw64, ucrt64, or clang64, do NOT compile from the "msys" enviroment, since this is only for compatibility with unix programs. (cygwin)
+When compiling using MSYS2, make sure you are in either using the MINGW64, UCRT64, or CLANG64 environment, do NOT compile from the MSYS enviroment, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
 
 ### Potential issues with older PRs
 
