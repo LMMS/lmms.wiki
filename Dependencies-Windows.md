@@ -8,10 +8,6 @@
    * [**Arch Cross-Compile**](#arch-cross-compile)
 -->
  * [**Windows MSYS2**](#windows-msys2)
-    * [Potential issues with older PRs](#potential-issues-with-older-prs)
-    * [Compiling](#compiling)
-       * [Standard building](#standard-building)
-       * [NSIS building](#nsis-building)
  * [**Windows MSVC**](#windows-msvc)
     * [Prerequisites](#prerequisites)
     * [Installing Dependencies](#installing-dependencies)
@@ -83,9 +79,9 @@ This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which 
 
 **WARNING:** Currently, the compilation process is missing the Mallets instrument, due to lack of LIBSTK in the MSYS2 package repository.
 
-When compiling using MSYS2, make sure you are in either using the MINGW64, UCRT64, or CLANG64 environment, do NOT compile from the MSYS enviroment, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
+When compiling using MSYS2, make sure you are in either using the MINGW64, UCRT64, or CLANG64 environment, do NOT compile from the MSYS environment, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
 
-### Potential issues with older PRs
+<details><summary>Potential issues with older PRs (click to expand)</summary>
 
 Older PRs might be missing [the commit where Zyn has a new `windows.h` include preprocessor call](https://github.com/LMMS/lmms/commit/99ab0e20708b6598bd76058d838a7a3e58522894).
 
@@ -104,6 +100,8 @@ FAILED: plugins/ZynAddSubFx/zynaddsubfx/src/UI/CMakeFiles/zynaddsubfx_gui.dir/Ma
 
 ... be sure to call `sed -i 's/#ifdef FLTK_GUI/#include <windows.h>\n#ifdef FLTK_GUI/' plugins/ZynAddSubFx/zynaddsubfx/src/UI/common.H` from the root directory of the LMMS project using MSYS2.
 
+</details>
+
 ### Compiling
 
 Two compilation methods are provided here.
@@ -112,7 +110,7 @@ Two compilation methods are provided here.
 
 Installs LMMS to `lmms/target`.
 
-```
+```bash
 pacman -Syu --noconfirm
 pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --noconfirm
 pacboy -S jack2:p cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p SDL2:p qt5-base:p lv2:p lilv:p suil:p --needed --noconfirm
@@ -124,13 +122,11 @@ cmake --build build # -jNUMOFTHREADS
 cmake --install build --prefix "target"
 ```
 
-Feel free to add the `-j` with whatever number of threads you perfer.
-
 #### NSIS building
 
-Identical, with the excpetion of generating an NSIS installer in the build directory.
+Identical, with the exception of generating an NSIS installer in the build directory.
 
-```
+```bash
 pacman -Syu --noconfirm
 pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --noconfirm
 pacboy -S jack2:p cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p SDL2:p qt5-base:p lv2:p lilv:p suil:p --needed --noconfirm
