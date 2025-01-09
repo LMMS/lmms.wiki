@@ -39,6 +39,7 @@ Qt 5.9+ is required on the `master` branch. If you're using Linux and your distr
 * [macOS](dependencies-macos)
 * [Windows](dependencies-windows)
    * [Cross-compile on Linux using MinGW](dependencies-windows#linux-cross-compile)
+   * [Compile using MSYS2)(dependencies-windows#windows-msys2)
    * [Compile using MSVC](dependencies-windows#windows-msvc)
 <!--
    * [Compile using MSYS2 and MinGW](dependencies-windows#msys)
