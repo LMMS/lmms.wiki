@@ -104,8 +104,6 @@ FAILED: plugins/ZynAddSubFx/zynaddsubfx/src/UI/CMakeFiles/zynaddsubfx_gui.dir/Ma
 
 ### Compiling
 
-Two compilation methods are provided here.
-
 #### Standard building
 
 ```bash
@@ -120,6 +118,8 @@ cd lmms
 cmake -B build
 cmake --build build # -jNUMOFTHREADS
 ```
+
+Optionally, if you want to copy all files required by LMMS into a single directory, you can use `cmake --install build --prefix "target"`.
 
 #### CLANGARM64
 
