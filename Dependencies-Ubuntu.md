@@ -19,12 +19,12 @@ Install libraries for VST support
 
 ```bash
 # 64-bit VST support
-sudo apt install libwine-dev gcc-multilib g++-multilib
+sudo apt install libwine-dev
 
 # 32-bit VST support
 sudo dpkg --add-architecture i386
 sudo apt-get update
-sudo apt-get install libwine-dev:i386
+sudo apt-get install libwine-dev:i386 gcc-multilib g++-multilib
 
 # Optional, for testing VSTs
 sudo apt-get install wine wine32:i386
