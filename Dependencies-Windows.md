@@ -37,7 +37,7 @@ fluidsynth-mingw-w64 stk-mingw-w64 glib2-mingw-w64 portaudio-mingw-w64 \
 libsndfile-mingw-w64 fftw-mingw-w64 flac-mingw-w64 fltk-mingw-w64 \
 libgig-mingw-w64 libsamplerate-mingw-w64 libz-mingw-w64-dev \
 binutils-mingw-w64 gcc-mingw-w64 libsoundio-mingw-w64 \
-qt5base-mingw-w64 qttools5-dev-tools
+qt5base-mingw-w64 qt5svg-mingw-w64 qttools5-dev-tools
 
 # configure to use POSIX MinGW libs
 update-alternatives --set i686-w64-mingw32-gcc /usr/bin/i686-w64-mingw32-gcc-posix
@@ -50,6 +50,7 @@ update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++
 
 ```bash
 # Workaround to force focal repo
+sudo add-apt-repository ppa:tobydox/mingw-w64
 sudo sed -i -e "s/$(lsb_release -cs)/focal/g" /etc/apt/sources.list.d/tobydox-ubuntu-mingw-w64-$(lsb_release -cs).sources
 sudo apt-get update
 
