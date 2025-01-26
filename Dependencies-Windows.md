@@ -46,6 +46,17 @@ update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc
 update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix
 ```
 
+#### Compiling on Ubuntu 24.04 (experimental)
+
+```bash
+# Workaround to force focal repo
+sudo sed -i -e "s/$(lsb_release -cs)/focal/g" /etc/apt/sources.list.d/tobydox-ubuntu-mingw-w64-$(lsb_release -cs).sources
+sudo apt-get update
+
+# ... then repeat the steps above
+```
+
+
 <!--
 ### Arch Cross Compile
 ```bash
