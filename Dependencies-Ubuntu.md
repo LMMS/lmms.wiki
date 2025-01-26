@@ -19,7 +19,7 @@ Install libraries for VST support
 
 ```bash
 # 64-bit VST support
-sudo apt install libwine-dev
+sudo apt install wine64-tools libwine-dev
 
 # 32-bit VST support
 sudo dpkg --add-architecture i386
