@@ -16,18 +16,23 @@ Required packages: `lv2-dev liblilv-dev`
 
 ### VST
 Install libraries for VST support
-On Ubuntu/mint/other stable distros, install wine from WineHQ. Follow the steps [listed here](https://gitlab.winehq.org/wine/wine/-/wikis/Debian-Ubuntu) <br>
-After setting up WineHQ, install the packages with the following commands:
 
 ```bash
+# 64-bit VST support
 sudo apt install libwine-dev gcc-multilib g++-multilib
 
-```
+# 32-bit VST support
+sudo dpkg --add-architecture i386
+sudo apt-get update
+sudo apt-get install libwine-dev:i386
 
-if you still don't get vst support, try running 
-`sudo apt install --install-recommends wine-devel`
+# Optional, for testing VSTs
+sudo apt-get install wine wine32:i386
 
-#### note: It is possible to use wine-(stable, devel, or staging)
+# winehq repos are supported too (pick one)
+# sudo apt-get install winehq-stable wine-stable-dev
+# sudo apt-get install winehq-devel wine-devel-dev
+# sudo apt-get install winehq-staging wine-staging-dev
 ```
 
 ### Carla
