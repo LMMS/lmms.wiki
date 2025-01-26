@@ -37,7 +37,13 @@ sudo apt-get install wine wine32:i386
 
 ### Carla
 
+Building with Carla support is default now, no additional dependencies needed.
+
+<details>
+<summary>Click to show outdated Carla instructions</summary>
+
 Install libraries for [Carla](http://kxstudio.linuxaudio.org/Applications:Carla) support:
+
 ```bash
 # Update software sources
 sudo apt-get update
@@ -53,7 +59,7 @@ sudo dpkg -i kxstudio-repos_11.1.0_all.deb
 sudo apt install -y carla
 ```
 
- * Don't forget to install libraries for VST support [here](#vst) and Carla support [here](#carla)
+</details>
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
