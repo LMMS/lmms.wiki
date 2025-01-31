@@ -6,7 +6,7 @@ libvorbis-dev libogg-dev libmp3lame-dev libasound2-dev libjack-jackd2-dev \
 libsamplerate0-dev libsdl2-dev libstk-dev stk libfluidsynth-dev portaudio19-dev \
 libfltk1.3-dev libxinerama-dev libxft-dev libgig-dev git perl libxml2-utils \
 libxml-perl liblist-moreutils-perl qtbase5-dev qtbase5-private-dev \
-qttools5-dev-tools qttools5-dev libqt5svg5 libqt5x11extras5-dev libx11-xcb-dev \
+qttools5-dev-tools qttools5-dev libqt5svg5-dev libqt5x11extras5-dev libx11-xcb-dev \
 libxcb-keysyms1-dev libxcb-util0-dev libsuil-dev
 ```
 
