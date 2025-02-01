@@ -11,9 +11,6 @@
 * [Compiling](#compiling)
 * [Debugging](#debugging)
 * [Packaging](#packaging)
-   * [Windows Installer - nsis](#windows-packaging)
-   * [MacOS Installer - appdmg](#macos-packaging)
-   * [Linux Installer - makeself](#linux-packaging)
 
 <br><!-- End Section --><br>
 
@@ -239,10 +236,10 @@ Assuming you have `clang` (macOS, FreeBSD), you'll need `lldb` installed via `br
 
 | Supported | Format | Platform | Notes |
 |-----------|--------|----------|-------|
-| ✔️       | `.exe` | [Windows](#windows-packaging) | `lmms>=0.4.0` |
-| ✔️       | `.dmg` | [macOS](#macos-packaging) | `lmms>=1.0.0` |
-| ✔️       | `.AppImage` | [Linux Universal](#linux-packaging) | `lmms>=1.3.0` |
-| ✖️       | `.run` | [Linux Universal](#linux-packaging) | `lmms>=1.3.0`  |
+| ✔️       | `.exe` | [Windows](#packaging) | `lmms>=0.4.0` |
+| ✔️       | `.dmg` | [macOS](#packaging) | `lmms>=1.0.0` |
+| ✔️       | `.AppImage` | [Linux Universal](#packaging) | `lmms>=1.3.0` |
+| ✖️       | `.run` | [Linux Universal](#packaging) | `lmms>=1.3.0`  |
 | ❌       | `.deb` | Debian, Ubuntu | See [#1620](../issues/1620). Please contact package maintainers. |
 | ❌       | `.rpm` | Fedora, openSUSE | Related to [#1620](../issues/1620). Please contact package maintainers. |
 
