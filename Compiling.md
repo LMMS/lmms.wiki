@@ -241,55 +241,53 @@ Assuming you have `clang` (macOS, FreeBSD), you'll need `lldb` installed via `br
 |-----------|--------|----------|-------|
 | ✔️       | `.exe` | [Windows](#windows-packaging) | `lmms>=0.4.0` |
 | ✔️       | `.dmg` | [macOS](#macos-packaging) | `lmms>=1.0.0` |
-| ✔️       | `.AppImage` | [Linux Universal](#linux-packaging) | Work in progress, see [#3688](../issues/3688) |
-| ✖️       | `.run` | [Linux Universal](#linux-packaging) | Work in progress, see [#2932](../issues/2932) |
+| ✔️       | `.AppImage` | [Linux Universal](#linux-packaging) | `lmms>=1.3.0` |
+| ✖️       | `.run` | [Linux Universal](#linux-packaging) | `lmms>=1.3.0`  |
 | ❌       | `.deb` | Debian, Ubuntu | See [#1620](../issues/1620). Please contact package maintainers. |
 | ❌       | `.rpm` | Fedora, openSUSE | Related to [#1620](../issues/1620). Please contact package maintainers. |
 
-#### Windows Packaging
+#### Packaging
 
-This is the most common type for getting features and fixes out to a large number of testers. Assumes you've already [installed dependencies](#dependencies-windows) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
+Assumes you've already [installed dependencies](#dependencies-windows) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
+
 ```bash
-# from "lmms/build" directory
-make package     # package using nsis
+cmake --build build --target package
 ```
-> Try `explorer .` to see it in Explorer. Produces `lmms-1.2.0.123-win64.exe`, where `123` is the number of commits since stable release.
 
-#### MacOS Packaging
+* Linux installers will be produced as `buld/lmms-<version>-linux-<arch>.AppImage`
+* Mac installers will be produced as `build/lmms-<version>-mac14.7-<arch>.dmg`
+* Windows installers will be produces as `build/lmms-<version>-<mingw|msvc>-win64.exe`
 
-Assumes you've already [installed dependencies](#dependencies-macos) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
+<details>
+<summary>Packaging <code>1.2.0</code>-<code>1.3.0-alpha.1</code></summary>
+
+
+These steps should only be used for version of LMMS 1.3.0-alpha.1 or older.  If you're packaging from the master branch, use the standardized steps above.
 
 **Warning:** Must set [`CMAKE_INSTALL_PREFIX`](#build-options) or it will attempt to bundle all of `/usr/local/`.
 
 ```bash
-# from "lmms/build" directory
+# macOS
+# IMPORTANT: CMAKE_INSTALL_PREFIX must be set to "../target"
 make install     # builds the app bundle
 make dmg         # creates the disk image using appdmg
 open .           # optional: view in Finder
 
-```
-
-> Produces `lmms-1.2.0.123-mac10.11.dmg`, where `123` is the number of commits since stable release and `mac10.11` is the macOS version which the package was built on.
-
-#### Linux Packaging
-
-Assumes you've already [installed dependencies](#dependencies-quickstart) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.  This command will fail if `CMAKE_INSTALL_PREFIX` was not provided.
-
-Due to [restrictions](https://github.com/probonopd/linuxdeployqt/issues/340) and [best practice](https://docs.appimage.org/introduction/concepts.html#build-on-old-systems-run-on-newer-systems) you can't build AppImages on systems newer than the [oldest still-supported Ubuntu release](https://wiki.ubuntu.com/Releases) (not counting Extended Security Maintenance).
-
-```bash
-# from "lmms/build" directory
+# Linux
+# IMPORTANT: CMAKE_INSTALL_PREFIX must be set to "../target"
 make install     # installs to target
 make appimage    # creates a Linux AppImage
 ```
-> Produces `lmms-1.2.0-123-linux-x86_64.AppImage`, where `123` is the number of commits since stable release.
+
+</details>
+
 
 #### Publishing a Release
 
 Using [GitHub releases](https://help.github.com/articles/creating-releases/), Project administrators may wish to package a release to their personal github account or to the entire project.
 
 * **Personal Release**: Used for distributing early feature or test packages.
-   * URL: `https://github.com/tresf/lmms/releases` (replace `tresf` with your `@github` id)
+   * URL: `https://github.com/<username>/lmms/releases` (replace `<username>` with your `@github` id)
 * **Project Release**: Used for distributing official stable and release candidate packages.
    * URL: `https://github.com/lmms/lmms/releases`
 
