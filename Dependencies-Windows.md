@@ -50,9 +50,9 @@ update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++
 
 ```bash
 # Workaround to force focal repo
-sudo add-apt-repository ppa:tobydox/mingw-w64
-sudo sed -i -e "s/$(lsb_release -cs)/focal/g" /etc/apt/sources.list.d/tobydox-ubuntu-mingw-w64-$(lsb_release -cs).sources
-sudo apt-get update
+sudo sh -c 'echo "deb http://ppa.launchpad.net/tobydox/mingw-w64/ubuntu focal main" > /etc/apt/sources.list.d/tobydox-mingw-w64.list'
+sudo gpg --keyserver keyserver.ubuntu.com --recv-keys 72931B477E22FEFD47F8DECE02FE5F12ADDE29B2
+sudo apt-get update -y
 
 # ... then repeat the steps above
 ```
