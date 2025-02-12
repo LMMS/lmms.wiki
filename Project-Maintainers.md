@@ -6,7 +6,6 @@ Maintainers are assumed to be active, sorted alphabetically
 | Dalton Messmer | [`@messmerd`](https://github.com/messmerd) | 🇺🇸 | 2022 | CLAP interface, Core C++, Bug fixes |
 | Dominic Clark | [`@DomClark`](https://github.com/DomClark) | 🇬🇧 | 2017 | VST interface, Core C++ |
 | Felix Schülke | [`@fschuelke`](https://github.com/fschuelke) | 🇩🇪 | 2019 | Feature development (ocasionally plugin development) |
-| Charlotte "Haicat" | [`@haicat`](https://github.com/haicat) | 🇺🇸 | 2016 | Community Administration, [Support](https://lmms.io/chat) |
 | Hussam al-Homsi | [`@Sawuare`](https://github.com/Sawuare) | 🇨🇦 / 🇸🇾 | 2017 | GUI, Translations
 | Hyunjin Song | [`@PhysSong`](https://github.com/physsong) | 🇰🇷 | 2017 | Project Organization, Core C++ |
 | Ian Sannar | [`@iansannar`](https://github.com/iansannar) | 🇺🇸 | 2014 | YouTube, [Support](https://lmms.io/chat) |
@@ -39,6 +38,7 @@ Maintainers that are attributed with large contributions but no longer maintaini
 | Paul Giblock | [`@pgiblock`](https://github.com/pgiblock) | 🇺🇸 | 2008 | Core C++/Audio/DSP  |
 | Tobias Junghans (Doerffel)* | [`@tobydox`](https://github.com/tobydox) | 🇩🇪 | 2005 | Project Founder, Packaging Dependencies* |
 | Vesa Kivimäki  | [`@diizy`](https://github.com/diizy)  | 🇫🇮 | 2014-2015 |  Project Administration, Core C++/Audio/DSP, Branching |
+| Charlotte "Haicat" | [`@haicat`](https://github.com/haicat) | 🇺🇸 | 2016-2024 | Community Administration, [Support](https://lmms.io/chat) |
 
 \* Note: Tobias still actively maintains a PPA used by the project
 
