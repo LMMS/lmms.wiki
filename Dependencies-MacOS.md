@@ -19,7 +19,7 @@
 
    ```bash
    brew install git cmake pkgconfig fftw libogg libvorbis lame libsndfile libsamplerate jack \
-   fluid-synth sdl2 libgig libsoundio stk portaudio node fltk qt5 glib
+   fluid-synth sdl2 libgig libsoundio stk portaudio node fltk qt@5 glib
    ```
    > \* If you're building 1.2.x or older, also install `sdl12-compat`(formerly `sdl`).
 
@@ -27,6 +27,9 @@
    ```bash
    npm install -g appdmg
    ```
+
+#### Qt6
+To compile against Qt6, replace `qt@5` with `qt@6` and set `-DWANT_QT6=ON`.
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
 <br><!-- End Section--><br>
