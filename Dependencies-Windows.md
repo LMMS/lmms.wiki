@@ -134,7 +134,7 @@ cmake --build build # -jNUMOFTHREADS
 Optionally, if you want to copy all files required by LMMS into a single directory, you can use `cmake --install build --prefix "target"`.
 
 #### Qt6
-To compile against Qt6, replace `qt5-base:p qt5-svg:p` with `qt6-base:p qt6-svg:p`
+To compile against Qt6, replace `qt5-base:p qt5-svg:p` with `qt6-base:p qt6-svg:p` and set `-DWANT_QT6=ON`.
 
 #### CLANGARM64
 
