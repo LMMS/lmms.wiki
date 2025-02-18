@@ -140,7 +140,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 | [`FORCE_VERSION`](../blob/master/cmake/modules/VersionInfo.cmake) | Force version within software, useful for distributing one-off packages | `internal`, `1.2.3-myfix` |
 | [`PLUGIN_LIST`](../blob/master/plugins/CMakeLists.txt) | Limit build only to the specified [`/plugins/`](../blob/master/plugins/), used to reduce compile time, such as when [bisecting](https://git-scm.com/docs/git-bisect) | `"AudioFileProcessor Kicker TripleOscillator"` |
 | [`LMMS_MINIMAL`](../blob/master/cmake/modules/PluginList.cmake) | Same effect as `PLUGIN_LIST`, but auto-selects the core plugins required for most basic testing. | `True` |
-| [`WANT_QT5`, `WANT_SDL`, `WANT_SWH`, `WANT_VST`...](../blob/master/CMakeLists.txt) | Toggle on/off a library, dependency or feature | `ON`, `OFF` |
+| [`WANT_QT6`, `WANT_SDL`, `WANT_SWH`, `WANT_VST`...](../blob/master/CMakeLists.txt) | Toggle on/off a library, dependency or feature | `ON`, `OFF` |
 
 
 > \* When provided on command line, all [options](#build-options) must be prefixed with `-D`, e.g<br>
