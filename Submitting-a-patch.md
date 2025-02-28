@@ -23,7 +23,7 @@ $ git remote add upstream https://github.com/LMMS/lmms.git
 For more information on how to fork LMMS, see the GitHub help article [Fork A Repo](https://help.github.com/articles/fork-a-repo).  
 Having forked LMMS and cloned it to your hard drive, you can start working on the code.
 
-<a name="push" />
+<a name="push"></a>
 ### 2. Pushing your changes to GitHub 
 After you made your changes and implemented your ideas, it's about time to push them to your git repository.
 For doing this, you may use the command line, as it's explained below, or use `git gui` to open a graphical user interface, which can make things a lot easier if you're uncomfortable with the command line.
