@@ -100,7 +100,7 @@ This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which 
 > [!NOTE]
 >  When compiling using MSYS2 or calling `pacboy`, **__make sure__** you are in either using the `MINGW64`, `UCRT64`, `CLANG64` or `CLANGARM64` terminal, do **NOT** compile from the MSYS terminal, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
 >
-> | ![mingw64-icon]&nbsp;MSYS2&nbsp;MINGW64 | ![ucrt64-icon]&nbsp;MSYS2&nbsp;UCRT64 | ![clang64-icon]&nbsp;MSYS2&nbsp;CLANG64 | ![clangarm64-icon]&nbsp;MSYS2&nbsp;CLANGARM64 | ![msys-icon]&nbsp;MSYS2&nbsp;MSYS |
+> | ![mingw64-icon] MINGW64 | ![ucrt64-icon] UCRT64 | ![clang64-icon] CLANG64 | ![clangarm64-icon] CLANGARM64 | ![msys-icon] MSYS |
 > |-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
 > | :heavy_check_mark: OK | :heavy_check_mark: OK | :heavy_check_mark: OK | :heavy_check_mark: OK | 🚫 DO NOT USE         |
 
