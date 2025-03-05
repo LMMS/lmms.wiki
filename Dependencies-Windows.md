@@ -92,7 +92,7 @@ This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which 
 **WARNING:** Currently, the compilation process is missing the Mallets instrument, due to lack of LIBSTK in the MSYS2 package repository.
 
 > [!NOTE]
->  When compiling using MSYS2, **__make sure__** you are in either using the `MINGW64`, `UCRT64`, or `CLANG64` environment, do **NOT** compile from the MSYS environment, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
+>  When compiling using MSYS2 or calling `pacboy`, **__make sure__** you are in either using the `MINGW64`, `UCRT64`, or `CLANG64` environment, do **NOT** compile from the MSYS environment, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
 
 <details><summary>Potential issues with older PRs (click to expand)</summary>
 
@@ -126,7 +126,7 @@ pacman -Syu --noconfirm
 # install msys2 tools
 pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --noconfirm
 
-# install mingw tools
+# install mingw tools -- MUST be done from the correct environment -- see NOTE above
 pacboy -S cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p \
 SDL2:p qt5-base:p qt5-svg:p lv2:p lilv:p suil:p jack2:p nsis:p --needed --noconfirm
 
