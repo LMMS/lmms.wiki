@@ -91,8 +91,19 @@ This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which 
 
 **WARNING:** Currently, the compilation process is missing the Mallets instrument, due to lack of LIBSTK in the MSYS2 package repository.
 
+[mingw64-icon]: https://github.com/user-attachments/assets/42cfda16-72f3-4fec-b18b-d3ee635013c3 "mingw64"
+[ucrt64-icon]: https://github.com/user-attachments/assets/9646e6e1-5673-4f8f-91d8-7c23f0301dee "ucrt"
+[clang64-icon]: https://github.com/user-attachments/assets/d90c4db5-1213-459c-8575-6cf555aeada5 "clang64"
+[clangarm64-icon]: https://github.com/user-attachments/assets/ba9065b1-5eb2-4b3c-bb28-5327f245b18e "clangarm64"
+[msys-icon]: https://github.com/user-attachments/assets/6a094378-181e-4d9c-a8ae-dee0df8082df "msys"
+
 > [!NOTE]
->  When compiling using MSYS2 or calling `pacboy`, **__make sure__** you are in either using the `MINGW64`, `UCRT64`, or `CLANG64` environment, do **NOT** compile from the MSYS environment, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
+>  When compiling using MSYS2 or calling `pacboy`, **__make sure__** you are in either using the `MINGW64`, `UCRT64`, `CLANG64` or `CLANGARM64` terminal, do **NOT** compile from the MSYS terminal, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
+>
+> | ![mingw64-icon] MSYS2 MINGW64 | ![ucrt64-icon] MSYS2 UCRT64 | ![clang64-icon] MSYS2 CLANG64 | ![clangarm64-icon] MSYS2 CLANGARM64 | ![msys-icon] MSYS2 MSYS |
+> |-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
+> | :white_check_mark: OK | :white_check_mark: OK | :white_check_mark: OK | :white_check_mark: OK | 🚫 DO NOT USE         |
+
 
 <details><summary>Potential issues with older PRs (click to expand)</summary>
 
