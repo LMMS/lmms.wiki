@@ -120,14 +120,18 @@ FAILED: plugins/ZynAddSubFx/zynaddsubfx/src/UI/CMakeFiles/zynaddsubfx_gui.dir/Ma
 
 ```bash
 pacman -Syu --noconfirm
+
 pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --noconfirm
-pacboy -S cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p \
-libsamplerate:p libgig:p SDL2:p qt5-base:p qt5-svg:p lv2:p lilv:p suil:p jack2:p nsis:p \
---needed --noconfirm
-git clone https://github.com/LMMS/lmms.git 
+
+pacboy -S cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p \
+SDL2:p qt5-base:p qt5-svg:p lv2:p lilv:p suil:p jack2:p nsis:p --needed --noconfirm
+
+git clone https://github.com/LMMS/lmms.git
+
 cd lmms
 
 cmake -B build
+
 cmake --build build # -jNUMOFTHREADS
 ```
 
@@ -142,6 +146,7 @@ Packages `jack2` and `nsis` are not yet available for CLANGARM64 and can be safe
 
 ```bash
 pacman -S mingw-w64-clang-x86_64-nsis
+
 cmake -DCPACK_NSIS_EXECUTABLE=/clang64/bin/makensis.exe -B build
 # ... then call `cmake --build --target package` as usual
 ```
