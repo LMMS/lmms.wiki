@@ -139,7 +139,7 @@ pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --
 
 # install mingw tools -- MUST be done from the correct environment -- see NOTE above
 pacboy -S cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p \
-SDL2:p qt5-base:p qt5-svg:p lv2:p lilv:p suil:p jack2:p nsis:p --needed --noconfirm
+SDL2:p stk:p qt5-base:p qt5-svg:p lv2:p lilv:p suil:p jack2:p nsis:p --needed --noconfirm
 
 # clone the source code
 git clone https://github.com/LMMS/lmms.git
