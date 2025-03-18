@@ -50,7 +50,7 @@ Alternately, you may download and compile each dependency manually.  This is rec
 #### Build Toolchain
 | Supported | Toolchain | Version | Branch | 
 |-----------|-----------|---------|-------| 
-| ✔️ | [`cmake`](https://cmake.org/) | [`3.9.0`](../blob/master/CMakeLists.txt#L1) |  [`master`](../tree/master) |
+| ✔️ | [`cmake`](https://cmake.org/) | [`3.13.0`](../blob/master/CMakeLists.txt#L1) |  [`master`](../tree/master) |
 | ✔️ | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | [`stable-1.2`](../tree/stable-1.2) |
 | ✔️ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`stable-1.1`](../tree/stable-1.1) |
 
