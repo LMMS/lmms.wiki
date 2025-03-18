@@ -89,8 +89,6 @@ cmake --build build --target package
 
 This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which provides a simple, package-oriented solution to working with libraries and compiling Windows programs. The terminal, down to the MSYS' package manager, resembles the flow you'd experience with Arch-based Linux distros.
 
-**WARNING:** Currently, the compilation process is missing the Mallets instrument, due to lack of LIBSTK in the MSYS2 package repository.
-
 [mingw64-icon]: https://github.com/user-attachments/assets/42cfda16-72f3-4fec-b18b-d3ee635013c3 "mingw64"
 [ucrt64-icon]: https://github.com/user-attachments/assets/9646e6e1-5673-4f8f-91d8-7c23f0301dee "ucrt"
 [clang64-icon]: https://github.com/user-attachments/assets/d90c4db5-1213-459c-8575-6cf555aeada5 "clang64"
