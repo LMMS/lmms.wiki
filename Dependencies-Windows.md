@@ -21,12 +21,13 @@
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Linux.
 
 ### Ubuntu Cross-Compile
-Ubuntu 20.04 (focal) is currently our only officially supported Ubuntu version for cross-compilation.
+Ubuntu 24.04 (noble) is currently our only officially supported Ubuntu version for cross-compilation.
 
 ```bash
 # add PPA with dependency libs
-sudo add-apt-repository ppa:tobydox/mingw-w64
-sudo apt-get update
+sudo sh -c 'echo "deb http://ppa.launchpad.net/tobydox/mingw-w64/ubuntu focal main" > /etc/apt/sources.list.d/tobydox-mingw-w64.list'
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 72931B477E22FEFD47F8DECE02FE5F12ADDE29B2
+sudo apt-get update -y
 
 # add dependencies
 sudo apt-get install \
@@ -45,18 +46,6 @@ update-alternatives --set i686-w64-mingw32-g++ /usr/bin/i686-w64-mingw32-g++-pos
 update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc-posix
 update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix
 ```
-
-#### Compiling on Ubuntu 24.04 (experimental)
-
-```bash
-# Workaround to force focal repo
-sudo sh -c 'echo "deb http://ppa.launchpad.net/tobydox/mingw-w64/ubuntu focal main" > /etc/apt/sources.list.d/tobydox-mingw-w64.list'
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 72931B477E22FEFD47F8DECE02FE5F12ADDE29B2
-sudo apt-get update -y
-
-# ... then repeat the steps above
-```
-
 
 <!--
 ### Arch Cross Compile
