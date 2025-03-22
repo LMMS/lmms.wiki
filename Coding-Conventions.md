@@ -233,6 +233,15 @@ someVariable = someLongNameThatMeansTheLineNeedsWrapping
 	+ iCantThinkOfWhatToCallThisOne; // GOOD
 ```
 
+#### Pointers
+The `*` symbol in pointer declarations MUST be adjacent to the type, not the variable name.
+
+```cpp
+int* myPointer; // GOOD
+int *myPointer; // BAD
+int * myPointer; // BAD
+```
+
 #### Ternary Operator
 If long ternary expressions don't fit on one line, they MUST be formatted as one of the below, depending on the readability of the surrounding code. If the expressions are very long or convoluted, you SHOULD use if/else blocks instead.
 ```cpp
