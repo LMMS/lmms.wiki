@@ -235,11 +235,15 @@ someVariable = someLongNameThatMeansTheLineNeedsWrapping
 
 #### Pointers
 The `*` symbol in pointer declarations MUST be adjacent to the type, not the variable name.
+This rule also applies to `**`, `&`.
 
 ```cpp
 int* myPointer; // GOOD
 int *myPointer; // BAD
 int * myPointer; // BAD
+
+MainApplication(int& argc, char** argv); // GOOD
+MainApplication(int &argc, char **argv); // BAD
 ```
 
 #### Ternary Operator
