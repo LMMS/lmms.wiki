@@ -112,6 +112,21 @@ Every line of text SHOULD be at most 120 characters long.
 ### Indentation
 Tabs MUST be used for indentation. Instructions for configuring QtCreator can be [found here](https://github.com/LMMS/lmms/pull/2033#issuecomment-98895801).
 
+#### Switch Statements
+
+Switch `case` and `default` labels within switch statements MUST be indented one level further than the `switch` keyword itself. The code within each case or default block MUST be indented one level further than the label.
+
+```cpp
+switch (dayOfWeek)
+{
+    case 1:
+        std::cout << "Monday" << std::endl;
+        break;
+    default:
+        // ...
+}
+```
+
 ### Flow Control Statements
 Flow control statements (`if`, `else if`, `else`, `for`, `do`, `while`, and `switch`) MUST have a space between the keyword and the opening parenthesis.
 
