@@ -6,7 +6,7 @@ libstdc++6-devel-gcc6-32bit gcc-32bit gcc-c++-32bit glibc-devel-32bit fluidsynth
 libvorbis-devel libmp3lame-devel fluidsynth-devel libgig-devel \
 wine wine-devel wine-devel-32bit xcb-util-keysyms-devel xcb-util-devel \
 fltk-devel libQt5Core-devel libqt5-qttools libqt5-qttools-devel \
-libqt5-qtbase-private-headers-devel libqt5-qtx11extras-devel
+libqt5-qtbase-private-headers-devel libqt5-qtsvg-devel libqt5-qtx11extras-devel
 ```
 
 * `portaudio-devel` `libSDL-devel` `libpulse-devel` `libjack-devel` are audio backends.  Can be safely omitted if needed.
