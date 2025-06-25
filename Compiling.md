@@ -251,7 +251,7 @@ Assumes you've already [installed dependencies](#dependencies-windows) and [clon
 cmake --build build --target package
 ```
 
-* Linux installers will be produced as `buld/lmms-<version>-linux-<arch>.AppImage`
+* Linux installers will be produced as `build/lmms-<version>-linux-<arch>.AppImage`
 * Mac installers will be produced as `build/lmms-<version>-mac14.7-<arch>.dmg`
 * Windows installers will be produces as `build/lmms-<version>-<mingw|msvc>-win64.exe`
 
