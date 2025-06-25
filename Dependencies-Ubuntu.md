@@ -7,12 +7,12 @@ libsamplerate0-dev libsdl2-dev libstk-dev stk libfluidsynth-dev portaudio19-dev 
 libfltk1.3-dev libxinerama-dev libxft-dev libgig-dev git perl libxml2-utils \
 libxml-perl liblist-moreutils-perl qtbase5-dev qtbase5-private-dev \
 qttools5-dev-tools qttools5-dev libqt5svg5-dev libqt5x11extras5-dev libx11-xcb-dev \
-libxcb-keysyms1-dev libxcb-util0-dev libsuil-dev
+libxcb-keysyms1-dev libxcb-util0-dev
 ```
 
 ### Lv2
 
-Required packages: `lv2-dev liblilv-dev`
+Required packages: `lv2-dev liblilv-dev libsuil-dev`
 
 ### VST
 Install libraries for VST support
