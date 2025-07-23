@@ -75,7 +75,7 @@ Calls of bad functions can be checked using [stoat](https://github.com/fundament
   - `mkdir build && cd build && cmake -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ ..`
   - `make` and then `make test`.
 * Mark any function from LMMS that must meet realtime requirements with `__attribute__((annotate("realtime")))` (right before the semicolon of the declaration). Good candidates are e.g.
-  - `EffectName::processAudioBuffer()` to check a single effect
+  - `EffectName::processImpl()` to check a single effect
   - `AudioJack::staticProcessCallback()` to check the whole core (run with Jack)
 * `mkdir build-stoat && cd build-stoat` (you may have one for gcc or clang already, but the next one will be incompatible)
 * `cmake -DCMAKE_C_COMPILER=/path/to/your/stoat/repo/stoat-compile -DCMAKE_CXX_COMPILER=/path/to/your/stoat/repo/stoat-compile++ ..` (if you only want to check one plugin, combine this with `-DPLUGIN_LIST=<name of dir in plugin/ folder>`, e.g. `-DPLUGIN_LIST=SpectrumAnalyzer`). *Note*: If you entered the wrong compiler, you must remove the build directory and start over.
