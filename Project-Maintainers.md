@@ -17,7 +17,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Oskar Wallgren | [`@zonkmachine`](https://github.com/zonkmachine) | 🇸🇪 | 2014 | Bug Fixing, Testing, [Support](https://lmms.io/chat) |
 | Petar Katić | [`@bratpeki`](https://github.com/bratpeki) | 🇧🇦 | 2024 | Testing, Discord |
 | "qnebra" | [`@qnebra`](https://github.com/qnebra) | 🇵🇱 | 2018 | Support (Facebook) |
-| "rubiefawn" | [`@rubiefawn`](https://github.com/rubiefawn) | 🇺🇸 | 2014 | Core C++, UI, Socials, [Support](https://lmms.io/chat) |
+| Fawn Sannar | [`@rubiefawn`](https://github.com/rubiefawn) | 🇺🇸 | 2014 | Core C++, UI, Socials, [Support](https://lmms.io/chat) |
 | Shuyu Liu | [`@liushuyu`](https://github.com/liushuyu) | 🇨🇦 / 🇨🇳 | 2016 | Translations, Branching, Website Development/Administration |
 | Shmuel Hazan | [`@reflexe`](https://github.com/reflexe) | 🇮🇱 / 🇵🇸 | 2017 | Core C++ / Building and CI / Audio devices |
 | Sotonye Atemie | [`@sakertooth`](https://github.com/sakertooth/) | 🇺🇸 / 🇳🇬 | 2022 | Core C++, Bug fixes |
