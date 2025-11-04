@@ -171,6 +171,27 @@ If your Qt5 installation does not reside in standard installation paths, additio
 &nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
 </details>
 
+#### Using Qt6
+
+**Note**: These flags ONLY work in the master branch since [51529cef](https://github.com/LMMS/lmms/commit/51529cefb16f700acf92a4ab484a3fc0415ccc90). Older branches do not support Qt6.
+
+<details>
+In order to build LMMS with Qt6, add the following flag when invoking cmake:
+
+   ```bash
+   -DWANT_QT6=ON
+   ```
+
+<i>(note: I'm unsure of if and how this works withMinGW - please contribute your wisdom if you know.)</i>
+
+If your Qt6 installation does not reside in standard installation paths, additionally pass e.g.
+
+   ```bash
+   -DCMAKE_PREFIX_PATH=/path/to/qt6
+   ```
+&nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
+</details>
+
 <br><!-- End Section --><br>
 
 ## Compiling
