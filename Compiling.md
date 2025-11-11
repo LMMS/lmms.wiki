@@ -26,7 +26,7 @@ If a package is not available for your platform, you may need to [manually insta
 ### Dependencies Quickstart
 Recommended.  Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
 
-Qt 5.9+ is required on the `master` branch. If you're using Linux and your distribution only ships older Qt versions, install Qt using the official installer at https://www.qt.io/download-open-source.
+Qt 5.15+ is required on the `master` branch. If you're using Linux and your distribution only ships older Qt versions, install Qt using the official installer at https://www.qt.io/download-open-source.
 
 * [Ubuntu | Mint](dependencies-ubuntu)
 * [Debian](dependencies-debian)
@@ -69,7 +69,7 @@ Alternately, you may download and compile each dependency manually.  This is rec
 
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
-| ✔️ | [`Qt5`](http://qt.io) | `>=5.9` on `master`, `>=5.0` on `stable-1.2` | Widget toolkit for creating cross-platform graphical user interfaces |
+| ✔️ | [`Qt5`](http://qt.io) | `>=5.15` on `master`, `>=5.0` on `stable-1.2` | Widget toolkit for creating cross-platform graphical user interfaces |
 | ✔️ | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) | `>=1.0.11` | Reading and writing sound files, `>=1.0.18` for [`lmms>=master`](../tree/master)(`>=1.0.26` for FLAC compression level setting for `lmms>=master` and `>=1.1.0` for MP3 audio import for `lmms>=master`) |
 | ✔️ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
 | ✔️ | [`libsamplerate`](http://www.mega-nerd.com/SRC/) | `>=0.1.7` | Audio sample rate converter |
