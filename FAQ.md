@@ -9,5 +9,5 @@
 
 ## Source Code
 * *After a pull, I end up with a modified submodule ('Changes not staged for commit'). What does this mean?* Someone updated a submodule and then committed an LMMS commit with the submodule updated. When you pulled that LMMS commit, it showed you that a new version of the submodule must be used, but you still have to manually update the submodule: Use `git submodule update --init --recursive`
-* *What is the currently used C++ standard?* C++17 with minor exceptions (some 3rd party libs or plugins may use older standards). If you commit code, it must be C++17 compatible, and it must also pass our whole CI.
+* *What is the currently used C++ standard?* C++20 with minor exceptions (some 3rd party libs or plugins may use older standards). If you commit code, it must be C++20 compatible, and it must also pass our whole CI.
 * *I have Lv2 plugin XYZ installed. Why can LMMS not load it?* We currently do not support all extensions. Restart LMMS with environment variable `LMMS_LV2_DEBUG=1` set and watch out for messages about plugin XYZ.
