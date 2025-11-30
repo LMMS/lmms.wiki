@@ -1,3 +1,4 @@
+
 Everybody has their own preferred style for writing code, however, in the interest of making the codebase easier to maintain, we request that the following conventions be observed. Code that is lifted from other projects does not need to be modified to match these rules – no need to fix what isn't broken.
 
 This convention page follows the requirements keywords of [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt). Requirements are seen as CAPITAL letter words.
@@ -119,11 +120,11 @@ Switch `case` and `default` labels within switch statements MUST be indented one
 ```cpp
 switch (dayOfWeek)
 {
-    case 1:
-        std::cout << "Monday" << std::endl;
-        break;
-    default:
-        // ...
+	case 1:
+		std::cout << "Monday" << std::endl;
+		break;
+	default:
+		// ...
 }
 ```
 
@@ -163,6 +164,49 @@ hasError() ? throw error{"oh no"} : doSomethingElse();
 // GOOD - clear
 if (hasError()) { throw error{"oh no"}; }
 doSomethingElse();
+```
+
+### Member Initializer Lists
+
+Member initializer lists in constructors MUST place the `:` and `,` delimiters on the same line as the member they precede, after any indentation, separated from that member by a single space.
+
+Member initializer lists SHOULD prefer using direct list initialization through curly braces `{}` rather than parentheses `()`, as the latter can result in silent and unintended narrowing conversions.
+
+Non-static data member initialization ("NSDMI") SHOULD be used where possible instead of member initializer lists in constructors. Non-static data member initialization MUST be used instead of member initializer lists where a constructor would be empty except for a member initializer list.
+
+Non-static data member initialization SHOULD use direct list initialization through curly braces `{}`.
+
+```cpp
+// BAD
+struct BreaksAllTheRules
+{
+	Foo() :
+		m_foo(123),
+		m_bar(45.6f)
+	{}
+
+	int m_foo;
+	float m_bar;
+};
+
+// BETTER
+struct UsesProperInitList
+{
+	Foo()
+		: m_foo{123}
+		, m_bar{45.6f}
+	{}
+
+	int m_foo;
+	float m_bar;
+};
+
+// BEST
+struct UsesNSDMI
+{
+	int m_foo {123};
+	float m_bar {45.6f};
+};
 ```
 
 ### Whitespace
