@@ -172,9 +172,7 @@ Member initializer lists in constructors MUST place the `:` and `,` delimiters o
 
 Member initializer lists SHOULD prefer using direct list initialization through curly braces `{}` rather than parentheses `()`, as the latter can result in silent and unintended narrowing conversions.
 
-Non-static data member initialization ("NSDMI") SHOULD be used where possible instead of member initializer lists in constructors. Non-static data member initialization MUST be used instead of member initializer lists where a constructor would be empty except for a member initializer list.
-
-Non-static data member initialization SHOULD use direct list initialization through curly braces `{}`.
+Non-static data member initialization ("NSDMI") SHOULD be used where possible instead of member initializer lists in constructors, especially in cases where a constructor would be empty except for a member initializer list.
 
 ```cpp
 // BAD
@@ -204,8 +202,8 @@ struct UsesProperInitList
 // BEST
 struct UsesNSDMI
 {
-	int m_foo {123};
-	float m_bar {45.6f};
+	int m_foo = 123;
+	float m_bar = 45.6f;
 };
 ```
 
