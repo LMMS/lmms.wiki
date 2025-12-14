@@ -31,4 +31,6 @@ The script for `stable-x.x` is the same, just replace `master` with
 `stable-x.x`. The only thing to be careful about here is to always run the
 correct branch name or you'll risk totally messing up your local branch...
 but as long as you keep track of where your changes are headed towards,
-you should be okay.
+you should be fine.
+
+*Adapted from a conversation with Vesa (@diizy) :jack_o_lantern:*
