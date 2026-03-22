@@ -195,8 +195,8 @@ struct UsesProperInitList
 		, bar{45.6f}
 	{}
 
-	int m_foo;
-	float m_bar;
+	int foo;
+	float bar;
 };
 
 // BEST
