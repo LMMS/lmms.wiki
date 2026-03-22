@@ -179,20 +179,20 @@ Non-static data member initialization ("NSDMI") SHOULD be used where possible in
 struct BreaksAllTheRules
 {
 	Foo() :
-		m_foo(123),
-		m_bar(45.6f)
+		foo(123),
+		bar(45.6f)
 	{}
 
-	int m_foo;
-	float m_bar;
+	int foo;
+	float bar;
 };
 
 // BETTER
 struct UsesProperInitList
 {
 	Foo()
-		: m_foo{123}
-		, m_bar{45.6f}
+		: foo{123}
+		, bar{45.6f}
 	{}
 
 	int m_foo;
@@ -202,8 +202,8 @@ struct UsesProperInitList
 // BEST
 struct UsesNSDMI
 {
-	int m_foo = 123;
-	float m_bar = 45.6f;
+	int foo = 123;
+	float bar = 45.6f;
 };
 ```
 
