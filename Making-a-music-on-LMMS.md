@@ -16,7 +16,7 @@ and select your soundfont. then hit the button underneath the button you just hi
 
 ## where to get these files
 
-	for soundfonts, I personally use, musical artifacts https://musical-artifacts.com/artifacts along with https://www.williamkage.com/snes_soundfonts/ and https://woolyss.com/chipmusic-soundfonts.php
+ for soundfonts, I personally use, musical artifacts https://musical-artifacts.com/artifacts along with https://www.williamkage.com/snes_soundfonts/ and https://woolyss.com/chipmusic-soundfonts.php
 	for vsts i use https://woolyss.com/chipmusic-plugins.php and https://plugins4free.com/ 
 	you can also find plenty of both on sites like archive.org and various subreddits and discord servers.
 
