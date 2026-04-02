@@ -6,7 +6,7 @@ from there you want to click on its icon and mess around with the dials until it
 
 ## Using vestige and sf2player
 	
-	this is the part i mentioned as my personal reccomendation earlier
+this is the part i mentioned as my personal reccomendation earlier
 to use sf2player, you are going to need sf2 files, (it says it works with sf3 but I can't get it to work personally.) 
 once you get an sf2 file, you also want to go into settings and set an sf2 file directory folder and put the soundfont in it, then you want to put sf2 player into song-editor and then you want to click the pink?(red?) whatever color it is supposed to be, the one underneath the word "patch" 
 and select your soundfont. then hit the button underneath the button you just hit, and select a patch. 
