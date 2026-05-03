@@ -1,5 +1,5 @@
 ```bash
-sudo pacman -S --needed git cmake gcc qt5-base qt5-tools qt5-wayland qt5-x11extras libsndfile fftw libvorbis lame \
+sudo pacman -S --needed git cmake make gcc qt5-base qt5-tools qt5-wayland qt5-x11extras libsndfile fftw libvorbis lame \
 libsamplerate libogg wine stk fluidsynth fltk libgig carla jack2 sdl2-compat alsa-lib portaudio \
 perl-list-moreutils perl-exporter-tiny perl-xml-parser lv2 lilv
 ```
