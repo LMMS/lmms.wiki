@@ -1,7 +1,7 @@
 ```sh
 doas pkg_add cmake fftw3-float fltk fluidsynth git libogg \
-libsamplerate libsndfile libvorbis opus p5-List-Moreutils \
-p5-XML-Parser qt5
+libsamplerate libsndfile libvorbis lilv lv2 opus \
+p5-List-Moreutils p5-XML-Parser qt5 suil
 ```
 
 # Configuring Cmake
