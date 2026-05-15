@@ -41,6 +41,7 @@ Qt 5.15+ is required on the `master` branch. If you're using Linux and your dist
 <!--
    * [Compile using MSYS2 and MinGW](dependencies-windows#msys)
 -->
+* [OpenBSD](Dependencies-OpenBSD)
 
 A platform is missing?  Add it [like this](dependencies-foobar).
 
