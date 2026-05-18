@@ -2,7 +2,7 @@
  * [[Cloning the source code|Accessing git repository]]
  * [[Compiling]]  
  * [[FAQ]]
- * [[Resources for composers]](https://github.com/LMMS/lmms/wiki/Making-a-music-on-LMMS)
+
 ## Getting Involved
 
  * [[Contributing Step by Step]]
