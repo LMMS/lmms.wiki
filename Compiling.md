@@ -111,30 +111,22 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 
 ### CMake Quickstart
 Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code)
-1. Prepare `build` and, optionally, the `target` directories
-   ```bash
-   cd lmms
-   mkdir build
-   cd build
-   ```
 
-2. And then choose one of the following...
+```bash
+cmake -B build -DCMAKE_INSTALL_PREFIX=target
+```
 
-   #### Running CMake
-   ```bash
-   # from "lmms/build" directory
-   cmake .. -DCMAKE_INSTALL_PREFIX=../target/
-   ```
+This will prepare the CMake cache within the subdirectory `build`, which will be created if it does not already exist.
 
-   **Notes:**
-   - In case you want to build LMMS <= `stable-1.2` with Qt5, see [Using Qt5](#using-qt5-obsolete).
-   - On MacOS, adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"` to the end of the cmake command will point CMake to Qt5.
-   - If CMake complains about not being able to find `wine`, add `-DCMAKE_PREFIX_PATH=/usr/lib/wine` to the end of the cmake command.
+#### Notes
+- In case you want to build LMMS <= `stable-1.2` with Qt5, see [Using Qt5](#using-qt5-obsolete).
+- On MacOS, adding `-DCMAKE_PREFIX_PATH="$(brew --prefix qt5)"` to the end of the cmake command will point CMake to Qt5.
+- If CMake complains about not being able to find `wine`, add `-DCMAKE_PREFIX_PATH=/usr/lib/wine` to the end of the `cmake` command.
 
 ### Build Options
 | Option* | Description | Common Values |
 |--------|-------------|-------|
-| [`CMAKE_INSTALL_PREFIX`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html) | Install to non-standard (non-root) location.  This is generally preferred, especially for coding, testing and packaging. | `../target` |
+| [`CMAKE_INSTALL_PREFIX`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html) | Install to non-standard (non-root) location.  This is generally preferred, especially for coding, testing and packaging. | `target` |
 | [`CMAKE_PREFIX_PATH`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_PREFIX_PATH.html?highlight=cmake_prefix_path) | Set your Qt5 (probably other library too) installation path if it does not reside in standard installation paths | `/path/to/qt5` |
 | [`CMAKE_BUILD_TYPE`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_BUILD_TYPE.html) | Force build to include debugging or optimization symbols | `Release`, `Debug`, `RelWithDebInfo` |
 | [`CMAKE_CXX_COMPILER_LAUNCHER`](https://cmake.org/cmake/help/latest/envvar/CMAKE_LANG_COMPILER_LAUNCHER.html) | A compiler launcher can be used to (significantly) speed up subsequent builds, e.g. [ccache](https://ccache.dev/). | `ccache` |
@@ -201,16 +193,17 @@ Do note that this section is for Linux and Mac. For Windows, refer to [this page
 
 Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
 
-   ```bash
-   # from "lmms/build" directory
-   make -j4
-   ```
+```bash
+# -j specifies the number of parallel jobs, in this case 4.
+# Change this according to your machine's capabilities.
+cmake --build build -j4
+```
 
 ... and then run by calling:
 
-   ```bash
-   ./lmms
-   ```
+```bash
+build/lmms
+```
 
 Compilation errors are usually attributed to missing packages, misconfigured system or specific compatibility problems.  Please jump to the appropriate troubleshooting guide:
 
@@ -223,34 +216,39 @@ Debugging LMMS requires a re-run of the `cmake` command, but with the debug symb
 For a comprehensive tutorial, see also [[Debugging LMMS]]
 
 ### Adding Debug Symbols
-   ```bash
-   # from "lmms/build" directory
-   cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../target/
-   # -- OR for better performance --
-   cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=../target/
-   # re-run the build
-   make -j4
-   ``` 
+
+```bash
+cmake -B build -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=target
+# -- OR for better performance --
+cmake -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=target
+# re-run the build
+cmake --build build -j4
+```
+
 ### Debugging with `gdb`
+
 Assuming you have `gcc` (most common), you'll need `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
-   ```bash
-   gdb lmms
-   # or alternately gdb ../target/bin/lmms
-   (gdb) run
-   # once you hit the crash, CTRL + C
-   backtrace full
-   ```
+
+```bash
+gdb build/lmms
+# or alternately, gdb target/bin/lmms
+(gdb) run
+# once you hit the crash, CTRL + C
+backtrace full
+```
 
 ### Debugging with `lldb`
+
 Assuming you have `clang` (macOS, FreeBSD), you'll need `lldb` installed via `brew`, `pkg_add`, etc.
-   ```bash
-   lldb lmms
-   # or alternately lldb ../target/bin/lmms
-   # macOS, use `make -j4 install` then `lldb LMMS.app/Contents/MacOS/lmms`
-   (lldb) run
-   # once you hit the crash, CTRL + C
-   thread backtrace all
-   ```
+
+```bash
+lldb build/lmms
+# or alternately lldb target/bin/lmms
+# macOS, use `make -j4 install` then `lldb LMMS.app/Contents/MacOS/lmms`
+(lldb) run
+# once you hit the crash, CTRL + C
+thread backtrace all
+```
 
 <br><!-- End Section --><br>
 
@@ -267,7 +265,7 @@ Assuming you have `clang` (macOS, FreeBSD), you'll need `lldb` installed via `br
 
 #### Packaging
 
-Assumes you've already [installed dependencies](#dependencies-windows) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
+Assumes you've already [installed dependencies](#dependencies) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
 
 ```bash
 cmake --build build --target package
@@ -287,13 +285,13 @@ These steps should only be used for version of LMMS 1.3.0-alpha.1 or older.  If 
 
 ```bash
 # macOS
-# IMPORTANT: CMAKE_INSTALL_PREFIX must be set to "../target"
+# IMPORTANT: CMAKE_INSTALL_PREFIX must be set to "target"
 make install     # builds the app bundle
 make dmg         # creates the disk image using appdmg
 open .           # optional: view in Finder
 
 # Linux
-# IMPORTANT: CMAKE_INSTALL_PREFIX must be set to "../target"
+# IMPORTANT: CMAKE_INSTALL_PREFIX must be set to "target"
 make install     # installs to target
 make appimage    # creates a Linux AppImage
 ```
