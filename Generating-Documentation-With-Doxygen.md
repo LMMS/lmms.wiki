@@ -4,10 +4,16 @@ Along with the usual [dependencies for building LMMS](Compiling#dependencies) yo
 
 # Generating the Documentation
 
-Assuming you've already [cloned the source code](Compiling#clone-source-code), [setup the `build/` directory, and ran cmake](Compiling#cmake-quickstart) and are also in `lmms/build/` (where the previously linked pages will leave you) directory run the following command:
+Assuming you've already [cloned the source code](Compiling#clone-source-code), run the following command to configure CMake for the documentation:
 
 ```bash
-cmake --build . --target doc
+cmake -B doc/build -S doc
 ```
 
-Documentation will be generated in `lmms/build/doc/doc/`.
+Then run the following command to build the documentation:
+
+```bash
+cmake --build doc/build --target doc
+```
+
+Documentation will be generated in `lmms/doc/build/doc/`.
