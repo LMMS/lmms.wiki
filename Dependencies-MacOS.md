@@ -19,7 +19,7 @@
 
    ```bash
    brew install git cmake pkgconfig fftw libogg libvorbis lame libsndfile libsamplerate jack \
-   fluid-synth sdl2 libgig libsoundio stk portaudio node fltk qt@5 glib
+   fluid-synth sdl2 libgig stk portaudio node fltk qt@5 glib
    ```
    > \* If you're building 1.2.x or older, also install `sdl12-compat`(formerly `sdl`).
 
