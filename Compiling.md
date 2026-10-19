@@ -78,7 +78,7 @@ Alternately, you may download and compile each dependency manually.  This is rec
 |   | [`libogg`](http://xiph.org/ogg/) | | Multimedia container format |
 |   | [`wine`](http://www.winehq.org/) | | Windows-on-Unix (needed for VST support) |
 |   | [`libstk`](http://ccrma.stanford.edu/software/stk/) | | Signal processing and algorithmic synthesis library |
-|   | [`libfluidsynth`](http://fluidsynth.sourceforge.net/) | | SoundFont synthesis library |
+|   | [`libfluidsynth`](http://fluidsynth.sourceforge.net/) | `>=2.2.0` on `master`, `>=1.0.7` on `stable-1.2` | SoundFont synthesis library |
 |   | [`fltk`](http://www.fltk.org/) |  | Lightweight GUI library (needed by ZynAddSubFX) |
 |   | [`jack`](http://jackaudio.org/)|  | Software and hardware audio routing |
 |   | [`sdl2`](http://www.libsdl.org/)|  | Audio interface library* |
