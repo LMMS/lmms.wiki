@@ -79,17 +79,17 @@ cmake --build build --target package
 This section covers compiling LMMS using [MSYS2](https://www.msys2.org/), which provides a simple, package-oriented solution to working with libraries and compiling Windows programs. The terminal, down to the MSYS' package manager, resembles the flow you'd experience with Arch-based Linux distros.
 
 [mingw64-icon]: https://github.com/user-attachments/assets/42cfda16-72f3-4fec-b18b-d3ee635013c3 "mingw64"
-[ucrt64-icon]: https://github.com/user-attachments/assets/9646e6e1-5673-4f8f-91d8-7c23f0301dee "ucrt"
-[clang64-icon]: https://github.com/user-attachments/assets/d90c4db5-1213-459c-8575-6cf555aeada5 "clang64"
-[clangarm64-icon]: https://github.com/user-attachments/assets/ba9065b1-5eb2-4b3c-bb28-5327f245b18e "clangarm64"
+[ucrt64-icon]: https://github.com/user-attachments/assets/d90c4db5-1213-459c-8575-6cf555aeada5 "ucrt"
+[clang64-icon]: https://github.com/user-attachments/assets/ba9065b1-5eb2-4b3c-bb28-5327f245b18e "clang64"
+[clangarm64-icon]: https://github.com/user-attachments/assets/9646e6e1-5673-4f8f-91d8-7c23f0301dee "clangarm64"
 [msys-icon]: https://github.com/user-attachments/assets/6a094378-181e-4d9c-a8ae-dee0df8082df "msys"
 
 > [!NOTE]
->  When compiling using MSYS2 or calling `pacboy`, **__make sure__** you are in either using the `MINGW64`, `UCRT64`, `CLANG64` or `CLANGARM64` terminal, do **NOT** compile from the MSYS terminal, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
+>  When compiling using MSYS2 or calling `pacboy`, **__make sure__** you are in either using the `UCRT64`, `CLANG64` or `CLANGARM64` terminal, do **NOT** compile from the MSYS terminal, since this is only for compatibility with Unix programs (runnable from the MSYS environment or from Cygwin).
 >
 > | ![mingw64-icon] MINGW64 | ![ucrt64-icon] UCRT64 | ![clang64-icon] CLANG64 | ![clangarm64-icon] CLANGARM64 | ![msys-icon] MSYS |
 > |-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
-> | :heavy_check_mark: OK | :heavy_check_mark: OK | :heavy_check_mark: OK | :heavy_check_mark: OK | 🚫 DO NOT USE         |
+> | 🚫 Missing packages | :heavy_check_mark: OK | :heavy_check_mark: OK | :heavy_check_mark: OK | 🚫 DO NOT USE         |
 
 
 <details><summary>Potential issues with older PRs (click to expand)</summary>
@@ -111,6 +111,9 @@ FAILED: plugins/ZynAddSubFx/zynaddsubfx/src/UI/CMakeFiles/zynaddsubfx_gui.dir/Ma
 
 ... be sure to call `sed -i 's/#ifdef FLTK_GUI/#include <windows.h>\n#ifdef FLTK_GUI/' plugins/ZynAddSubFx/zynaddsubfx/src/UI/common.H` from the root directory of the LMMS project using MSYS2.
 
+
+Older PRs might have their CMake policy CMP0050 set to OLD, which throws an error and prevents CMake from building LMMS, if that happens - just set the CMP0050 to NEW instead of OLD in the main CMakeLists.txt 
+
 </details>
 
 ### Compiling
@@ -122,11 +125,11 @@ pacman -Syu --noconfirm
 # if the terminal closes, this is normal, just open it again
 
 # install msys2 tools
-pacman -S perl-List-MoreUtils perl-XML-Parser pactoys base-devel git --needed --noconfirm
+pacman -S pactoys base-devel git --needed --noconfirm
 
 # install mingw tools -- MUST be done from the correct environment -- see NOTE above
 pacboy -S cmake:p cc:p libsndfile:p fluidsynth:p fltk:p fftw:p libsamplerate:p libgig:p \
-SDL2:p stk:p qt5-base:p qt5-svg:p lv2:p lilv:p suil:p jack2:p nsis:p --needed --noconfirm
+SDL2:p stk:p qt5-base:p qt5-svg:p lv2:p lilv:p jack2:p nsis:p perl-list-moreutils:p perl-xml-parser:p --needed --noconfirm
 
 # clone the source code
 git clone https://github.com/LMMS/lmms.git
@@ -175,10 +178,9 @@ git clone -b master https://github.com/LMMS/lmms.git --recurse-submodules
     * Alternatively, you can use Visual Studio build tools (which includes the compiler and the other stuff but without the ide).
 2. Install Qt Open Source version from here: https://www.qt.io/download-qt-installer-oss.
     * Follow the installer and create a free account if you do not have one already.
-    * When you get to the 'Select Components' stage, select version 5.15.x and just select 'MSVC 2019 64-bit' and 'MSVC 2019 32-bit'.
-         * If you only want to build for 32-bit, you can just select the 32-bit option.
-         * If you want to build for 64-bit, you need to also install the 32-bit package as well to support 32-bit VSTs.
-    * Expand the 'Developer and Designer Tools' section and unselect 'CMake 64-bit' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio). Only 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows' should be left selected, along with the mandatory 'Qt Creator'.
+    * When you get to the 'Select Components' stage, select version 6.8.3 (newer versions are untested) and just select 'MSVC 2022 64-bit'.
+    * Expand the 'Build Tools' section and unselect 'CMake' (we will install this manually in the next step) and 'Ninja' (this comes by default with Visual Studio).
+    * If you're going to use the Qt creator, install 'Qt Creator CDB Debugger Support' and 'Debugging Tools for Windows', along with the mandatory 'Qt Creator'.
 3. Install CMake from here: https://cmake.org/download/
     * This is included in visual studio but we can't use the visual studio one. So we need to manually install it.
     * When prompted to add CMake to your `PATH`, [answer yes](https://github.com/LMMS/lmms/assets/6345473/dfd68aa3-8a62-4a01-be15-2dd791e2c780).
@@ -217,13 +219,13 @@ Skip to the [next section](#compile-using-the-command-line) if you want to use t
 
 ### Compile using the command line
 
-Configure using CMake. Pass in `Visual Studio 17 2022` (or the version you have in your machine) as the build tool. Also pass in the path to Qt 5.15.2 MSVC 2019 64bit using `-DCMAKE_PREFIX_PATH` and installed Vcpkg toolchain file using `-DCMAKE_TOOLCHAIN_FILE=<path to vcpkg>/scripts/buildsystems/vcpkg.cmake`. Change paths accordingly. For 32 bit qt, we use another argument `-DQT_32_PREFIX=<path to qt install>/msvc2019`
+Configure using CMake. Pass in `Visual Studio 18 2026` (or the version you have in your machine) as the build tool. Also pass in the path to your version of Qt MSVC 2022 64bit using `-DCMAKE_PREFIX_PATH` and installed Vcpkg toolchain file using `-DCMAKE_TOOLCHAIN_FILE=<path to vcpkg>/scripts/buildsystems/vcpkg.cmake`. Change paths accordingly.`
 
 ```bat
 cd lmms
 mkdir build
 cd build
-cmake .. -G "Visual Studio 17 2022" -DCMAKE_PREFIX_PATH=C:/Qt/5.15.2/msvc2019_64 -DQT_32_PREFIX=C:/Qt/5.15.2/msvc2019 -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake
+cmake .. -G "Visual Studio 18 2026" -DCMAKE_PREFIX_PATH=C:/Qt/6.8.3/msvc2022_64 -DWANT_QT6=ON -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
 
 If you've built and installed qt5 in vcpkg, you don't need to specify CMAKE_PREFIX_PATH. CMake will find the version inside vcpkg
@@ -233,13 +235,13 @@ If configuring succeeded, compile using
 cmake --build . --config "Release" 
 :: or Debug if you want to build in debug mode
 ```
-The building part is over but LMMS fails to run at this stage. You might get "qt5 dlls missing" errors. To fix that, you need to install LMMS using cmake. I am installing LMMS at `C:/lmms` for this tutorial.
+The building part is over but LMMS fails to run at this stage. You might get "qt6 dlls missing" errors. To fix that, you need to install LMMS using cmake. I am installing LMMS at `C:/lmms` for this tutorial.
 
 ```bat
 cmake --install . --config Release --prefix=C:/lmms
 ```
 
-If LMMS still gives a "dlls missing" error, or if you saw a "cannot analyze prerequisites" error in the previous two steps, you may need to switch to the VS Developer Command Prompt in Visual Studio 2022 to run the commands.
+If LMMS still gives a "dlls missing" error, or if you saw a "cannot analyze prerequisites" error in the previous two steps, you may need to switch to the VS Developer Command Prompt in Visual Studio 2026 to run the commands.
 
 ### Compile using MSVC IDE
 If you completed the first cmake command in the section above, it will have also created lmms.sln in your build directory. 
@@ -248,7 +250,7 @@ By default when you generate an msvc solution file, cmake will be configured for
 
 You can also use cmake-gui to create the initial solution file. When you configure for the first time, select your compiler and select the option: Select toolchain file for cross-compiling. The file you should be using is `<vcpkg-install-path>\scripts\buildsystems\vcpkg.cmake`
 
-Alternately, Visual Studio should automatically detect that you are running a CMAKE project if you open the root LMMS folder. You will however need to set the QT path in `CMakeSettings.json`. This can easily be managed by right clicking on `CMakeSettings.json` and selecting `Edit CMake Settings`. Then scroll down to the `Qt5_DIR` variable and browser for the QT installation folder, then go into the version you have downloaded and navigate to `msvc2019_64/lib/cmake`. You will also need to set the CMake toolchain file to your vcpkg/cmake (i.e `C:/vcpkg/scripts/buildsystems/vcpkg.cmake`). This should automatically populate the rest of the environment variables regarding the locations for the libraries you downloaded through vcpkg, which can be found in the `packages` folder of wherever you installed vcpkg. If that doesn't work, you'll need to set the variables yourself, but its a bit of a pain, so try restarting VS. Click 'Show advanced variables' to ensure you always see the variables you need. Try and populate all the missing `_DIR` (root folder), `_INCLUDE_DIR` ('include' folder), and `_LIBRARY` (the .lib file in 'library'). When inputting paths, use `\` in the paths and not `/` (the 'browse' button seems to use `/` which don't seem to save/properly).
+Alternately, Visual Studio should automatically detect that you are running a CMAKE project if you open the root LMMS folder. You will however need to set the QT path in `CMakeSettings.json`. This can easily be managed by right clicking on `CMakeSettings.json` and selecting `Edit CMake Settings`. Then scroll down to the `Qt6_DIR` variable and browser for the QT installation folder, then go into the version you have downloaded and navigate to `msvc2019_64/lib/cmake`. You will also need to set the CMake toolchain file to your vcpkg/cmake (i.e `C:/vcpkg/scripts/buildsystems/vcpkg.cmake`). This should automatically populate the rest of the environment variables regarding the locations for the libraries you downloaded through vcpkg, which can be found in the `packages` folder of wherever you installed vcpkg. If that doesn't work, you'll need to set the variables yourself, but its a bit of a pain, so try restarting VS. Click 'Show advanced variables' to ensure you always see the variables you need. Try and populate all the missing `_DIR` (root folder), `_INCLUDE_DIR` ('include' folder), and `_LIBRARY` (the .lib file in 'library'). When inputting paths, use `\` in the paths and not `/` (the 'browse' button seems to use `/` which don't seem to save/properly).
 
 **Note:** Visual Studio can be very strange, and sometimes you may have to do some fudging around with saving the CMakeSettings.json file, cleaning, rebuilding, restarting visual studio etc to get lmms building…
 
