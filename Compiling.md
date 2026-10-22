@@ -43,7 +43,7 @@ Qt 5.15+ is required on the `master` branch. If you're using Linux and your dist
 -->
 * [OpenBSD](Dependencies-OpenBSD)
 
-A platform is missing?  Add it [like this](dependencies-foobar).
+A platform is missing?  Contact us to patch that.
 
 ### Dependencies Detailed
 Alternately, you may download and compile each dependency manually.  This is recommended for advanced users only.
