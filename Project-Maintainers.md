@@ -6,7 +6,6 @@ Maintainers are assumed to be active, sorted alphabetically
 | Dalton Messmer | [`@messmerd`](https://github.com/messmerd) | 🇺🇸 | 2022 | CLAP interface, Core C++, Bug fixes |
 | Dominic Clark | [`@DomClark`](https://github.com/DomClark) | 🇬🇧 | 2017 | VST interface, Core C++ |
 | Felix Schülke | [`@fschuelke`](https://github.com/fschuelke) | 🇩🇪 | 2019 | Feature development (occasionally plugin development) |
-| Markus Mafz | [`@headquarter8302`](https://github.com/headquarter8302) | 🇨🇦 | 2025 | Website Development/Administration, Discord Bot | 
 | Hussam al-Homsi | [`@Sawuare`](https://github.com/Sawuare) | 🇨🇦 / 🇸🇾 | 2017 | GUI, Translations
 | Hyunjin Song | [`@PhysSong`](https://github.com/physsong) | 🇰🇷 | 2017 | Project Organization, Core C++ |
 | Johannes Lorenz | [`@JohannesLorenz`](https://github.com/JohannesLorenz) | 🇩🇪 | 2018 | Core C++, Plugin Development, Bugs |
@@ -14,7 +13,9 @@ Maintainers are assumed to be active, sorted alphabetically
 | Joshua Wade | [`@SecondFlight`](https://github.com/secondflight) | 🇺🇸 | 2014 | Community Administration, [Support](https://lmms.io/chat) |
 | "Lost Robot" | [`@LostRobotMusic`](https://github.com/LostRobotMusic) | 🇺🇸 | 2019 | Audio Plugin Development |
 | Lukas W | [`@lukas-w`](https://github.com/lukas-w) | 🇩🇪 | 2014 | Project Organization, Core C++, Project/Site Administration |
+| Markus Mafz | [`@headquarter8302`](https://github.com/headquarter8302) | 🇨🇦 | 2025 | Website Development/Administration, Discord Bot | 
 | Oskar Wallgren | [`@zonkmachine`](https://github.com/zonkmachine) | 🇸🇪 | 2014 | Bug Fixing, Testing, [Support](https://lmms.io/chat) |
+| Ostap Brehin | [`@osbre`](https://github.com/osbre) | 🇺🇦 | 2026 |  Website Development/Administration |
 | Petar Katić | [`@bratpeki`](https://github.com/bratpeki) | 🇧🇦 | 2024 | Testing, Discord |
 | "qnebra" | [`@qnebra`](https://github.com/qnebra) | 🇵🇱 | 2018 | Support (Facebook) |
 | Fawn Sannar | [`@rubiefawn`](https://github.com/rubiefawn) | 🇺🇸 | 2014 | Core C++, UI, Socials, [Support](https://lmms.io/chat) |
