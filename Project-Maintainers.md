@@ -15,7 +15,7 @@ Maintainers are assumed to be active, sorted alphabetically
 | Lukas W | [`@lukas-w`](https://github.com/lukas-w) | 🇩🇪 | 2014 | Project Organization, Core C++, Project/Site Administration |
 | Markus Mafz | [`@headquarter8302`](https://github.com/headquarter8302) | 🇨🇦 | 2025 | Website Development/Administration, Discord Bot | 
 | Oskar Wallgren | [`@zonkmachine`](https://github.com/zonkmachine) | 🇸🇪 | 2014 | Bug Fixing, Testing, [Support](https://lmms.io/chat) |
-| Ostap Brehin | [`@osbre`](https://github.com/osbre) | 🇺🇦 | 2026 |  Website Development/Administration |
+| Ostap Brehin | [`@osbre`](https://github.com/osbre) | 🇺🇦 / 🇬🇧  | 2026 |  Website Development/Administration |
 | Petar Katić | [`@bratpeki`](https://github.com/bratpeki) | 🇧🇦 | 2024 | Testing, Discord |
 | "qnebra" | [`@qnebra`](https://github.com/qnebra) | 🇵🇱 | 2018 | Support (Facebook) |
 | Fawn Sannar | [`@rubiefawn`](https://github.com/rubiefawn) | 🇺🇸 | 2014 | Core C++, UI, Socials, [Support](https://lmms.io/chat) |
