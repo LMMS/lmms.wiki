@@ -25,7 +25,9 @@
 
    And the dmg packaging utility
    ```bash
-   npm install -g appdmg
+   brew install pipx
+   pipx install dmgbuild
+   pipx ensurepath
    ```
 
 #### Qt6
