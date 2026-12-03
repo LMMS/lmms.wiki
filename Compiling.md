@@ -56,14 +56,15 @@ Alternately, you may download and compile each dependency manually.  This is rec
 | ✔️ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`stable-1.1`](../tree/stable-1.1) |
 
 #### Compiler
-| Supported | Compiler |
-|-----------|----------|
-| ✔️ | [`gcc/g++`](https://gcc.gnu.org/) |
-| ✔️ | [`clang`](https://clang.llvm.org/) |
-| ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |
-| ✔️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) |
+| Supported | Compiler | Version |
+|-----------|----------|----------|
+| ✔️ | [`gcc/g++`](https://gcc.gnu.org/) | `>=11` on `master` |
+| ✔️ | [`MinGW-w64`](https://sourceforge.net/projects/mingw-w64/) | `>=11` on `master` |
+| ✔️ | [`Clang`](https://clang.llvm.org/) | `>=19` on `master` |
+| ✔️ | [`AppleClang`](https://developer.apple.com/xcode/cpp/) | `>=16.3` on `master` |
+| ✔️ | [`MSVC`](https://visualstudio.com/vs/cplusplus/) | `>=14.51` on `master` |
 <!--
-| ✔️ | [`msys2`](https://www.msys2.org/) |
+| ✔️ | [`msys2`](https://www.msys2.org/) | |
 -->
 
 #### Libraries
