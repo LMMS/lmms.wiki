@@ -71,7 +71,7 @@ Alternately, you may download and compile each dependency manually.  This is rec
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
 | ✔️ | [`Qt5`](http://qt.io) | `>=5.15` on `master`, `>=5.0` on `stable-1.2` | Widget toolkit for creating cross-platform graphical user interfaces |
-| ✔️ | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) | `>=1.0.11` | Reading and writing sound files, `>=1.0.18` for [`lmms>=master`](../tree/master)(`>=1.0.26` for FLAC compression level setting for `lmms>=master` and `>=1.1.0` for MP3 audio import for `lmms>=master`) |
+| ✔️ | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) | `>=1.0.29` on `master` (`>=1.1.0` for MP3 audio import on `master`), `>=1.0.11` on `stable-1.2` | Reading and writing sound files |
 | ✔️ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
 | ✔️ | [`libsamplerate`](http://www.mega-nerd.com/SRC/) | `>=0.1.7` | Audio sample rate converter |
 |   | [`libvorbis`](http://xiph.org/vorbis/) | | Audio encoding library |
